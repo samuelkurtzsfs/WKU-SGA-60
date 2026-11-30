@@ -1,5 +1,11 @@
 [
  {
+  "name": "ShyAnte’e Williams",
+  "year": "2022-23",
+  "file": "",
+  "reason": "Checked 30 November 2026 (scheduled run). This was the only name in the full cabinet/Senate officer gap (scripts/portrait_gap.py --list) that no prior photo-finds file had ever mentioned - every other name in the 157-person gap had already been tried and logged. wkuherald.com's WP-JSON search for 'ShyAnte' returns exactly one article, 'WKU student activities offers alternative Fall break' (29 Aug 2023, https://wkuherald.com/72339/news/wku-student-activities-offers-alternative-fall-break/), which quotes a ShyAnte'e Williams identified there as a Student Activities graduate assistant, not as an SGA senator - a different office, and not evidence the two are the same person's SGA year. The article's featured image (media id 72340) carries no caption or alt text and is titled only 'fall break'; it is a generic graphic, not a photograph of her. No other wkuherald.com article names her. Nothing to publish; logged so no future run re-tries this search."
+ },
+ {
   "name": "Stacy Kitchens",
   "year": "1990-91",
   "file": "1991-92-stacy-kitchens.jpg",
