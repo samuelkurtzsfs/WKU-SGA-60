@@ -1142,5 +1142,15 @@
    "label": "wkuherald.com WP-JSON search, run 21 November 2026",
    "url": "https://wkuherald.com/wp-json/wp/v2/posts"
   }
+ },
+ {
+  "kind": "source exhausted",
+  "name": "Tyreesha Morris, 2025-26 First Generation Senator",
+  "year": "2025-26",
+  "detail": "The sole name left in the officer gap without a fully exhausted search as of the 27 November run, which tried wkuherald.com's own post-text and media-library WP-JSON search endpoints directly and got nothing. This run tried a plain search-engine query instead of the API: site:wkuherald.com \"Tyreesha Morris\" and site:digitalcommons.wku.edu \"Tyreesha Morris\". Both returned zero pages naming her - only unrelated tag and year-index pages on each domain. Close the search-engine route too; nothing is left untried for this name with the sources currently open to this session (digitalcommons.wku.edu's PDF endpoint and web.archive.org both still closed, retested fresh the same run).",
+  "src": {
+   "label": "30 November 2026 photograph run (fourth scheduled)",
+   "url": "https://wkuherald.com/"
+  }
  }
 ]
