@@ -1429,5 +1429,41 @@
   "year": "2025-26",
   "reason": "Checked 4 December 2026 (scheduled run, third pass), re-confirming the 3 December finding with the site-restricted search method rather than the earlier general one. One Herald election story lists her by name and office ('Gordon Ford College of Business Senator - Tyreesha Morris'), text only; SGA's own minutes and legislation list her as a co-sponsor and committee vice chair. No article photo names or shows her. No portrait.",
   "file": ""
+ },
+ {
+  "name": "Michelle Woods",
+  "year": "2001-02",
+  "reason": "Checked 4 December 2026 (scheduled run, fourth pass). No entry in data/herald-index-full.json (11,852-item local index) names her. wkuherald.com's search returns only unrelated same-name hits from 2011 and 2019 (a Panhellenic meeting note and a Warehouse arts piece), neither about SGA. wkuherald.com's practical coverage does not reach 2001-02; the only remaining route (TopSCHOLAR's digitalcommons.wku.edu/cgi/viewcontent.cgi, needed for both the digitised Herald PDFs and the Talisman yearbook) was retested this run and is still a flat 403. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Shara Hammers",
+  "year": "2001-02",
+  "reason": "Checked 4 December 2026 (scheduled run, fourth pass). No local Herald-index hit, no wkuherald.com hit (retested twice for a transient 403). Same 2001-02 coverage gap and same closed TopSCHOLAR gate as Michelle Woods, same year. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Andrea Lovell",
+  "year": "2001-02",
+  "reason": "Checked 4 December 2026 (scheduled run, fourth pass). No local Herald-index hit, no wkuherald.com hit (retested twice for a transient 403). Same 2001-02 coverage gap and same closed TopSCHOLAR gate as Michelle Woods, same year. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Michelle Woods",
+  "year": "2002-03",
+  "reason": "Checked 4 December 2026 (scheduled run, fourth pass). Same person and same result as the 2001-02 entry above; listed separately because the officer gap carries her in both years. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Brooke Smith",
+  "year": "2002-03",
+  "reason": "Checked 4 December 2026 (scheduled run, fourth pass). No local Herald-index hit. wkuherald.com's search surfaces only unrelated same-name hits from 2026 (Greek Week, Faculty Senate, two Spanish-language greenhouse pieces) and none from the 2002-03 era SGA. wkuherald.com's practical coverage does not reach 2002-03; the TopSCHOLAR gate is still closed. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Lamiaya Page",
+  "year": "2007-08",
+  "reason": "Checked 4 December 2026 (scheduled run, fourth pass). No local Herald-index hit, zero wkuherald.com search results for the name in any spelling tried. The TopSCHOLAR gate, which would be the route into the 2007-08 Herald and Talisman, is still closed. No lead, no photograph.",
+  "file": ""
  }
 ]
