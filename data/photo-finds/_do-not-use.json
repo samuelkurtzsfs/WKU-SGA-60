@@ -595,7 +595,7 @@
   "name": "Alice Wicks",
   "year": "1978-79",
   "file": "1979 Talisman (archive.org talisman1979west)",
-  "reason": "The back-of-book index carries exactly one 'Wicks, Alice Elizabeth' entry and it is followed by no page number, so it points at no photograph. A missing page number is common in this index rather than unusual \u2014 'Wicks, Joel David' directly below it has none either \u2014 so it shows only that there is nothing to turn to, not that she went unphotographed. No other mention of her anywhere in the OCR text."
+  "reason": "The back-of-book index carries exactly one 'Wicks, Alice Elizabeth' entry and it is followed by no page number, so it points at no photograph. A missing page number is common in this index rather than unusual — 'Wicks, Joel David' directly below it has none either — so it shows only that there is nothing to turn to, not that she went unphotographed. No other mention of her anywhere in the OCR text."
  },
  {
   "name": "Steve Wilson",
@@ -607,7 +607,7 @@
   "name": "Mark Chesnut",
   "year": "1980-81",
   "file": "1981 Talisman (archive.org talisman1981west), back index 'Chesnut, Mark Cameron 234'",
-  "reason": "The index page number resolves to the men's intramural champions list, where the name is printed 'Mark Chestnut (Sigma Alpha Epsilon)' as all-sports champion \u2014 a spelling variant, and a text listing rather than a photograph. Page 234 is fixed by three other names in the same block indexing to it: Mike Bell, Gary Crenshaw and Karen Francis. The only other Chesnut in the volume is a senior portrait, 'WILLIAM G. CHESNUT, Berea', a different person. Nothing in the volume ties either spelling to ASG or shows the treasurer's face. Search 'Chestnut' as well as 'Chesnut' before reopening this."
+  "reason": "The index page number resolves to the men's intramural champions list, where the name is printed 'Mark Chestnut (Sigma Alpha Epsilon)' as all-sports champion — a spelling variant, and a text listing rather than a photograph. Page 234 is fixed by three other names in the same block indexing to it: Mike Bell, Gary Crenshaw and Karen Francis. The only other Chesnut in the volume is a senior portrait, 'WILLIAM G. CHESNUT, Berea', a different person. Nothing in the volume ties either spelling to ASG or shows the treasurer's face. Search 'Chestnut' as well as 'Chesnut' before reopening this."
  },
  {
   "name": "Chris Millay",
@@ -681,23 +681,23 @@
   "file": "https://wkuherald.com/wp-content/uploads/2024/03/dalle-big-red.jpg",
   "url": "https://wkuherald.com/wp-content/uploads/2024/03/dalle-big-red.jpg",
   "logged": "2026-10-07",
-  "reason": "Barred by the editor on 7 October 2026, before it was ever proposed: this is not a photograph. The Herald published it as a synthetic illustration, and its own caption says so. It sits in data/herald-photos.json among 21,304 harvested Herald images with nothing to mark it off from the real ones, so a sweep hunting Big Red or a mascot could land it as a picture of the thing it depicts. A misidentified face is worse than no face; an invented one is worse still, because no part of it is evidence of anything. Keyed to the url so the bar bites rather than staying advisory. Herald caption: \u201cThis image was created by prompting DALL-E, an AI image generator to generate an image of a mascot inspired by Big Red.\u201d"
+  "reason": "Barred by the editor on 7 October 2026, before it was ever proposed: this is not a photograph. The Herald published it as a synthetic illustration, and its own caption says so. It sits in data/herald-photos.json among 21,304 harvested Herald images with nothing to mark it off from the real ones, so a sweep hunting Big Red or a mascot could land it as a picture of the thing it depicts. A misidentified face is worse than no face; an invented one is worse still, because no part of it is evidence of anything. Keyed to the url so the bar bites rather than staying advisory. Herald caption: “This image was created by prompting DALL-E, an AI image generator to generate an image of a mascot inspired by Big Red.”"
  },
  {
-  "name": "Statue \u201cAI Interpretation\u201d (synthetic image, not a photograph)",
+  "name": "Statue “AI Interpretation” (synthetic image, not a photograph)",
   "year": "2023-24",
   "file": "https://wkuherald.com/wp-content/uploads/2024/04/dalle-statue.jpg",
   "url": "https://wkuherald.com/wp-content/uploads/2024/04/dalle-statue.jpg",
   "logged": "2026-10-07",
-  "reason": "Barred by the editor on 7 October 2026, before it was ever proposed: this is not a photograph. The Herald published it as a synthetic illustration, and its own caption says so. It sits in data/herald-photos.json among 21,304 harvested Herald images with nothing to mark it off from the real ones, so a sweep hunting the Guthrie Bell tower or a campus statue could land it as a picture of the thing it depicts. A misidentified face is worse than no face; an invented one is worse still, because no part of it is evidence of anything. Keyed to the url so the bar bites rather than staying advisory. Herald caption: \u201cAI Interpretation\u201d The caption alone would not give it away, but the file is named dalle-statue.jpg and it ran on 4 April 2024 beside the Cherry Hall image barred below, from the same set."
+  "reason": "Barred by the editor on 7 October 2026, before it was ever proposed: this is not a photograph. The Herald published it as a synthetic illustration, and its own caption says so. It sits in data/herald-photos.json among 21,304 harvested Herald images with nothing to mark it off from the real ones, so a sweep hunting the Guthrie Bell tower or a campus statue could land it as a picture of the thing it depicts. A misidentified face is worse than no face; an invented one is worse still, because no part of it is evidence of anything. Keyed to the url so the bar bites rather than staying advisory. Herald caption: “AI Interpretation” The caption alone would not give it away, but the file is named dalle-statue.jpg and it ran on 4 April 2024 beside the Cherry Hall image barred below, from the same set."
  },
  {
   "name": "Cherry Hall with tour guides (synthetic image, not a photograph)",
   "year": "2023-24",
-  "file": "https://wkuherald.com/wp-content/uploads/2024/04/Screenshot-2024-04-04-at-3.39.20\u202fPM.png",
-  "url": "https://wkuherald.com/wp-content/uploads/2024/04/Screenshot-2024-04-04-at-3.39.20\u202fPM.png",
+  "file": "https://wkuherald.com/wp-content/uploads/2024/04/Screenshot-2024-04-04-at-3.39.20 PM.png",
+  "url": "https://wkuherald.com/wp-content/uploads/2024/04/Screenshot-2024-04-04-at-3.39.20 PM.png",
   "logged": "2026-10-07",
-  "reason": "Barred by the editor on 7 October 2026, before it was ever proposed: this is not a photograph. The Herald published it as a synthetic illustration, and its own caption says so. It sits in data/herald-photos.json among 21,304 harvested Herald images with nothing to mark it off from the real ones, so a sweep hunting Cherry Hall, campus tours or the statue could land it as a picture of the thing it depicts. A misidentified face is worse than no face; an invented one is worse still, because no part of it is evidence of anything. Keyed to the url so the bar bites rather than staying advisory. Herald caption: \u201cThis image was generated with Dall-E using a description of Cherry Hall and tour guides standing around the statue.\u201d"
+  "reason": "Barred by the editor on 7 October 2026, before it was ever proposed: this is not a photograph. The Herald published it as a synthetic illustration, and its own caption says so. It sits in data/herald-photos.json among 21,304 harvested Herald images with nothing to mark it off from the real ones, so a sweep hunting Cherry Hall, campus tours or the statue could land it as a picture of the thing it depicts. A misidentified face is worse than no face; an invented one is worse still, because no part of it is evidence of anything. Keyed to the url so the bar bites rather than staying advisory. Herald caption: “This image was generated with Dall-E using a description of Cherry Hall and tour guides standing around the statue.”"
  },
  {
   "name": "John Evans",
@@ -767,7 +767,7 @@
   "year": "2022-23",
   "file": "none proposed",
   "logged": "2026-11-29",
-  "reason": "Checked and rejected, 29 November (photograph run). The Narcan-in-residence-halls article (wkuherald.com/70549) that names him as a resolution author carries one photograph, captioned to Senior Senator Olivia Feck speaking at a January 2023 session \u2014 a different person, not Hensley."
+  "reason": "Checked and rejected, 29 November (photograph run). The Narcan-in-residence-halls article (wkuherald.com/70549) that names him as a resolution author carries one photograph, captioned to Senior Senator Olivia Feck speaking at a January 2023 session — a different person, not Hensley."
  },
  {
   "name": "Garrett Baum",
@@ -823,7 +823,7 @@
   "year": "2019-20",
   "file": "none proposed",
   "logged": "2026-11-29",
-  "reason": "Checked and rejected, 29 November (photograph run), together with Turner Reynolds. 'SGA judicial council \u2018fully functional\u2019 following four nominations' (wkuherald.com/19382), the only wkuherald.com article naming either by title, carries one gallery image with a generic, uncaptioned alt text that does not identify who is pictured \u2014 not usable under this project's identification rule."
+  "reason": "Checked and rejected, 29 November (photograph run), together with Turner Reynolds. 'SGA judicial council ‘fully functional’ following four nominations' (wkuherald.com/19382), the only wkuherald.com article naming either by title, carries one gallery image with a generic, uncaptioned alt text that does not identify who is pictured — not usable under this project's identification rule."
  },
  {
   "name": "Turner Reynolds",
@@ -901,5 +901,227 @@
   "file": "none proposed",
   "logged": "2026-12-03",
   "reason": "Checked 3 December (fourth scheduled run) as Mental Health and Wellbeing Committee Member. A site-restricted web search found only a bill (46-23-S) listing her as co-author, no Herald article or photograph."
+ },
+ {
+  "name": "Alexis Mayne",
+  "year": "2020-21",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Site-restricted wkuherald.com search for her name found no article naming her in SGA's business. No other university source checked carries her."
+ },
+ {
+  "name": "Alexis Mayne",
+  "year": "2021-22",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Same search, same result; see the 2020-21 entry."
+ },
+ {
+  "name": "Jesse Banales",
+  "year": "2021-22",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage of this name found at all, SGA-related or otherwise."
+ },
+ {
+  "name": "Elizabeth DeLozier",
+  "year": "2021-22",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Named only in SGA's own Senate agenda/resolution record (Secretary of the Senate, alongside Speaker Tess Welch, Resolution 5-22-S); no wkuherald.com article surfaced."
+ },
+ {
+  "name": "Danny Vuleta",
+  "year": "2022-23",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "David Darnell",
+  "year": "2023-24",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Turner Reynolds",
+  "year": "2021-22",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Same search, same result; see the 2019-20 entry."
+ },
+ {
+  "name": "Justin Goins",
+  "year": "2021-22",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Brenna Mathews",
+  "year": "2019-20",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Named only in SGA's own Senate minutes (Secretary of the Senate, speaking for Resolution 3-21-S) and an unrelated University of Georgia staff bio for a person of the same name who earned a WKU degree in 2021; no wkuherald.com photograph found."
+ },
+ {
+  "name": "Brenna Mathews",
+  "year": "2020-21",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Same search, same result; see the 2019-20 entry."
+ },
+ {
+  "name": "Jillian Kenney",
+  "year": "2019-20",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Livi Ray",
+  "year": "2023-24",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found; SGA's own minutes congratulate a 'Senator Ray' with no first name given, unconfirmed as this person."
+ },
+ {
+  "name": "Gretchen Light",
+  "year": "2003-04",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Gretchen Light",
+  "year": "2004-05",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Same search, same result; see the 2003-04 entry."
+ },
+ {
+  "name": "Cameron Yancey",
+  "year": "2003-04",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Hunter Sprowles",
+  "year": "2005-06",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Cory Gerald",
+  "year": "2007-08",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found; search instead surfaces a different SGA president, Cory Dodds."
+ },
+ {
+  "name": "Jeremy Glass",
+  "year": "2007-08",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found; search instead surfaces a different university's Makayla Glass."
+ },
+ {
+  "name": "Jacob Miers",
+  "year": "2007-08",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found under this name."
+ },
+ {
+  "name": "Jacob A. Miers",
+  "year": "2008-09",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Same search, same result; see the 2007-08 Jacob Miers entry (same person, the gap list's two spellings)."
+ },
+ {
+  "name": "Corey Bewley",
+  "year": "2008-09",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Corbin Snardon",
+  "year": "2009-10",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Justin McDole",
+  "year": "2012-13",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Justin McDole",
+  "year": "2013-14",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Same search, same result; see the 2012-13 entry."
+ },
+ {
+  "name": "Kara Raley",
+  "year": "2013-14",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found; search instead surfaces a different SGA officer, Kara Lowry, 2018 candidate for Administrative Vice President."
+ },
+ {
+  "name": "Kara Raley",
+  "year": "2014-15",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Same search, same result; see the 2013-14 entry."
+ },
+ {
+  "name": "Amber Daniels",
+  "year": "2014-15",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Amber Daniel",
+  "year": "2015-16",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Same search (surname spelling without the final 's'), same result."
+ },
+ {
+  "name": "Ian Hamilton",
+  "year": "2016-17",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). One wkuherald.com article, 'SGA debates appointment of senator following election discrepancies' (https://wkuherald.com/26227/), names him as 'third student speaker' and Sustainability Committee Chair reading a letter about the Marshall County High School shooting. Text only; the article carries no photograph of him."
+ },
+ {
+  "name": "Ian Hamilton",
+  "year": "2017-18",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Same article and result; see the 2016-17 entry."
+ },
+ {
+  "name": "Helen Vickrey",
+  "year": "2016-17",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Chase Coffey",
+  "year": "2016-17",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Devan Richardson",
+  "year": "2017-18",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Caroline Simpson",
+  "year": "2018-19",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found; search instead surfaces a different SGA figure, Caroline Yates, and an unrelated Herald reporter, Libby Simpson."
+ },
+ {
+  "name": "Josh Zaczek",
+  "year": "2018-19",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found under the full name. A February 2020 SGA Senate minutes PDF names a surname-only 'Senator Zaczek' speaking in favor of a nominee, unconfirmed as this person."
+ },
+ {
+  "name": "Josh Zaczek",
+  "year": "2019-20",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Same search, same result; see the 2018-19 entry."
+ },
+ {
+  "name": "Hope Wells",
+  "year": "2019-20",
+  "file": "https://wkuherald.com/wp-content/uploads/2018/09/d392b5ed48f3aadcf0846ddbee54486d-900x675.jpg",
+  "reason": "Checked 4 December 2026 (scheduled run). Found named as CHHS Senator in 'Election brings in new SGA leadership' (https://wkuherald.com/23365/), dated by its post ID to September 2018 (2018-19, not the 2019-20 SAVES Committee Head role the gap list carries for her). The article's only photograph is a group shot of the newly elected Senate at a Chambers celebration, captioned only 'The newly elected senators for Student Government Association were announced at a celebration in the Senate Chambers Tuesday night,' with no individual names. Cannot confirm which face is hers in a crowd of roughly twenty people, so per the no-misidentification rule this is not usable as her portrait."
  }
 ]
