@@ -1291,5 +1291,143 @@
   "year": "2015-16",
   "file": "",
   "reason": "Checked 4 December 2026 (scheduled run, second pass). No wkuherald.com article names a Temple Ricke; the only near-match, Molly Ricke, is a different, much later senator (sworn in January 2025) with a different first name. No lead, no photograph."
+ },
+ {
+  "name": "Tim Howard",
+  "year": "2004-05",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). A site-restricted wkuherald.com search for 'Tim Howard' SGA turns up nothing; the site's index does not reach back to 2004-05 at all for this name. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Mark Henry",
+  "year": "2004-05",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Mark Henry in SGA's Information Technology Director role; the only Henry-adjacent hit is an unrelated 'Mark Reeves' candidate document. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Amelia Bice",
+  "year": "2004-05",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names an Amelia Bice; the only near-match is an unrelated 'Amelia Tucker' on a current committee roster. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Josh Fries",
+  "year": "2006-07",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Josh Fries in connection with SGA. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Tony Wong",
+  "year": "2007-08",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Tony Wong in connection with SGA. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Samantha Hughey",
+  "year": "2007-08",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Samantha Hughey; the only near-match is Sandra Hughey, a Student Activities staff member (Assistant Director of Student Activities-Operations), a different person in a different role. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Cacy A. Schooler",
+  "year": "2007-08",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Cacy Schooler under either spelling tried. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Sarah Howell",
+  "year": "2009-10",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Sarah Howell in SGA; the only hit is an unrelated current WKU IT staff listing (Lead Security Technology Engineer), a different person. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Art Scisney",
+  "year": "2009-10",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names an Art Scisney in connection with SGA. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Allie Payne",
+  "year": "2014-15",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names an Allie Payne; the recurring Payne in SGA coverage of other years is Madison Payne, a different senator. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Amarah Reed",
+  "year": "2016-17",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names an Amarah Reed; the Reeds who do recur in SGA coverage (Donte Reed, Garrison Reed) and the Herald reporter Bailey Reed are all different people. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Hayden Skinner-Fine",
+  "year": "2016-17",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Hayden Skinner-Fine in connection with SGA. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "John (Jack) McKinney",
+  "year": "2016-17",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Jack or John McKinney in SGA; the only McKinneys who recur are Gregory McKinney (1974-75 student regent, already portrayed elsewhere) and an unrelated Jason McKinney on a university committee. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Lane (Caroline) Simpson",
+  "year": "2016-17",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Caroline or Lane Simpson as a Judicial Council associate justice. Directly read 'WKU Student Government Association selects Judicial Council committee heads' (wkuherald.com/72365/, 30 Aug 2023): its one photo is an uncaptioned general SGA-meeting shot, and the Judicial Council members it names (Ashley Ranger, Anna Kate Hardin, Ellen Henderson, Morgan Gammons, Garrison Reed) do not include Simpson, confirming that article is the wrong year regardless. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Cody Cox",
+  "year": "2016-17",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Cody Cox as SGA chief justice; the chief justices that do recur in search results (Dajana Crockett, Isaac Keller, Sophie Stirling, Blake Graham) are all different people in different years. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Luke Edmunds",
+  "year": "2016-17",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). SGA's own April 2018 Senate minutes list a Luke Edmunds as a student speaker reading a passage, not as a senator. Directly read 'SGA, University Senate appoints new members' (wkuherald.com/31220/, 21 Sep 2016): the article has no photographs at all, and does not name Edmunds (it covers other appointees). No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Nathan Cherry",
+  "year": "2016-17",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). SGA's own April 2017 Senate minutes confirm Nathan Cherry as Speaker of the Senate that spring, but no wkuherald.com article covers his speakership with a photograph; the one Herald hit naming him (an election-results list) is text only. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Smita Peter",
+  "year": "2017-18",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Smita Peter in connection with SGA. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Lucas Knight",
+  "year": "2017-18",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). One wkuherald.com article names him ('SGA, University Senate appoints new members', wkuherald.com/31220/, 21 Sep 2016 — 'Lucas Knight was selected to be a senator after a miscommunication...left the senate one representative short'), confirming the office, but directly read in full: the article carries no photographs at all. No portrait.",
+  "file": ""
+ },
+ {
+  "name": "Matthew Johnson",
+  "year": "2019-20",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Matthew Johnson; confirmed only in SGA's own February 2020 Senate minutes as Academic and Student Affairs Committee Head. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Erika Puhakka",
+  "year": "2020-21",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). wkuherald.com covers her confirmation as Judicial Council Associate Justice ('SGA confirms two justices, passes six spending bills', wkuherald.com/20751/, 10 Apr 2019) and a later constitutional-amendment bill she co-authored, but directly read in full: the April 2019 article's only photo shows Isaac Keller being sworn in as Chief Justice, not Puhakka. No portrait for the 2020-21 Chief Justice role.",
+  "file": ""
+ },
+ {
+  "name": "Jason Herlick",
+  "year": "2021-22",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Jason Herlick in connection with SGA. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Tyreesha Morris",
+  "year": "2025-26",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass), re-confirming the 3 December finding with the site-restricted search method rather than the earlier general one. One Herald election story lists her by name and office ('Gordon Ford College of Business Senator - Tyreesha Morris'), text only; SGA's own minutes and legislation list her as a co-sponsor and committee vice chair. No article photo names or shows her. No portrait.",
+  "file": ""
  }
 ]
