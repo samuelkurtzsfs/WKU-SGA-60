@@ -7729,6 +7729,28 @@ exercised here), a run at this cadence mostly reproduces the same negative resul
 this trigger less often, or pointing a run at one of this file's other open items (§8) instead of
 photographs, until the network state actually changes.
 
+### Photograph run of 6 December (second scheduled): both gates retested cold and closed, roughly 40 previously-unmentioned officer-gap names identified, five checked with no photograph
+
+Baseline reconfirmed by `scripts/portrait_gap.py`: 186 of 885 cabinet/Senate slots still lack a
+portrait, held by 156 people, 155 with no portrait anywhere; all four priority-one presidents and
+every president/regent leader entry still carry one. `cgi/viewcontent.cgi` (tried three times, 3
+seconds apart, against the 2003 Talisman "About Face") and `web.archive.org` (both `curl` and
+`WebFetch`) were both closed throughout this run, matching the morning run the same day.
+
+Diffed the current 186-name gap list against every name this file already mentions and found
+about 40 with no prior record — mostly 1990s-2000s names that need the closed PDF gate and
+couldn't be attempted. Of the handful recent enough to try on the open web: Jesse Banales
+(2021-22) turns up only in a Senate agenda line, no photograph; ShyAnte'e Williams (2022-23) only
+as a bill author, no photograph; Chase Coffey (2016-17) is named in a Herald election story whose
+only photograph captions different people; Jack McKinney and Caroline Simpson (2016-17 associate
+justices) turn up a same-name Senate-minutes mention with no title and no photograph; Jenna
+Haugen (2005-06) matches only a same-named WKU alumna's later faculty bio, not an SGA source. No
+caption-level confirmation for any of them. Full detail in
+`.research/photo-run-2026-12-06-scheduled-second.md`.
+
+No file in `data/photos.json` or `data/photos/` changed. `build.py` and `check_data.py` both pass
+clean. Landed on `research-photos`.
+
 ## 9. Restarting a session
 
 ```bash
