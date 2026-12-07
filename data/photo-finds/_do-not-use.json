@@ -1483,5 +1483,53 @@
   "year": "2007-08",
   "reason": "Checked 4 December 2026 (scheduled run, fourth pass). No local Herald-index hit, zero wkuherald.com search results for the name in any spelling tried. The TopSCHOLAR gate, which would be the route into the 2007-08 Herald and Talisman, is still closed. No lead, no photograph.",
   "file": ""
+ },
+ {
+  "name": "Alan Jackson",
+  "year": "1980-81",
+  "file": "",
+  "reason": "Logged 7 December 2026 (scheduled run) from an earlier exhaustive search recorded only in data/photo-finds/n8087-notes.json, never copied here. 1980-82 Talisman indexes checked: in the 1980 volume the only two photographs reachable under his name both hide his face (a tutoring feature shot from behind, and a Hallowe’en-mask portrait); the 1981 index lists no page numbers for him at all; the 1982 index gives one page, a fraternity pledging feature, where he is named in the text but is in none of the four photographs on the spread. He was a senior in 1982, so no volume afterward could hold a class portrait. No usable photograph exists in reach."
+ },
+ {
+  "name": "Kim Robertson",
+  "year": "1983-84",
+  "file": "",
+  "reason": "Logged 7 December 2026 (scheduled run) from an earlier exhaustive search recorded only in data/photo-finds/n8087-notes.json, never copied here. Read off the 1984 Talisman index at the exact alphabetical position (p. 377): the surname run goes straight from Robertson, Cathy Lynn to Robertson, Lee with no Kim or Kimberly between them. The 1984 volume has no Associated Student Government group photograph or roster that year to catch her either way. No lead, no photograph."
+ },
+ {
+  "name": "John Holland",
+  "year": "1983-84",
+  "file": "",
+  "reason": "Logged 7 December 2026 (scheduled run) from an earlier exhaustive search recorded only in data/photo-finds/n8087-notes.json, never copied here. Read off the 1984 Talisman index at the exact alphabetical position (p. 373): the surname does not appear at all between Holcomb and Hollenbeck. He held this office in both 1983-84 and 1984-85, so the 1985 volume is the other book that could hold him (see the separate 1984-85 entry). No lead, no photograph in the 1984 volume."
+ },
+ {
+  "name": "John Holland",
+  "year": "1984-85",
+  "file": "",
+  "reason": "Logged 7 December 2026 (scheduled run) from an earlier exhaustive search recorded only in data/photo-finds/n8087-notes.json, never copied here. Read off the 1985 Talisman index at the exact alphabetical position: the surname does not appear in that volume either, the same result as the 1983-84 entry above for his other year in the same office. No lead, no photograph."
+ },
+ {
+  "name": "Connie Hoffmann",
+  "year": "1984-85",
+  "file": "",
+  "reason": "Logged 7 December 2026 (scheduled run) from an earlier exhaustive search recorded only in data/photo-finds/n8087-notes.json, never copied here. Read off both the 1985 Talisman index (between Hoffelder and Hofman, nothing there) and the 1984 index (four other Hoffmans listed, no Connie) at the exact alphabetical position. Those are the two volumes that could hold her 1984-85 term as Secretary. No lead, no photograph."
+ },
+ {
+  "name": "Melody Murphy",
+  "year": "1981-82",
+  "file": "",
+  "reason": "Logged 7 December 2026 (scheduled run) from an earlier exhaustive search recorded only in data/photo-finds/n8087-notes.json, never copied here. The 1982 Talisman index gives her one page, the Associated Student Government group spread, where she is one of thirty people in a frame no crop can isolate a face from; she sat for no individual class portrait. Not in the 1980 or 1981 name indexes at all, and not in the 1983 ASG photograph’s named caption (her 1982-83 seat was Graduate Representative, outside the undergraduate grids). No usable photograph exists in reach."
+ },
+ {
+  "name": "Doug Ball",
+  "year": "1981-82",
+  "file": "",
+  "reason": "Logged 7 December 2026 (scheduled run) from an earlier exhaustive search recorded only in data/photo-finds/n8087-notes.json, never copied here. The 1982 Talisman index gives three pages, all opened: a costume feature with a photograph of someone else, the Associated Student Government group spread where he is uncuttable eighth-of-eight in a row, and a Greek-chapter photograph whose full caption names thirty-two members without him. No class portrait in 1982; the 1980 and 1981 indexes list him with no page numbers at all. No usable photograph exists in reach."
+ },
+ {
+  "name": "Mark Smith",
+  "year": "1981-82",
+  "file": "",
+  "reason": "Logged 7 December 2026 (scheduled run) from an earlier exhaustive search recorded only in data/photo-finds/n8087-notes.json, never copied here. He is in the 1982 Associated Student Government group photograph, the single strongest positional slot in that frame, but still not cuttable as an individual portrait at the resolution available. The name itself defeats identification beyond that: three or four different Mark/Mark H./Mark Anthony Smiths are enrolled in the surrounding years with no hometown or middle name in the officer record to separate the right one. No face should be attached to this name without a source that narrows it further."
  }
 ]
