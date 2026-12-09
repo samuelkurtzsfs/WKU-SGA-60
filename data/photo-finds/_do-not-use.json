@@ -1531,5 +1531,203 @@
   "year": "1981-82",
   "file": "",
   "reason": "Logged 7 December 2026 (scheduled run) from an earlier exhaustive search recorded only in data/photo-finds/n8087-notes.json, never copied here. He is in the 1982 Associated Student Government group photograph, the single strongest positional slot in that frame, but still not cuttable as an individual portrait at the resolution available. The name itself defeats identification beyond that: three or four different Mark/Mark H./Mark Anthony Smiths are enrolled in the surrounding years with no hometown or middle name in the officer record to separate the right one. No face should be attached to this name without a source that narrows it further."
+ },
+ {
+  "name": "Carla Dotson",
+  "year": "1966-67",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/1966-1970-notes.json, dated 10 November 2026, never copied here. The only Associated Students photograph that could hold her, the 1967 Talisman group portrait on printed p. 136 (dlsc_ua_records/382), names 26 people by row and does not include her name at all, nor do any of the four facing committee photographs on p. 137. No lead, no photograph."
+ },
+ {
+  "name": "Patricia Lanning",
+  "year": "1966-67",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/1966-1970-notes.json, dated 10 November 2026, never copied here. The 1967 Talisman group portrait on printed p. 136 (dlsc_ua_records/382) does name her, as 'Pat Lanning', in its second row, but that row is one of the photograph's two standing rows, which checked against a pixel grid do not resolve to a safe left-to-right reading; every other name already on file from that same row traces to a different photograph entirely, which is itself evidence the row has never been safely readable. Not used."
+ },
+ {
+  "name": "Pat Smith",
+  "year": "1966-67",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/1966-1970-notes.json, dated 10 November 2026, never copied here. Not named anywhere on the 1967 Talisman's Associated Students group photograph (printed p. 136, dlsc_ua_records/382) or any of the four facing committee photographs on p. 137. No lead, no photograph."
+ },
+ {
+  "name": "Mike McDaniel",
+  "year": "1967-68",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/1966-1970-notes.json, dated 10 November 2026, never copied here. His own cited source, the 1967-68 officers roster (UA3/3/1, dlsc_ua_records/508), was read in full and is a typed address list with no photograph of any kind. The 1968 Talisman's Associated Students section (dlsc_ua_records/384, pp. 152-155) was also read page by page as rendered images; its group photograph is captioned by row and does not name him. No lead, no photograph."
+ },
+ {
+  "name": "Chris Gaddis",
+  "year": "1988-89",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n8892-notes.json. A whole-volume OCR sweep of all six Talismans covering 1988-1993 (1,472 leaves, 127,157 lines of text, checked at the exact alphabetical position with fuzzy matching for scan damage) found him in no portrait grid of any of the six volumes and found no trace of the surname elsewhere in them either. No lead, no photograph."
+ },
+ {
+  "name": "Mickie Hennig",
+  "year": "1988-89",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/leadership-notes.json and n8892-notes.json. Her full name, Kathryn Michelle Hennig, carries one index entry in the 1987 Talisman, p. 316, the Juniors divider page; that page was pulled and read at full resolution and carries a pull quote signed with her name but its only photograph is an unrelated overhead shot of a print sale in the Downing University Center. The whole-volume OCR sweep of 1988-1993 (see Chris Gaddis, same year) independently found her in no portrait grid of any of those six books either. No lead, no photograph."
+ },
+ {
+  "name": "Trent Lyda",
+  "year": "1992-93",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n8892-notes.json. A whole-volume sweep of the 1993 and 1994 Talismans (checked at the exact alphabetical position, with the near-alphabet neighbours on both sides recorded so the result can be audited without reopening the volumes) found him absent from both digitised Talisman grids. No lead, no photograph."
+ },
+ {
+  "name": "Derrek Duncan",
+  "year": "1993-94",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n8892-notes.json and n9396-notes.json. He is named only once in the digitised record, in a 'Congratulations 1994-95 Spirit Masters' advertisement in the Herald of 22 September 1994 that lists the whole class of names with no photograph at all, and the project's own Spirit Masters photograph sweep for that same class year never turned up a frame for him. The whole-volume Talisman OCR sweep of 1988-1993 also found him in no portrait grid. No lead, no photograph."
+ },
+ {
+  "name": "Derek Duncan",
+  "year": "1994-95",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9396-notes.json. The only documented identification for this Judicial Council member is the same 1994-95 Spirit Masters name list that carries his brother Derrek's name with no photograph attached to any name on it, and that lead is independently closed by the project's Spirit Masters sweep. No lead, no photograph."
+ },
+ {
+  "name": "Bonnie Newton",
+  "year": "1994-95",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9396-notes.json. The whole digitised Herald of 1993-1996 carries exactly two substantive mentions of her, a candidate list of 19 April 1994 and a quoted SGA story of 29 September 1994, both text with no accompanying photograph; a third hit under the surname is an unrelated faculty member. She is absent from the 1993 and 1994 Talisman indexes. No lead, no photograph."
+ },
+ {
+  "name": "Jeff Baker",
+  "year": "1994-95",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9396-notes.json. Four separate Herald items from autumn 1994 name and quote him, none with a photograph, and the Talismans of that span do not reach him either. wkuherald.com's search API was also queried under the full name and the bare surname on 20 October 2026 and returned zero posts, confirmed again rather than assumed because his years predate that site's roughly-2003 coverage. No lead, no photograph."
+ },
+ {
+  "name": "Terra Swanson",
+  "year": "1995-96",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9396-notes.json. The Herald's election preview of 19 April 1994 names her as an unopposed college representative, text only; her two other appearances in the digitised Herald of 1993-1996 are a sorority membership list and two unrelated calendar items about a residence hall of a similar name. She is absent from the Talisman indexes covering her years. No lead, no photograph."
+ },
+ {
+  "name": "Steve Roadcap",
+  "year": "1995-96",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9396-notes.json, p95-notes.json and leadership-notes.json. The single most quoted man in the whole 1990s cluster: thirty-seven separate Herald passages in 1993-1996 and thirteen more in 1997-1998, covering his campus clean-up, his unopposed treasurer campaign and his committee work, and every one of them is text. Two sightings are specifically typographic pull-quote or sidebar attributions with no frame attached. No lead, no photograph."
+ },
+ {
+  "name": "Steve Roadcap",
+  "year": "1996-97",
+  "file": "",
+  "reason": "Logged 9 December 2026, same finding as the 1995-96 entry above for his second office (Treasurer): the same fifty Herald passages cover this year too and none carries a photograph."
+ },
+ {
+  "name": "Steve Roadcap",
+  "year": "1997-98",
+  "file": "",
+  "reason": "Logged 9 December 2026, same finding as the 1995-96 entry above for his third office (Judicial Foreman): he lost re-election as treasurer in April 1997 and is covered as the sitting officer through that spring, still without a photograph anywhere in the digitised record."
+ },
+ {
+  "name": "Margaret Carter",
+  "year": "1995-96",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n8892-notes.json. A composite portrait naming a 'Peggy C. Carter' was found and positively ruled out as a different woman (the Herald calls this officer Margaret, never Peggy, and her age and class do not fit the composite's subject). A separate whole-volume Talisman sweep covering 1992-1997 independently confirms her absent from both volumes' portrait grids under Margaret Carter. A local index check against the full Herald index found thirteen Carter hits, eleven of them the reporter Carter Pence and the other two unrelated men. No lead, no photograph."
+ },
+ {
+  "name": "Cindy Chiapetta",
+  "year": "1995-96",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9396-notes.json. Three appearances in the digitised Herald of 1993-1996, none naming student government and none carrying a photograph; she is absent from the 1993 and 1994 Talisman indexes, and the Talisman did not publish again until 2003. A local Herald-index check under her surname returned no hits at all. No lead, no photograph."
+ },
+ {
+  "name": "Andy Gailor",
+  "year": "1996-97",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9396-notes.json. Ten passages in the 1993-1996 Herald and fourteen more in 1997 name and quote him at length, every one of them text with no accompanying photograph. No lead, no photograph."
+ },
+ {
+  "name": "Andy Gailor",
+  "year": "1997-98",
+  "file": "",
+  "reason": "Logged 9 December 2026, same finding as the 1996-97 entry above for his second year in the same Legislative Research chairmanship: every one of the dozens of Herald mentions through 1997-98 is text, with no photograph found."
+ },
+ {
+  "name": "Kip Carr",
+  "year": "1996-97",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9396-notes.json. Three Herald sightings under his name (two letters and a pull quote run beside a picture of broadcast equipment, not of him) are all typographically poll-like but none is an actual poll portrait, and none carries a frame of his own. No lead, no photograph."
+ },
+ {
+  "name": "Callie Varner",
+  "year": "1997-98",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9396-notes.json. Six passages in the 1993-1996 Herald quote her at length, including as the lead of a feature on students at the 1996 Republican convention, and every one is text with no photograph. A local Herald-index check under her surname returned no hits at all, and the Talisman did not publish between the 1994 and 2003 volumes. No lead, no photograph."
+ },
+ {
+  "name": "Jenny Stith",
+  "year": "1997-98",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9701-notes.json. Her years predate wkuherald.com's roughly-2003 coverage, confirmed by querying its search API under her full name and bare surname on 20 October 2026, which returned zero posts; the Talisman did not publish between the 1994 and 2003 volumes, so no yearbook reaches her term either. No lead, no photograph."
+ },
+ {
+  "name": "Jenny Stith",
+  "year": "1998-99",
+  "file": "",
+  "reason": "Logged 9 December 2026, same finding as the 1997-98 entry above for her second year in office (Justice, Judicial Council): no route reaches this span and no photograph has been found."
+ },
+ {
+  "name": "Jason Cole",
+  "year": "1997-98",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9396-notes.json. His name does not occur once in the 264 digitised Heralds of 1993-1996; four 1997-1998 hits are text only. The 1993 and 1994 Talisman indexes carry no Jason Cole. No lead, no photograph."
+ },
+ {
+  "name": "Jason Cole",
+  "year": "1998-99",
+  "file": "",
+  "reason": "Logged 9 December 2026, same finding as the 1997-98 entry above for his second office (Justice, Judicial Council): no photograph has been found in any source that reaches him."
+ },
+ {
+  "name": "Jamie Fite",
+  "year": "1997-98",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9396-notes.json and p95-notes.json. Eight Herald passages across 1994-1997 name and quote her at length, including the April 1997 election results box for the secretary's race she won, and every one is text; the election page that would most expect a candidate photograph carries none. No lead, no photograph."
+ },
+ {
+  "name": "Larry Murphy",
+  "year": "1998-99",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in .research/photo-run-2026-10-09-third.md. No Talisman was published for his term (the collection's own header note gives the run as 1924-1994 then 2003 onward, a publication gap, not a crawl gap). The full Herald index was grepped for his surname against SGA/ASG/Student Government context and returned two hits, Cathy Murphy (1976) and Donna Murphy, neither him. No lead, no photograph."
+ },
+ {
+  "name": "Matt Bogard",
+  "year": "1998-99",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9701-notes.json. Herald coverage of his committee's work and three later letters to the editor (2001, 2003, 2003) are all text, the letters each printed under a cartoon rather than a photograph of him. No lead, no photograph."
+ },
+ {
+  "name": "Amanda Cole",
+  "year": "1998-99",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9701-notes.json. Searched across all 800 digitised College Heights Heralds from 1993 to 2005, 13,818 pages of OCR with fuzzy matching for newsprint misreadings: not one occurrence of her name. The paper records her two offices without ever naming her. No lead, no photograph."
+ },
+ {
+  "name": "Tim Hatton",
+  "year": "1998-99",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9701-notes.json. Seven Herald appearances across 1997-1998 name and quote him, every one of them text, including the page carrying his longest quotation. No lead, no photograph."
+ },
+ {
+  "name": "Sally Eilerman",
+  "year": "1998-99",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9701-notes.json. Her years predate wkuherald.com's roughly-2003 coverage, confirmed by querying its search API under her full name and bare surname on 20 October 2026, which returned zero posts; her Herald quotes on rebuilding the Hillraisers are text only, and no yearbook was published for her term. No lead, no photograph."
+ },
+ {
+  "name": "Jeff Baynham",
+  "year": "1998-99",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9701-notes.json and p95-notes.json. His years predate wkuherald.com's roughly-2003 coverage; querying its search API under his full name and bare surname on 20 October 2026 returned only two unrelated hits sharing the surname. His Herald quotes on rebuilding SGA's web site are text only, and no yearbook was published for his term. No lead, no photograph."
+ },
+ {
+  "name": "Joe Murrell",
+  "year": "1998-99",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9701-notes.json. Searched across all 800 digitised College Heights Heralds from 1993 to 2005, 13,818 pages of OCR with fuzzy matching for newsprint misreadings: not one occurrence of his name. The paper records his office without ever naming him. No lead, no photograph."
  }
 ]
