@@ -1,37 +1,6 @@
 {
  "leaders": [
   {
-   "year": "2026-27",
-   "name": "Amelia Tucker",
-   "file": "2026-27-amelia-tucker.jpg",
-   "src": {
-    "label": "wkuherald.com, \"Homecoming queen candidates on the crown,\" 10 Nov 2026, photo by Natasha Gomez, captioned \"WKU senior Amelia Tucker, agriculture major, is sponsored by the Student Government Association.\"",
-    "url": "https://wkuherald.com/99332/news/news-campus-life/homecoming-queen-candidates-on-the-crown/"
-   },
-   "note": "Tucker is a sitting senator of the 26th Senate (sworn in 28 April 2026) who also serves as Parliamentarian; the Herald's homecoming feature photographed and captioned her by name as SGA's sponsored candidate. Single-subject portrait, identity not in doubt."
-  },
-  {
-   "year": "2025-26",
-   "name": "Carter Smith",
-   "file": "2026-27-carter-smith.jpg",
-   "src": {
-    "label": "Herald, 23 Sep 2026 - SGA hears guest speaker, moves forward with improved bus tracking resolution; photograph by Natasha Gomez, captioned as Sophomore Senator Carter Smith being sworn in at the Senate's fourth meeting of fall 2026.",
-    "url": "https://wkuherald.com/97612/news/news-campus-government/sga-hears-guest-speaker-moves-forward-with-improved-bus-tracking-resolution/"
-   },
-   "note": "No photograph specific to 2025-26, the year he served as freshman senator, is on file; this portrait from his September 2026 swearing-in as sophomore senator is reused here, as the same person's only photograph on file, matching the file already published for 2026-27."
-  },
-  {
-   "year": "1990-91",
-   "name": "Stacy Kitchens",
-   "file": "1990-91-stacy-kitchens.jpg",
-   "quality": "soft, group crop",
-   "src": {
-    "label": "1991 Talisman, p. 185, Associated Student Government group photograph, captioned \"Front: ... Staci J. Kitchens, K. Ashley Means, Deanna L. Mills\"",
-    "url": "https://digitalcommons.wku.edu/dlsc_ua_records/415/"
-   },
-   "note": "Ten people in two rows of five, and the caption names ten; the back row (Allison N. Ade, Mary Susan Bunce, Gregory L. Willoughby, Donald Smith, Mark Miller) runs woman, woman, man, man, man in the photograph, which fixes the front row's order left to right too. Kitchens is third of the five women in front, the central figure with the floral waist wrap. The yearbook spells her given name 'Staci'; SGA's own minutes of 13 Nov 1990 (already cited in years.json for this year) spell it 'Stacy'. Filed under the years.json spelling; the discrepancy is noted here, not corrected there."
-  },
-  {
    "year": "1966-67",
    "name": "Carmen Ann Willoughby",
    "file": "1966-67-carmen-willoughby.jpg",
@@ -2237,6 +2206,15 @@
    }
   },
   {
+   "year": "1974-75",
+   "name": "Tom Hayes",
+   "file": "1974-75-tom-hayes.jpg",
+   "src": {
+    "label": "1975 Talisman, p. 406, freshman class feature on dorm life. The caption names Jay Keffer as president, marked \"(right)\", and Tom Hayes as vice-president, and says the two hold the freshmen seats on the Associated Student Government. Only two people are in the frame, so the left-hand figure is Hayes. The article's opening lines describe the pair as one white and one black; the man cropped here is the Black of the two.",
+    "url": "https://archive.org/details/talisman1975west/page/n410/mode/1up"
+   }
+  },
+  {
    "year": "1975-76",
    "name": "Becky Blair",
    "file": "1975-76-becky-blair.jpg",
@@ -2414,6 +2392,15 @@
    "src": {
     "label": "1973 Talisman, p. 455, freshman class portraits",
     "url": "https://archive.org/details/talisman1973west"
+   }
+  },
+  {
+   "year": "1975-76",
+   "name": "John Evans",
+   "file": "1975-76-john-evans.jpg",
+   "src": {
+    "label": "1976 Talisman, p. 308, Young Democrats group photograph. The caption lists the front row as Tom Hayes, Steve Smith, Patricia Cook, Rickie Johnson and John David Evans. That row is five people seated on the ground, separate from the standing rows behind, and its leftmost figure is the group's one Black man. The 1975 Talisman, p. 406, records Tom Hayes, named first here, as the Black of the two freshman class officers, so the row runs left to right and Evans is its fifth and last figure. Confirmed independently against the juniors portrait grid at p. 378 of the same volume, which carries an individual captioned portrait of John D. Evans of Prestonsburg showing the same bearded man; the volume's index lists one John David Evans Jr., at pp. 63, 308 and 378, p. 63 being the ASG attendance roll that records him in Congress.",
+    "url": "https://archive.org/details/talisman1976west/page/n312/mode/1up"
    }
   },
   {
@@ -2765,6 +2752,15 @@
    "src": {
     "label": "1978 Talisman, p. 370, senior class portrait, \"CATHY MURPHY, Government and Public Relations, Owensboro\". The volume's own index files this portrait under Mary Catherine Murphy, pp. 34, 276, 370, 427 — p. 34 being the ASG page that names her vice president. A second student, Cathy Renee Murphy of Louisville, is indexed separately at p. 401 and is not this person.",
     "url": "https://archive.org/details/talisman1978west/page/n373/mode/1up"
+   }
+  },
+  {
+   "year": "1977-78",
+   "name": "David Bass",
+   "file": "1977-78-david-bass.jpg",
+   "src": {
+    "label": "1978 Talisman, p. 34, photo by Lewis Gardner captioned \"A Light Moment in an ASG Meeting,\" crediting laughter to president Bob Moore and smiles to activities vice president David Bass, secretary Sharon May and vice president Cathy Murphy. The standing, laughing man is Moore, whose own portrait is on file separately; the cropped face is the seated man in sunglasses, identified by elimination as Bass since the other two named, May and Murphy, are both women already pictured elsewhere in this file.",
+    "url": "https://archive.org/details/talisman1978west/page/n37/mode/1up"
    }
   },
   {
@@ -3881,6 +3877,15 @@
    "src": {
     "label": "1986 Talisman, p. 295, senior class portraits",
     "url": "https://archive.org/details/talisman1986west"
+   }
+  },
+  {
+   "year": "1984-85",
+   "name": "Connie Hoffmann",
+   "file": "1984-85-connie-hoffmann.jpg",
+   "src": {
+    "label": "1985 Talisman (What Did You Expect?), p. 205, the second of two Associated Student Government group photographs. Caption: FRONT ROW: Beth O'Donnell, Barbara Rowland, Patty Erie, Julie DeBoy, Connie Hoffman. SECOND ROW: Bill Veneman, John M. Holland, Julie Lippert, Danny Broderick, Beverly Kirk. BACK ROW: Sean A. Peck, Timothy S. Todd, Don L. De Armond, Dorothy Metzmeier, James C. Watkins, Daniel Rodriguez. The front row is five women seated in a single unambiguous band, named in the same left-to-right order as the caption; she is fifth and last, at the right. The caption spells her \"Hoffman,\" one n, matching the one-n byline years.json already flags from her own pre-office Herald letters; the same page's Interhall Council photograph, naming her again in its front row, spells it \"Hoffmann,\" two n's, matching ASG's own minutes. Three of the other four names in this photograph's second row are already on file as 1984-85 ASG officers from independent sources — John M. Holland (Public Relations Vice-President), Julie Lippert (Administrative Vice-President) and Danny Broderick (senior class president and book-exchange co-chair) — corroborating that this photograph is the year's real ASG officer corps and not a differently-captioned group.",
+    "url": "https://digitalcommons.wku.edu/dlsc_ua_records/409/"
    }
   },
   {
@@ -5430,6 +5435,17 @@
     "label": "1990 Talisman, p. 162, Associated Student Government (cropped from a group photo). No photograph specific to 1990-91 is on file, so this portrait, from 1989-90, is reused here.",
     "url": "https://digitalcommons.wku.edu/dlsc_ua_records/414/"
    }
+  },
+  {
+   "year": "1990-91",
+   "name": "Stacy Kitchens",
+   "file": "1990-91-stacy-kitchens.jpg",
+   "quality": "soft, group crop",
+   "src": {
+    "label": "1991 Talisman, p. 185, Associated Student Government group photograph, captioned \"Front: ... Staci J. Kitchens, K. Ashley Means, Deanna L. Mills\"",
+    "url": "https://digitalcommons.wku.edu/dlsc_ua_records/415/"
+   },
+   "note": "Ten people in two rows of five, and the caption names ten; the back row (Allison N. Ade, Mary Susan Bunce, Gregory L. Willoughby, Donald Smith, Mark Miller) runs woman, woman, man, man, man in the photograph, which fixes the front row's order left to right too. Kitchens is third of the five women in front, the central figure with the floral waist wrap. The yearbook spells her given name 'Staci'; SGA's own minutes of 13 Nov 1990 (already cited in years.json for this year) spell it 'Stacy'. Filed under the years.json spelling; the discrepancy is noted here, not corrected there."
   },
   {
    "year": "1990-91",
@@ -9429,6 +9445,15 @@
   },
   {
    "year": "2010-11",
+   "name": "Kaylee Egerer",
+   "file": "2010-11-kaylee-egerer.jpg",
+   "src": {
+    "label": "College Heights Herald, 22 Feb 2011; the caption names \"Kaylee Egerer, Campus Improvements Chair,\" celebrating after Resolution 2-11-S, the DUC renovation measure, passed - the exact committee chairmanship and source (Herald, 22 Feb 2011) years.json cites for her in 2010-11. The same file is also used for 2011-12, when she was Speaker of the Senate; no photograph specific to that later year is on file.",
+    "url": "https://wkuherald.com/52606/news/sga-passes-duc-renovations-resolution/"
+   }
+  },
+  {
+   "year": "2010-11",
    "name": "Kendrick Bryan",
    "file": "2009-10-kendrick-bryan.jpg",
    "src": {
@@ -9531,8 +9556,8 @@
    "name": "Kaylee Egerer",
    "file": "2010-11-kaylee-egerer.jpg",
    "src": {
-    "label": "College Heights Herald, 22 Feb 2011; the caption names \"Kaylee Egerer, Campus Improvements Chair,\" celebrating after Resolution 2-11-S, the DUC renovation measure, carried at the meeting of 22 February 2011 - the committee chairmanship the archive records for her in 2010-11, not this year, when she was Speaker of the Senate. The 2010-11 portrait is reused here; no photograph specific to 2011-12 is on file.",
-    "url": "https://wkuherald.com/52606/news/sga-passes-duc-renovations-resolution/"
+    "label": "College Heights Herald, 22 Feb 2011 (only picture found)",
+    "url": "https://wkuherald.com/wp-content/uploads/2011/02/42e801cc54308957204750442fe9e6b4.jpg"
    }
   },
   {
@@ -9542,6 +9567,15 @@
    "src": {
     "label": "College Heights Herald 85:39, 23 March 2010, p. 5 (black and white, cut from a newspaper page scan). Kendrick Bryan held Executive Vice President in 2010-11; the archive's record notes: “Re-elected unopposed to a second term as EVP for 2011-12.” This portrait, from 2009-10, is reused for 2011-12 as no photograph specific to that year is on file.",
     "url": "https://digitalcommons.wku.edu/dlsc_ua_records/6757"
+   }
+  },
+  {
+   "year": "2011-12",
+   "name": "Keyana Boka",
+   "file": "2013-14-keyana-boka.jpg",
+   "src": {
+    "label": "College Heights Herald, 31 Oct 2013. No photograph specific to 2011-12, the year she chaired the Campus Improvements committee, is on file; this portrait, confirmed for her 2012-13 and 2013-14 terms, is reused here.",
+    "url": "https://wkuherald.com/wp-content/uploads/2013/10/f9429afdfc10a86328f2c656d4411061.jpg"
    }
   },
   {
@@ -9641,6 +9675,15 @@
    "src": {
     "label": "College Heights Herald, 30 April 2013, feature on Gatton students and finals; cropped to the only figure in focus",
     "url": "https://wkuherald.com/wp-content/uploads/2013/04/4a168d1512403a6e1ad31b9a0711f9dc.jpg"
+   }
+  },
+  {
+   "year": "2012-13",
+   "name": "Nicki Seay",
+   "file": "2013-14-nicki-seay.jpg",
+   "src": {
+    "label": "College Heights Herald, 28 August 2014, the Downing Student Union opening; cropped to the third figure from the left, the only woman in the frame. No photograph specific to 2012-13, the year she chaired the Legislative Research committee, is on file; this portrait, confirmed for her 2013-14 presidency, is reused here.",
+    "url": "https://wkuherald.com/wp-content/uploads/2014/08/8dfed80a980ea97b4eced1a3ab67f5b2.jpg"
    }
   },
   {
@@ -10095,6 +10138,15 @@
   },
   {
    "year": "2014-15",
+   "name": "Tony Piedmonte",
+   "file": "2014-15-tony-piedmonte.jpg",
+   "src": {
+    "label": "2014 Talisman: Reckoning, Part II, p. 307, Underclassmen portrait grid, captioned by name beside his photograph.",
+    "url": "https://digitalcommons.wku.edu/dlsc_ua_records/5162"
+   }
+  },
+  {
+   "year": "2014-15",
    "name": "William Berry",
    "file": "2014-15-william-berry.jpg",
    "src": {
@@ -10307,6 +10359,15 @@
    "src": {
     "label": "College Heights Herald, 5 April 2017, \"SGA approves legislation to lower GPA requirement, announces executive candidates\"; the caption names \"Zach Jones (left) and James Line (right)\" proposing bill 21-17-S at the SGA meeting of 3 April 2017 (cropped to Jones, at left, arms crossed in a light blue shirt). Zach Jones also held Campus Improvements Committee Head in 2015-16; no photograph specific to 2015-16 is on file, so this portrait, from 2016-17, is reused for both years.",
     "url": "https://wkuherald.com/28868/news/sga-approves-legislation-to-lower-gpa-requirement-announces-executive-candidates/"
+   }
+  },
+  {
+   "year": "2016-17",
+   "name": "Amy Wyer",
+   "file": "2018-19-amy-wyer.jpg",
+   "src": {
+    "label": "College Heights Herald, 6 February 2019, \"SGA approves new nominees\"; the caption names \"SGA Senator Amy Wyer being sworn in as SAVES Committee Chair,\" the office the archive records for her in 2018-19, and she is the only person taking the oath in the frame. No photograph specific to 2016-17, the year she chaired the Academic Affairs committee, is on file; the 2018-19 portrait is reused here.",
+    "url": "https://wkuherald.com/21467/news/sga-approves-new-nominees/"
    }
   },
   {
@@ -10788,6 +10849,15 @@
   },
   {
    "year": "2018-19",
+   "name": "Brigid Stakelum",
+   "file": "2019-20-brigid-stakelum.jpg",
+   "src": {
+    "label": "College Heights Herald, 12 February 2020; the caption names \"Brigid Stakelum, SGA Public Relations Committee Chair,\" raising her hand at a senate meeting, and she is the figure with her hand raised in the frame. The photograph dates to 2019-20, when she held the same chairmanship; no photograph specific to 2018-19 is on file, and the 2019-20 portrait is reused here.",
+    "url": "https://wkuherald.com/wp-json/wp/v2/media/16574"
+   }
+  },
+  {
+   "year": "2018-19",
    "name": "Garrett Edmonds",
    "file": "2020-21-garrett-edmonds.jpg",
    "src": {
@@ -10820,6 +10890,15 @@
    "src": {
     "label": "College Heights Herald, 30 January 2018, emergency Judicial Council meeting; cropped to McAndrews, the speaking figure the caption names",
     "url": "https://wkuherald.com/wp-content/uploads/2018/01/1a683687a68fd77bfb57ce8d6a9fefe9.jpg"
+   }
+  },
+  {
+   "year": "2018-19",
+   "name": "Jayden Thomas",
+   "file": "2017-18-jayden-thomas.jpg",
+   "src": {
+    "label": "College Heights Herald, 28 March 2018; the caption names \"SGA Senator Jayden Thomas\" speaking to the Senate, the office the archive records for him in 2017-18, and he is the only person at the lectern in the frame. No photograph specific to 2018-19, the year he chaired the Sustainability committee, is on file; the 2017-18 portrait is reused here.",
+    "url": "https://wkuherald.com/wp-json/wp/v2/media/25088"
    }
   },
   {
@@ -11751,6 +11830,15 @@
   },
   {
    "year": "2023-24",
+   "name": "Griffin Plumb",
+   "file": "2022-23-griffin-plumb.jpg",
+   "src": {
+    "label": "College Heights Herald, 25 January 2023; the caption names \"Senator at Large Griffin Plumb\" speaking at the senate's second session of the spring semester, and his printed name card, giving the same name and office, sits in the frame below him. The photograph dates to his 2022-23 term; no photograph specific to 2023-24, the year he chaired the Outreach and Student Experience committee, is on file, and the 2022-23 portrait is reused here.",
+    "url": "https://wkuherald.com/wp-json/wp/v2/media/70142"
+   }
+  },
+  {
+   "year": "2023-24",
    "name": "Hannah Evans",
    "file": "2023-24-hannah-evans.jpg",
    "src": {
@@ -12147,6 +12235,15 @@
   },
   {
    "year": "2024-25",
+   "name": "Savanna Kurtz",
+   "file": "2025-26-savanna-kurtz.jpg",
+   "src": {
+    "label": "College Heights Herald photo record, frame SAV0302, 28 October 2025; the caption names SGA Vice President Savanna Kurtz giving the weekly briefing in the Senate Chambers. No photograph specific to 2024-25, the year she chaired the Student Experience and Enrollment Committee, is on file; this portrait, confirmed for her 2025-26 vice presidency, is reused here.",
+    "url": "https://wkuherald.com/wp-json/wp/v2/media/88094"
+   }
+  },
+  {
+   "year": "2024-25",
    "name": "Sophia Bryant",
    "file": "2024-25-sophia-bryant.jpg",
    "src": {
@@ -12218,13 +12315,14 @@
    }
   },
   {
-   "year": "2026-27",
+   "year": "2025-26",
    "name": "Carter Smith",
    "file": "2026-27-carter-smith.jpg",
    "src": {
-    "label": "Herald, 23 Sep 2026 - SGA hears guest speaker, moves forward with improved bus tracking resolution; photograph by Natasha Gomez",
+    "label": "Herald, 23 Sep 2026 - SGA hears guest speaker, moves forward with improved bus tracking resolution; photograph by Natasha Gomez, captioned as Sophomore Senator Carter Smith being sworn in at the Senate's fourth meeting of fall 2026.",
     "url": "https://wkuherald.com/97612/news/news-campus-government/sga-hears-guest-speaker-moves-forward-with-improved-bus-tracking-resolution/"
-   }
+   },
+   "note": "No photograph specific to 2025-26, the year he served as freshman senator, is on file; this portrait from his September 2026 swearing-in as sophomore senator is reused here, as the same person's only photograph on file, matching the file already published for 2026-27."
   },
   {
    "year": "2025-26",
@@ -12534,11 +12632,30 @@
   },
   {
    "year": "2026-27",
+   "name": "Amelia Tucker",
+   "file": "2026-27-amelia-tucker.jpg",
+   "src": {
+    "label": "wkuherald.com, \"Homecoming queen candidates on the crown,\" 10 Nov 2026, photo by Natasha Gomez, captioned \"WKU senior Amelia Tucker, agriculture major, is sponsored by the Student Government Association.\"",
+    "url": "https://wkuherald.com/99332/news/news-campus-life/homecoming-queen-candidates-on-the-crown/"
+   },
+   "note": "Tucker is a sitting senator of the 26th Senate (sworn in 28 April 2026) who also serves as Parliamentarian; the Herald's homecoming feature photographed and captioned her by name as SGA's sponsored candidate. Single-subject portrait, identity not in doubt."
+  },
+  {
+   "year": "2026-27",
    "name": "Caden Lucas",
    "file": "2026-27-caden-lucas-solo.jpg",
    "src": {
     "label": "WKU News, 2026",
     "url": "https://www.wku.edu/news/articles/index.php?view=article&articleid=13098"
+   }
+  },
+  {
+   "year": "2026-27",
+   "name": "Carter Smith",
+   "file": "2026-27-carter-smith.jpg",
+   "src": {
+    "label": "Herald, 23 Sep 2026 - SGA hears guest speaker, moves forward with improved bus tracking resolution; photograph by Natasha Gomez",
+    "url": "https://wkuherald.com/97612/news/news-campus-government/sga-hears-guest-speaker-moves-forward-with-improved-bus-tracking-resolution/"
    }
   },
   {
@@ -12602,123 +12719,6 @@
    "src": {
     "label": "College Heights Herald, 15 April 2026; the caption names the newly appointed SGA executive branch, from left Vice President Jakob Barker, President Caden Lucas and Chief Financial Officer Will Derryberry, after the spring election in the Senate Chambers. Cropped to Derryberry, at right in the original.",
     "url": "https://wkuherald.com/92840/multimedia/multimedia-photos/visuals-lucas-comes-out-on-top-at-high-emotion-election-party/"
-   }
-  },
-  {
-   "year": "1974-75",
-   "name": "Tom Hayes",
-   "file": "1974-75-tom-hayes.jpg",
-   "src": {
-    "label": "1975 Talisman, p. 406, freshman class feature on dorm life. The caption names Jay Keffer as president, marked \"(right)\", and Tom Hayes as vice-president, and says the two hold the freshmen seats on the Associated Student Government. Only two people are in the frame, so the left-hand figure is Hayes. The article's opening lines describe the pair as one white and one black; the man cropped here is the Black of the two.",
-    "url": "https://archive.org/details/talisman1975west/page/n410/mode/1up"
-   }
-  },
-  {
-   "year": "1975-76",
-   "name": "John Evans",
-   "file": "1975-76-john-evans.jpg",
-   "src": {
-    "label": "1976 Talisman, p. 308, Young Democrats group photograph. The caption lists the front row as Tom Hayes, Steve Smith, Patricia Cook, Rickie Johnson and John David Evans. That row is five people seated on the ground, separate from the standing rows behind, and its leftmost figure is the group's one Black man. The 1975 Talisman, p. 406, records Tom Hayes, named first here, as the Black of the two freshman class officers, so the row runs left to right and Evans is its fifth and last figure. Confirmed independently against the juniors portrait grid at p. 378 of the same volume, which carries an individual captioned portrait of John D. Evans of Prestonsburg showing the same bearded man; the volume's index lists one John David Evans Jr., at pp. 63, 308 and 378, p. 63 being the ASG attendance roll that records him in Congress.",
-    "url": "https://archive.org/details/talisman1976west/page/n312/mode/1up"
-   }
-  },
-  {
-   "year": "2014-15",
-   "name": "Tony Piedmonte",
-   "file": "2014-15-tony-piedmonte.jpg",
-   "src": {
-    "label": "2014 Talisman: Reckoning, Part II, p. 307, Underclassmen portrait grid, captioned by name beside his photograph.",
-    "url": "https://digitalcommons.wku.edu/dlsc_ua_records/5162"
-   }
-  },
-  {
-   "year": "2010-11",
-   "name": "Kaylee Egerer",
-   "file": "2010-11-kaylee-egerer.jpg",
-   "src": {
-    "label": "College Heights Herald, 22 Feb 2011; the caption names \"Kaylee Egerer, Campus Improvements Chair,\" celebrating after Resolution 2-11-S, the DUC renovation measure, passed - the exact committee chairmanship and source (Herald, 22 Feb 2011) years.json cites for her in 2010-11. The same file is also used for 2011-12, when she was Speaker of the Senate; no photograph specific to that later year is on file.",
-    "url": "https://wkuherald.com/52606/news/sga-passes-duc-renovations-resolution/"
-   }
-  },
-  {
-   "year": "2011-12",
-   "name": "Keyana Boka",
-   "file": "2013-14-keyana-boka.jpg",
-   "src": {
-    "label": "College Heights Herald, 31 Oct 2013. No photograph specific to 2011-12, the year she chaired the Campus Improvements committee, is on file; this portrait, confirmed for her 2012-13 and 2013-14 terms, is reused here.",
-    "url": "https://wkuherald.com/wp-content/uploads/2013/10/f9429afdfc10a86328f2c656d4411061.jpg"
-   }
-  },
-  {
-   "year": "2012-13",
-   "name": "Nicki Seay",
-   "file": "2013-14-nicki-seay.jpg",
-   "src": {
-    "label": "College Heights Herald, 28 August 2014, the Downing Student Union opening; cropped to the third figure from the left, the only woman in the frame. No photograph specific to 2012-13, the year she chaired the Legislative Research committee, is on file; this portrait, confirmed for her 2013-14 presidency, is reused here.",
-    "url": "https://wkuherald.com/wp-content/uploads/2014/08/8dfed80a980ea97b4eced1a3ab67f5b2.jpg"
-   }
-  },
-  {
-   "year": "2016-17",
-   "name": "Amy Wyer",
-   "file": "2018-19-amy-wyer.jpg",
-   "src": {
-    "label": "College Heights Herald, 6 February 2019, \"SGA approves new nominees\"; the caption names \"SGA Senator Amy Wyer being sworn in as SAVES Committee Chair,\" the office the archive records for her in 2018-19, and she is the only person taking the oath in the frame. No photograph specific to 2016-17, the year she chaired the Academic Affairs committee, is on file; the 2018-19 portrait is reused here.",
-    "url": "https://wkuherald.com/21467/news/sga-approves-new-nominees/"
-   }
-  },
-  {
-   "year": "2018-19",
-   "name": "Jayden Thomas",
-   "file": "2017-18-jayden-thomas.jpg",
-   "src": {
-    "label": "College Heights Herald, 28 March 2018; the caption names \"SGA Senator Jayden Thomas\" speaking to the Senate, the office the archive records for him in 2017-18, and he is the only person at the lectern in the frame. No photograph specific to 2018-19, the year he chaired the Sustainability committee, is on file; the 2017-18 portrait is reused here.",
-    "url": "https://wkuherald.com/wp-json/wp/v2/media/25088"
-   }
-  },
-  {
-   "year": "2018-19",
-   "name": "Brigid Stakelum",
-   "file": "2019-20-brigid-stakelum.jpg",
-   "src": {
-    "label": "College Heights Herald, 12 February 2020; the caption names \"Brigid Stakelum, SGA Public Relations Committee Chair,\" raising her hand at a senate meeting, and she is the figure with her hand raised in the frame. The photograph dates to 2019-20, when she held the same chairmanship; no photograph specific to 2018-19 is on file, and the 2019-20 portrait is reused here.",
-    "url": "https://wkuherald.com/wp-json/wp/v2/media/16574"
-   }
-  },
-  {
-   "year": "2023-24",
-   "name": "Griffin Plumb",
-   "file": "2022-23-griffin-plumb.jpg",
-   "src": {
-    "label": "College Heights Herald, 25 January 2023; the caption names \"Senator at Large Griffin Plumb\" speaking at the senate's second session of the spring semester, and his printed name card, giving the same name and office, sits in the frame below him. The photograph dates to his 2022-23 term; no photograph specific to 2023-24, the year he chaired the Outreach and Student Experience committee, is on file, and the 2022-23 portrait is reused here.",
-    "url": "https://wkuherald.com/wp-json/wp/v2/media/70142"
-   }
-  },
-  {
-   "year": "2024-25",
-   "name": "Savanna Kurtz",
-   "file": "2025-26-savanna-kurtz.jpg",
-   "src": {
-    "label": "College Heights Herald photo record, frame SAV0302, 28 October 2025; the caption names SGA Vice President Savanna Kurtz giving the weekly briefing in the Senate Chambers. No photograph specific to 2024-25, the year she chaired the Student Experience and Enrollment Committee, is on file; this portrait, confirmed for her 2025-26 vice presidency, is reused here.",
-    "url": "https://wkuherald.com/wp-json/wp/v2/media/88094"
-   }
-  },
-  {
-   "year": "1977-78",
-   "name": "David Bass",
-   "file": "1977-78-david-bass.jpg",
-   "src": {
-    "label": "1978 Talisman, p. 34, photo by Lewis Gardner captioned \"A Light Moment in an ASG Meeting,\" crediting laughter to president Bob Moore and smiles to activities vice president David Bass, secretary Sharon May and vice president Cathy Murphy. The standing, laughing man is Moore, whose own portrait is on file separately; the cropped face is the seated man in sunglasses, identified by elimination as Bass since the other two named, May and Murphy, are both women already pictured elsewhere in this file.",
-    "url": "https://archive.org/details/talisman1978west/page/n37/mode/1up"
-   }
-  },
-  {
-   "year": "1984-85",
-   "name": "Connie Hoffmann",
-   "file": "1984-85-connie-hoffmann.jpg",
-   "src": {
-    "label": "1985 Talisman (What Did You Expect?), p. 205, the second of two Associated Student Government group photographs. Caption: FRONT ROW: Beth O'Donnell, Barbara Rowland, Patty Erie, Julie DeBoy, Connie Hoffman. SECOND ROW: Bill Veneman, John M. Holland, Julie Lippert, Danny Broderick, Beverly Kirk. BACK ROW: Sean A. Peck, Timothy S. Todd, Don L. De Armond, Dorothy Metzmeier, James C. Watkins, Daniel Rodriguez. The front row is five women seated in a single unambiguous band, named in the same left-to-right order as the caption; she is fifth and last, at the right. The caption spells her \"Hoffman,\" one n, matching the one-n byline years.json already flags from her own pre-office Herald letters; the same page's Interhall Council photograph, naming her again in its front row, spells it \"Hoffmann,\" two n's, matching ASG's own minutes. Three of the other four names in this photograph's second row are already on file as 1984-85 ASG officers from independent sources — John M. Holland (Public Relations Vice-President), Julie Lippert (Administrative Vice-President) and Danny Broderick (senior class president and book-exchange co-chair) — corroborating that this photograph is the year's real ASG officer corps and not a differently-captioned group.",
-    "url": "https://digitalcommons.wku.edu/dlsc_ua_records/409/"
    }
   }
  ],
