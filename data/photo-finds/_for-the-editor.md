@@ -8,14 +8,17 @@ Smith**, **Sawyer Coffey** and **Cody Cox** were each independently decided and 
 entries there carry — see below). None of those five needs anything further from an editor, and
 their write-ups are removed from this file so a future run does not re-raise them as pending.
 
-**Still genuinely open, confirmed 22 November 2026: 13 people, 14 entries below** (counting the
+**Still genuinely open, as of 10 December 2026: 14 people, 15 entries below** (counting the
 still-open half of the Sawyer Coffey question separately from the closed one, and the two Lori
-Doolin frames as one person). Every one of
-them has sat here since the original write-up (8 September 2026 or shortly after) with no
-decision recorded anywhere, and `_do-not-use.json` carries placeholder "Withheld... FOR THE
-EDITOR" stubs for several of them (Grace Hancock, Curtis Street, Lori Doolin, John Chestnut, Amy
-Renigar) that add nothing beyond what is written out in full below — those stubs are not a second,
-independent review. No further automated research can resolve any of these: the face and the
+Doolin frames as one person). A fourteenth person, Frank Miller, is added this pass: his entry has
+carried the identification `"FACE PROVED, PERSON NOT PROVED - FOR THE EDITOR"` in
+`data/photo-finds/n8087.json` since that file was written, but was never copied into this roster,
+so no one reviewing this file could have seen it. Every one of the other thirteen has sat here
+since the original write-up (8 September 2026 or shortly after) with no decision recorded
+anywhere, and `_do-not-use.json` carries placeholder "Withheld... FOR THE EDITOR" stubs for
+several of them (Grace Hancock, Curtis Street, Lori Doolin, John Chestnut, Amy Renigar) that add
+nothing beyond what is written out in full below — those stubs are not a second, independent
+review. No further automated research can resolve any of these: the face and the
 frame are established; what's missing is a source that ties that specific face to the specific
 officeholder, and nobody has found one in two and a half months of runs. This is a judgement call
 for a person, not a research gap.
@@ -76,6 +79,25 @@ THE FRAME IS CERTAIN. The Herald People Poll of 31 January 1995 runs horizontall
 `1996-97-leigh-bakken.jpg`
 
 A studio portrait in a professionally printed class composite with her own nameplate beneath it. 142 by 232 pixels cut at native resolution from a 2088 by 1655 plate; not enlarged. Small, but it is a lit studio frame rather than a crop out of a crowd, and nothing else in the digitised record shows her.
+
+## Frank Miller — 1983-84  *(added to this file 10 December 2026; the finding itself is older)*
+`1983-84-frank-miller.jpg`
+
+THE FACE IS PROVED. Freshman class portrait, 1983 Talisman part 2 (TopSCHOLAR dlsc_ua_records/407),
+printed p. 275, a six-across grid with names in one column down the right margin in blocks of six,
+alphabetical left to right; his cell is second of six in his row, confirmed by sex (the row reads
+two men then four women, matching Darrell Miller, Frank Miller, Janet B. Miller, Lindsey Miller,
+Mary Beth Miller, Rhonda Miller in that order) and independently by the volume's own back index,
+which puts two of that row's names on p. 275. The index carries exactly one Frank Miller — "Miller,
+Frank Denton 121, 256" — so the face is Frank Denton Miller, who also appears in the Sigma Alpha
+Epsilon group photograph at p. 256 ("Bruce Coomes, Allen Norvell, Frank Miller Jr., Kyle Phillips").
+THE PERSON IS NOT PROVED. The archive's only source for a Frank Miller in student government is
+two roll-call absences in the ASG minutes of 30 August and 4 October 1983, which give no other
+identifying detail. What argues for the match: he is the only Frank Miller in the 1983 volume, and
+a freshman in 1982-83 is a sophomore in 1983-84, exactly the year of the seat. What argues against
+it: Miller is the commonest surname in the book, and the 1986, 1988 and 1989 Talismans each carry a
+different Frank Miller. Held at `data/photo-finds/n8087.json`; a wrong face here would be easy and
+undetectable, so it was marked for the editor rather than published, and that mark is acted on now.
 
 ## Bill Brown — 1998-99
 `1998-99-bill-brown.jpg`
