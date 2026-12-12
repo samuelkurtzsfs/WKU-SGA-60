@@ -7710,6 +7710,47 @@ items — so recount it rather than quoting it.) No file in `data/photos.json` o
 run's only output is this note and `.research/photo-run-2026-10-08-afternoon.md`.
 `build.py` and `check_data.py` both pass clean. Landed on `research-photos`.
 
+### A note on this trigger's firing rate, 15 November
+
+Not a research finding — an operational one, for whoever owns this project's scheduled Routines,
+since no agent session can act on it. The photo trigger fired roughly three to four times a day
+through the first half of November (41 `.research/photo-run-2026-11-*.md` files logged between
+4 and 15 November). Of those 41 runs, two actually added a photograph (`data/photos.json`
+10 November, William Berry; 12 November, Connie Hoffmann). Every run since 12 November — about
+fifteen of them, including both passes on 15 November — has reconfirmed the same two facts: the
+TopSCHOLAR PDF endpoint (`cgi/viewcontent.cgi`) is Cloudflare-gated and `web.archive.org` resets
+mid-handshake, and every name still open in `data/photo-finds/` that `archive.org`'s own reachable
+Talisman holding (1971-1981, 1986, 1987) could possibly cover has already been checked, several of
+them three or more times by independent methods (`_do-not-use.json`, `_archive-gaps.json`). Neither
+gate is something a run from inside this container can open — §8.1 and the network-state sections
+of the November reports cover why. Until one of those two gates reopens, or someone supplies a
+browser-backed route (`scripts/browser_bridge.py` is referenced in earlier reports but not
+exercised here), a run at this cadence mostly reproduces the same negative result. Worth firing
+this trigger less often, or pointing a run at one of this file's other open items (§8) instead of
+photographs, until the network state actually changes.
+
+### Photograph run of 6 December (second scheduled): both gates retested cold and closed, roughly 40 previously-unmentioned officer-gap names identified, five checked with no photograph
+
+Baseline reconfirmed by `scripts/portrait_gap.py`: 186 of 885 cabinet/Senate slots still lack a
+portrait, held by 156 people, 155 with no portrait anywhere; all four priority-one presidents and
+every president/regent leader entry still carry one. `cgi/viewcontent.cgi` (tried three times, 3
+seconds apart, against the 2003 Talisman "About Face") and `web.archive.org` (both `curl` and
+`WebFetch`) were both closed throughout this run, matching the morning run the same day.
+
+Diffed the current 186-name gap list against every name this file already mentions and found
+about 40 with no prior record — mostly 1990s-2000s names that need the closed PDF gate and
+couldn't be attempted. Of the handful recent enough to try on the open web: Jesse Banales
+(2021-22) turns up only in a Senate agenda line, no photograph; ShyAnte'e Williams (2022-23) only
+as a bill author, no photograph; Chase Coffey (2016-17) is named in a Herald election story whose
+only photograph captions different people; Jack McKinney and Caroline Simpson (2016-17 associate
+justices) turn up a same-name Senate-minutes mention with no title and no photograph; Jenna
+Haugen (2005-06) matches only a same-named WKU alumna's later faculty bio, not an SGA source. No
+caption-level confirmation for any of them. Full detail in
+`.research/photo-run-2026-12-06-scheduled-second.md`.
+
+No file in `data/photos.json` or `data/photos/` changed. `build.py` and `check_data.py` both pass
+clean. Landed on `research-photos`.
+
 ## 9. Restarting a session
 
 ```bash

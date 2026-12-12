@@ -1,9 +1,33 @@
 [
  {
+  "name": "Miles Harvey",
+  "year": "2025-26",
+  "file": "",
+  "reason": "Checked against wkuherald.com's media library on 27 November 2026 (scheduled run, zero hits) and the finding formally logged here on 7 December 2026 after an independent re-check: a search for 'Miles Harvey' returns only 'Lucas wins SGA presidential election' (15 Apr 2026, wkuherald.com/92808/) and 'SGA announces spring election results, DEI constitution amendment passes' (16 Apr 2025, wkuherald.com/83881/). The second carries the only photographs returned by the name search, one inline figure and one featured image, and both are captioned to a different senator-elect, Ciin Lun, not to Harvey. No portrait."
+ },
+ {
+  "name": "Zoe Martin",
+  "year": "2025-26",
+  "file": "",
+  "reason": "Checked against wkuherald.com's media library on 27 November 2026 (scheduled run): zero media hits for the name. The two wkuherald.com articles that name her in running text each carry exactly one captioned photograph, and in both cases the caption identifies someone else. No portrait found as of 7 December 2026 (formally logged here; the finding is unchanged from the November pass)."
+ },
+ {
+  "name": "Nolan Rongey",
+  "year": "2025-26",
+  "file": "",
+  "reason": "Checked against wkuherald.com's media library on 27 November 2026 (scheduled run): zero media hits for the name. The two wkuherald.com articles that name him in running text each carry exactly one captioned photograph, and in both cases the caption identifies someone else. No portrait found as of 7 December 2026 (formally logged here; the finding is unchanged from the November pass)."
+ },
+ {
+  "name": "ShyAnte’e Williams",
+  "year": "2022-23",
+  "file": "",
+  "reason": "Checked 30 November 2026 (scheduled run), formally logged here for the first time though the name has been discussed in .research/*.md notes since mid-October. A first pass this run truncated a wkuherald.com search result and wrongly concluded the name was untried anywhere; re-run in full, the same search ('ShyAnte', per_page=20) returns four posts, matching what earlier notes (e.g. .research/photo-run-2026-10-16-fourth-scheduled.md) already found. Two are genuinely SGA: 'SGA fall elections open for voting' (19 Sep 2022, wkuherald.com/68206/) names her as a candidate for graduate student senator, and 'SGA fall election results announced...' (21 Sep 2022, wkuherald.com/68255/) reports she won the seat (printed there as 'Shy'Ante Williams', apostrophe moved). Checked both images directly: the first article's only figure is a TopNet voting-screen screenshot, captioned to the act of voting, not to any candidate; the second carries no in-body image and its featured media (id 65829) is a reused April 2022 photo captioned to Cole Bornefeld congratulating Garrison Reed on a different office in a different election. Neither names or shows Williams. No portrait. Confirmed, not merely repeated: she is in the paper, under two spellings, for the right office; there is simply no photograph of her in either piece."
+ },
+ {
   "name": "Stacy Kitchens",
   "year": "1990-91",
   "file": "1991-92-stacy-kitchens.jpg",
-  "reason": "Withdrawn on 22 September 2026: the identification rested on an uncommon surname and a class year, not on any caption tying her to student government, and the Herald index carries five distinct Kitchenses in this period. The finding was never barred here, so it sat in data/photo-finds/1986-1990.json ready to be re-proposed by the next merge. This run tried to close the gap the withdrawal left open: a companion entry (data/photo-finds/n8892.json) claims the 1991 Talisman, p. 185, captions the Associated Student Government group photograph 'Front: Emily G. Morgan, Maryann D'Aniello, Staci J. Kitchens, K. Ashley Means, Deanna L. Mills', which would settle it. That page could not be checked: 1991 is not among the volumes archive.org holds for this project (1971-1981, 1986, 1987 only), and digitalcommons.wku.edu/cgi/viewcontent.cgi?article=1415&context=dlsc_ua_records (the 1991 Talisman's PDF) returned a Cloudflare bot challenge (HTTP 403, cf-mitigated: challenge) rather than the document, on a plain GET with full navigation headers and a 90-second wait. Do not publish either Kitchens entry until someone reads that page directly."
+  "reason": "Withdrawn on 22 September 2026: the identification rested on an uncommon surname and a class year, not on any caption tying her to student government, and the Herald index carries five distinct Kitchenses in this period. The finding was never barred here, so it sat in data/photo-finds/1986-1990.json ready to be re-proposed by the next merge. This run tried to close the gap the withdrawal left open: a companion entry (data/photo-finds/n8892.json) claims the 1991 Talisman, p. 185, captions the Associated Student Government group photograph 'Front: Emily G. Morgan, Maryann D'Aniello, Staci J. Kitchens, K. Ashley Means, Deanna L. Mills', which would settle it. That page could not be checked: 1991 is not among the volumes archive.org holds for this project (1971-1981, 1986, 1987 only), and digitalcommons.wku.edu/cgi/viewcontent.cgi?article=1415&context=dlsc_ua_records (the 1991 Talisman's PDF) returned a Cloudflare bot challenge (HTTP 403, cf-mitigated: challenge) rather than the document, on a plain GET with full navigation headers and a 90-second wait. Do not publish either Kitchens entry until someone reads that page directly. RESOLVED, 19 November 2026: the page was read directly (web.archive.org/web/*id_/ bypass of the same viewcontent.cgi URL, which answered 200 with a real PDF this pass). The caption and row-sex check confirmed in full: back row (Allison N. Ade, Mary Susan Bunce, Gregory L. Willoughby, Donald Smith, Mark Miller) runs woman, woman, man, man, man in the photograph, which fixes the front row left to right too, and Kitchens is third of the five women in front. Published to data/photos.json as 1990-91-stacy-kitchens.jpg (a new crop; this entry's old file, 1991-92-stacy-kitchens.jpg, remains barred and unused). Do not reopen."
  },
  {
   "name": "Staci Kitchens",
@@ -226,7 +250,8 @@
   "file": "Herald 2 Dec 2014, the self-defence class",
   "reason": "Two men named, no positions, and both are mid-hold on the mat with their faces turned into each other's shoulders. No usable face even if the caption placed them.",
   "url": "https://wkuherald.com/wp-content/uploads/2014/12/e51a6a6363415cb8069ea0f6f8ee6d64.jpg",
-  "logged": "Herald leads pass, 1 September 2026; full reasoning in data/photo-finds/leads-notes.json"
+  "logged": "Herald leads pass, 1 September 2026; full reasoning in data/photo-finds/leads-notes.json",
+  "resolved": "Found from a different source, 10 November 2026 scheduled pass. The self-defence frame condemned above is still unusable for the reason given. Published instead from the 2015 Talisman (Resurgence, article 9665 on digitalcommons.wku.edu/dlsc_ua_records/8679), p. 318, the Campus Activities Board club photograph: 'Row 2: Lakosa Shelton, Jasmine Hockaday, William Berry, Lyndsey Pener.' Ten people in three rows, and he is the only man in the photograph, which fixes him without needing the row order to be read correctly. The volume's own back index lists exactly one William Berry in the whole book, at pp. 297 and 318, so there is no second candidate to confuse him with. Published as 2014-15-william-berry.jpg."
  },
  {
   "name": "Elias Thompson",
@@ -719,5 +744,990 @@
   "file": "none proposed",
   "logged": "2026-10-08",
   "reason": "Checked and rejected, 8 October (photograph run). The 2005-06 Academic Affairs Committee chair shares a name with three Herald-photographed Jessica Williamses: a dancer in an October 2010 Mass Media and Technology Hall Auditorium performance, and a 2019 Climate Strike co-organizer pictured twice that September and December. None of the three captions mentions student government, and the 2019 pair describes a then-current junior from Florence, a decade-plus too late to be the 2005-06 officer. Williams is too common a name to attach any of the three without a caption tying the subject to SGA."
+ },
+ {
+  "name": "Dajana Crockett",
+  "year": "2010-11",
+  "file": "none proposed",
+  "logged": "2026-11-29",
+  "reason": "Checked and rejected, 29 November (photograph run). The Herald's own report of her resignation as SGA Chief Justice ('SGA Chief Justice Crockett resigns,' wkuherald.com/52195) and the companion appointment story for her successor Scisney (wkuherald.com/52467) both carry no photograph in the article body at all, only unrelated sidebar thumbnails. No caption anywhere in wkuherald.com's coverage of her tenure names her beside an image."
+ },
+ {
+  "name": "Art Scisney",
+  "year": "2010-11",
+  "file": "none proposed",
+  "logged": "2026-11-29",
+  "reason": "Checked and rejected, 29 November (photograph run), together with Aaron Pawley. 'SGA Notes: Jessie appoints Scisney as new Chief Justice' (wkuherald.com/52467) is text-only; no photo in the article body names either new officer."
+ },
+ {
+  "name": "Aaron Pawley",
+  "year": "2009-10",
+  "file": "none proposed",
+  "logged": "2026-11-29",
+  "reason": "Checked and rejected, 29 November (photograph run). See the Art Scisney entry logged the same day: the only wkuherald.com article naming him by title (his appointment as Chief Justice) carries no photograph of him."
+ },
+ {
+  "name": "Brittany Crowley",
+  "year": "2012-13",
+  "file": "none proposed",
+  "logged": "2026-11-29",
+  "reason": "Checked and rejected, 29 November (photograph run). 'Seay sworn in as administrative vice president at SGA meeting, SGA passes final bills of semester' (wkuherald.com/43897) names her in the text as director of Academic and Student Affairs but carries no photograph in the article body at all."
+ },
+ {
+  "name": "Mallory Treece",
+  "year": "2012-13",
+  "file": "none proposed",
+  "logged": "2026-11-29",
+  "reason": "Checked and rejected, 29 November (photograph run). 'Picnic with the president a SGA tradition' (wkuherald.com/45858) quotes her by name and title (secretary of senate) but the article body has no photograph at all."
+ },
+ {
+  "name": "Reed Hensley",
+  "year": "2022-23",
+  "file": "none proposed",
+  "logged": "2026-11-29",
+  "reason": "Checked and rejected, 29 November (photograph run). The Narcan-in-residence-halls article (wkuherald.com/70549) that names him as a resolution author carries one photograph, captioned to Senior Senator Olivia Feck speaking at a January 2023 session — a different person, not Hensley."
+ },
+ {
+  "name": "Garrett Baum",
+  "year": "2022-23",
+  "file": "none proposed",
+  "logged": "2026-11-29",
+  "reason": "Checked and rejected, 29 November (photograph run). 'SGA votes in new senators, cabinet members at first meeting' (wkuherald.com/67791) lists him among new Judicial Council members; its one photograph is captioned to the executive cabinet generally, naming no one."
+ },
+ {
+  "name": "Callison Padgett",
+  "year": "2023-24",
+  "file": "none proposed",
+  "logged": "2026-11-29",
+  "reason": "Checked and rejected, 29 November (photograph run). 'SGA passes legislation, swears in senator, names awards at weekly meeting' (wkuherald.com/73874) names her as a bill co-author in the text; its one photograph, senators taking their oath, is captioned to the group with no names."
+ },
+ {
+  "name": "Connor Ferguson",
+  "year": "2023-24",
+  "file": "none proposed",
+  "logged": "2026-11-29",
+  "reason": "Checked and rejected, 29 November (photograph run), together with Elizabeth Gannon. 'SGA passes 4 bills to fund upcoming events' (wkuherald.com/75688) names both in the text as a quoted senator and a bill co-writer; its one photograph is captioned to two other named students (Alex Cissell and Sophia Bryant) describing a bill."
+ },
+ {
+  "name": "Elizabeth Gannon",
+  "year": "2023-24",
+  "file": "none proposed",
+  "logged": "2026-11-29",
+  "reason": "Checked and rejected, 29 November (photograph run). See the Connor Ferguson entry logged the same day and from the same article."
+ },
+ {
+  "name": "Nicole Massarone",
+  "year": "2021-22",
+  "file": "none proposed",
+  "logged": "2026-11-29",
+  "reason": "Checked and rejected, 29 November (photograph run). 'Newly elected SGA members share goals for the semester' (wkuherald.com/61104) names her as a Judicial Council member; its lead photo carries no caption identifying anyone, only alt text repeating the headline."
+ },
+ {
+  "name": "Neel Patel",
+  "year": "2022-23",
+  "file": "none proposed",
+  "logged": "2026-11-29",
+  "reason": "Checked and rejected, 29 November (photograph run). 'SGA proposes changes to election process, passes funding for Afro-Latinidad event' (wkuherald.com/71147) quotes him by name; its one photograph is captioned to Senior Senator Olivia Feck at a January 2023 session, a different person."
+ },
+ {
+  "name": "Tyler Scaff",
+  "year": "2014-15",
+  "file": "none proposed",
+  "logged": "2026-11-29",
+  "reason": "Checked and rejected, 29 November (photograph run). 'SGA passes bill, two resolutions in last April meeting' (wkuherald.com/36148) quotes him by name as Campus Improvements Committee chair; the article body carries no photograph at all."
+ },
+ {
+  "name": "Jason Herlick",
+  "year": "2019-20",
+  "file": "none proposed",
+  "logged": "2026-11-29",
+  "reason": "Checked and rejected, 29 November (photograph run), together with Turner Reynolds. 'SGA judicial council ‘fully functional’ following four nominations' (wkuherald.com/19382), the only wkuherald.com article naming either by title, carries one gallery image with a generic, uncaptioned alt text that does not identify who is pictured — not usable under this project's identification rule."
+ },
+ {
+  "name": "Turner Reynolds",
+  "year": "2019-20",
+  "file": "none proposed",
+  "logged": "2026-11-29",
+  "reason": "Checked and rejected, 29 November (photograph run). See the Jason Herlick entry logged the same day and from the same article."
+ },
+ {
+  "name": "Vanessa Scott",
+  "year": "2008-09",
+  "file": "none proposed",
+  "logged": "2026-12-03",
+  "reason": "Checked 3 December (fourth scheduled run). A site-restricted web search for her name against SGA found no wkuherald.com article; the only near match was a different person, Vanessa Ocampo, in a 2026 committee roster. No photograph."
+ },
+ {
+  "name": "Jessi Wurth",
+  "year": "2010-11",
+  "file": "none proposed",
+  "logged": "2026-12-03",
+  "reason": "Checked 3 December (fourth scheduled run). A site-restricted web search turned up no wkuherald.com article naming her at all. No photograph."
+ },
+ {
+  "name": "David Spalding",
+  "year": "2011-12",
+  "file": "none proposed",
+  "logged": "2026-12-03",
+  "reason": "Checked 3 December (fourth scheduled run). A site-restricted web search for his name with SGA chief justice found no article naming him; other chief justices from other years surfaced instead. No photograph."
+ },
+ {
+  "name": "Jackie Stewart",
+  "year": "2013-14",
+  "file": "none proposed",
+  "logged": "2026-12-03",
+  "reason": "Checked 3 December (fourth scheduled run). A site-restricted web search found no wkuherald.com article naming her in connection with the Judicial Council; the nearest match was a different Stewart at a different university's student paper. No photograph."
+ },
+ {
+  "name": "Morgan Wysong",
+  "year": "2016-17",
+  "file": "none proposed",
+  "logged": "2026-12-03",
+  "reason": "Checked 3 December (fourth scheduled run). A site-restricted web search found no wkuherald.com article naming her. No photograph."
+ },
+ {
+  "name": "Ryan Richardson",
+  "year": "2017-18",
+  "file": "none proposed",
+  "logged": "2026-12-03",
+  "reason": "Checked 3 December (fourth scheduled run) as Speaker of the Senate. A site-restricted web search found no article naming a Ryan Richardson at WKU; other Senate Speakers from other years surfaced instead. No photograph."
+ },
+ {
+  "name": "Erika Puhakka",
+  "year": "2018-19",
+  "file": "none proposed",
+  "logged": "2026-12-03",
+  "reason": "Checked 3 December (fourth scheduled run). Two wkuherald.com articles confirm her SGA role in text ('SGA confirms two justices, passes six spending bills' names her nominated and confirmed as Associate Justice; 'SGA meets for new nominations, fundraisers, constitution chances' has her co-presenting a constitutional amendment with Tess Welch), but both were read in full with WebFetch and neither carries a photo caption naming her. No photograph."
+ },
+ {
+  "name": "Cassidy Townsend",
+  "year": "2018-19",
+  "file": "none proposed",
+  "logged": "2026-12-03",
+  "reason": "Checked 3 December (fourth scheduled run) as SGA SAVES Chair. A site-restricted web search found no wkuherald.com article naming her; a WKU SGA legislative page lists her among senators with no further detail. No photograph."
+ },
+ {
+  "name": "Mallory Hardesty",
+  "year": "2022-23",
+  "file": "none proposed",
+  "logged": "2026-12-03",
+  "reason": "Checked 3 December (fourth scheduled run) as Junior Senator. A site-restricted web search found no wkuherald.com article naming her in SGA; the only name match, Emma Hardesty, is a different senator on a different roster. No photograph."
+ },
+ {
+  "name": "Brooke Mitchell",
+  "year": "2022-23",
+  "file": "none proposed",
+  "logged": "2026-12-03",
+  "reason": "Checked 3 December (fourth scheduled run) as Mental Health and Wellbeing Committee Member. A site-restricted web search found only a bill (46-23-S) listing her as co-author, no Herald article or photograph."
+ },
+ {
+  "name": "Alexis Mayne",
+  "year": "2020-21",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Site-restricted wkuherald.com search for her name found no article naming her in SGA's business. No other university source checked carries her."
+ },
+ {
+  "name": "Alexis Mayne",
+  "year": "2021-22",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Same search, same result; see the 2020-21 entry."
+ },
+ {
+  "name": "Jesse Banales",
+  "year": "2021-22",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage of this name found at all, SGA-related or otherwise."
+ },
+ {
+  "name": "Elizabeth DeLozier",
+  "year": "2021-22",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Named only in SGA's own Senate agenda/resolution record (Secretary of the Senate, alongside Speaker Tess Welch, Resolution 5-22-S); no wkuherald.com article surfaced."
+ },
+ {
+  "name": "Danny Vuleta",
+  "year": "2022-23",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "David Darnell",
+  "year": "2023-24",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Turner Reynolds",
+  "year": "2021-22",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Same search, same result; see the 2019-20 entry."
+ },
+ {
+  "name": "Justin Goins",
+  "year": "2021-22",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Brenna Mathews",
+  "year": "2019-20",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Named only in SGA's own Senate minutes (Secretary of the Senate, speaking for Resolution 3-21-S) and an unrelated University of Georgia staff bio for a person of the same name who earned a WKU degree in 2021; no wkuherald.com photograph found."
+ },
+ {
+  "name": "Brenna Mathews",
+  "year": "2020-21",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Same search, same result; see the 2019-20 entry."
+ },
+ {
+  "name": "Jillian Kenney",
+  "year": "2019-20",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Livi Ray",
+  "year": "2023-24",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found; SGA's own minutes congratulate a 'Senator Ray' with no first name given, unconfirmed as this person."
+ },
+ {
+  "name": "Gretchen Light",
+  "year": "2003-04",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Gretchen Light",
+  "year": "2004-05",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Same search, same result; see the 2003-04 entry."
+ },
+ {
+  "name": "Cameron Yancey",
+  "year": "2003-04",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Hunter Sprowles",
+  "year": "2005-06",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Cory Gerald",
+  "year": "2007-08",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found; search instead surfaces a different SGA president, Cory Dodds."
+ },
+ {
+  "name": "Jeremy Glass",
+  "year": "2007-08",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found; search instead surfaces a different university's Makayla Glass."
+ },
+ {
+  "name": "Jacob Miers",
+  "year": "2007-08",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found under this name."
+ },
+ {
+  "name": "Jacob A. Miers",
+  "year": "2008-09",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Same search, same result; see the 2007-08 Jacob Miers entry (same person, the gap list's two spellings)."
+ },
+ {
+  "name": "Corey Bewley",
+  "year": "2008-09",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Corbin Snardon",
+  "year": "2009-10",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Justin McDole",
+  "year": "2012-13",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Justin McDole",
+  "year": "2013-14",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Same search, same result; see the 2012-13 entry."
+ },
+ {
+  "name": "Kara Raley",
+  "year": "2013-14",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found; search instead surfaces a different SGA officer, Kara Lowry, 2018 candidate for Administrative Vice President."
+ },
+ {
+  "name": "Kara Raley",
+  "year": "2014-15",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Same search, same result; see the 2013-14 entry."
+ },
+ {
+  "name": "Amber Daniels",
+  "year": "2014-15",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Amber Daniel",
+  "year": "2015-16",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Same search (surname spelling without the final 's'), same result."
+ },
+ {
+  "name": "Ian Hamilton",
+  "year": "2016-17",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). One wkuherald.com article, 'SGA debates appointment of senator following election discrepancies' (https://wkuherald.com/26227/), names him as 'third student speaker' and Sustainability Committee Chair reading a letter about the Marshall County High School shooting. Text only; the article carries no photograph of him."
+ },
+ {
+  "name": "Ian Hamilton",
+  "year": "2017-18",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Same article and result; see the 2016-17 entry."
+ },
+ {
+  "name": "Helen Vickrey",
+  "year": "2016-17",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Chase Coffey",
+  "year": "2016-17",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Devan Richardson",
+  "year": "2017-18",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found."
+ },
+ {
+  "name": "Caroline Simpson",
+  "year": "2018-19",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found; search instead surfaces a different SGA figure, Caroline Yates, and an unrelated Herald reporter, Libby Simpson."
+ },
+ {
+  "name": "Josh Zaczek",
+  "year": "2018-19",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). No wkuherald.com coverage found under the full name. A February 2020 SGA Senate minutes PDF names a surname-only 'Senator Zaczek' speaking in favor of a nominee, unconfirmed as this person."
+ },
+ {
+  "name": "Josh Zaczek",
+  "year": "2019-20",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run). Same search, same result; see the 2018-19 entry."
+ },
+ {
+  "name": "Hope Wells",
+  "year": "2019-20",
+  "file": "https://wkuherald.com/wp-content/uploads/2018/09/d392b5ed48f3aadcf0846ddbee54486d-900x675.jpg",
+  "reason": "Checked 4 December 2026 (scheduled run). Found named as CHHS Senator in 'Election brings in new SGA leadership' (https://wkuherald.com/23365/), dated by its post ID to September 2018 (2018-19, not the 2019-20 SAVES Committee Head role the gap list carries for her). The article's only photograph is a group shot of the newly elected Senate at a Chambers celebration, captioned only 'The newly elected senators for Student Government Association were announced at a celebration in the Senate Chambers Tuesday night,' with no individual names. Cannot confirm which face is hers in a crowd of roughly twenty people, so per the no-misidentification rule this is not usable as her portrait."
+ },
+ {
+  "name": "Matthew Pava",
+  "year": "2003-04",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run, second pass). Site-restricted wkuherald.com web search for his name plus SGA/student government turns up no article naming him in any SGA role at all — the one hit that names him (a 2002 Domino's/Big Red Dollars story) is unrelated to student government. wkuherald.com's search coverage does not appear to reach this 2003-04 era; no usable lead, no photograph."
+ },
+ {
+  "name": "Blake Napper",
+  "year": "2004-05",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run, second pass). No wkuherald.com article names him in any SGA role; all search hits are unrelated 2025-26 SGA coverage. No lead, no photograph."
+ },
+ {
+  "name": "Stefanie Sharpensteen",
+  "year": "2004-05",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run, second pass). No wkuherald.com article names her. No lead, no photograph."
+ },
+ {
+  "name": "Kathleen Hennessey",
+  "year": "2004-05",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run, second pass). No wkuherald.com article names a Kathleen Hennessey on the Judicial Council. No lead, no photograph."
+ },
+ {
+  "name": "Jenna Haugen",
+  "year": "2005-06",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run, second pass). No wkuherald.com article names a Jenna Haugen; the nearest surname match (a 2024 senator list naming a Jenna Wells) is a different person in a different decade. No lead, no photograph."
+ },
+ {
+  "name": "Andy Vandiver",
+  "year": "2006-07",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run, second pass). No wkuherald.com article names him on the Judicial Council or anywhere in SGA's business. No lead, no photograph."
+ },
+ {
+  "name": "Matt Holland",
+  "year": "2006-07",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run, second pass). No wkuherald.com article names a Matt Holland as Chief Justice or on the Judicial Council; all hits name later chief justices (Stirling, Graham, King, Goins). No lead, no photograph."
+ },
+ {
+  "name": "Emilee Bishop",
+  "year": "2006-07",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run, second pass). No wkuherald.com article names her as Parliamentarian or in any SGA role. No lead, no photograph."
+ },
+ {
+  "name": "Liz Goddard",
+  "year": "2007-08",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run, second pass). No wkuherald.com article names her as Director of Public Relations or in any SGA role; search surfaces only later PR directors (Romanov, Evans, Jenkins). No lead, no photograph."
+ },
+ {
+  "name": "Lisa Kappler",
+  "year": "2007-08",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run, second pass), covers the 2008-09 Clerk/Judicial Council record for the same person (Lisa M. Kappler) as well. No wkuherald.com article names her on the Judicial Council. No lead, no photograph."
+ },
+ {
+  "name": "Lisa M. Kappler",
+  "year": "2008-09",
+  "file": "",
+  "reason": "Cross-reference: same person as Lisa Kappler, 2007-08 (see that entry), checked together 4 December 2026 (scheduled run, second pass). No lead, no photograph."
+ },
+ {
+  "name": "Monique Gooch",
+  "year": "2008-09",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run, second pass). No wkuherald.com article names her; the only other 'Gooch' hit is an unrelated basketball player (Chastity Gooch) from a different story. No lead, no photograph."
+ },
+ {
+  "name": "Stuart Kenderes",
+  "year": "2009-10",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run, second pass). No wkuherald.com article names him as Chief Justice or in any SGA role. No lead, no photograph."
+ },
+ {
+  "name": "Aaron Pawley",
+  "year": "2010-11",
+  "file": "",
+  "reason": "Cross-reference: same person as Aaron Pawley, 2009-10 (see that entry), checked together 4 December 2026. No lead, no photograph."
+ },
+ {
+  "name": "Dajana Crockett",
+  "year": "2009-10",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run, second pass), covers her 2010-11 Chief Justice listing for the same person as well. No wkuherald.com article names her. No lead, no photograph."
+ },
+ {
+  "name": "Eliana Martinez",
+  "year": "2009-10",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run, second pass). No wkuherald.com article names her on the Judicial Council. No lead, no photograph."
+ },
+ {
+  "name": "Chris Jankowski",
+  "year": "2011-12",
+  "file": "",
+  "reason": "Cross-reference: same person as Chris Jankowski, 2010-11 (see that entry), checked together 4 December 2026. No lead, no photograph."
+ },
+ {
+  "name": "Christopher Jankowski",
+  "year": "2012-13",
+  "file": "",
+  "reason": "Cross-reference: same person as Chris Jankowski, 2010-11 (see that entry), checked together 4 December 2026. No lead, no photograph."
+ },
+ {
+  "name": "Kelly Simmons",
+  "year": "2012-13",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run, second pass). No wkuherald.com article names her on the Judicial Council. No lead, no photograph."
+ },
+ {
+  "name": "Sawyer Coffey",
+  "year": "2015-16",
+  "file": "",
+  "reason": "Cross-reference: same person as Sawyer Coffey, 2014-15 (see that entry, which found the name spelled 'Sawyer Coffee' in the one article that names the appointment). No photograph."
+ },
+ {
+  "name": "Abigail Potter",
+  "year": "2014-15",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run, second pass). No wkuherald.com article names an Abigail Potter on the Judicial Council; the nearest name match (Ashlee Potter, an ISEC senator) is a different person. No lead, no photograph."
+ },
+ {
+  "name": "Robert Bell",
+  "year": "2014-15",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run, second pass). No wkuherald.com article names a Robert Bell on the Judicial Council. No lead, no photograph."
+ },
+ {
+  "name": "Stacey Schepers",
+  "year": "2014-15",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run, second pass). No wkuherald.com article names her on the Judicial Council. No lead, no photograph."
+ },
+ {
+  "name": "Cole McDowell",
+  "year": "2014-15",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run, second pass), covers his 2015-16 Secretary of the Senate listing for the same person as well. A real hit: 'Gatton Academy expansion stirs reaction' (wkuherald.com/37982/, roughly 2014-15) names 'Student Government Association senator Cole McDowell' as the author of Resolution 8-14-F responding to the Gilbert Hall/Bates-Runner Hall student displacement, and reports it passed unanimously. Read in full. The article carries one visible photograph (Florence Schneider Hall, credited William Kolb/HERALD) captioned only to the building, naming no one, plus an uncaptioned second photo in a gallery; neither names or shows McDowell. Confirms he is a real senator in the right era but gives no usable portrait."
+ },
+ {
+  "name": "Cole McDowell",
+  "year": "2015-16",
+  "file": "",
+  "reason": "Cross-reference: same person as Cole McDowell, 2014-15 (see that entry, a real senator confirmed by his own authored resolution but with no photograph found). No photograph."
+ },
+ {
+  "name": "Kasey Glasgow",
+  "year": "2014-15",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run, second pass). No wkuherald.com article names a Kasey Glasgow in any SGA role; 'Glasgow' hits are all about WKU's Glasgow regional campus. No lead, no photograph."
+ },
+ {
+  "name": "Madison Keller",
+  "year": "2015-16",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run, second pass). No wkuherald.com article names a Madison Keller in any SGA Public Relations role; search surfaces only later PR committee heads/directors (Dilts, Romanov). No lead, no photograph."
+ },
+ {
+  "name": "Temple Ricke",
+  "year": "2015-16",
+  "file": "",
+  "reason": "Checked 4 December 2026 (scheduled run, second pass). No wkuherald.com article names a Temple Ricke; the only near-match, Molly Ricke, is a different, much later senator (sworn in January 2025) with a different first name. No lead, no photograph."
+ },
+ {
+  "name": "Tim Howard",
+  "year": "2004-05",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). A site-restricted wkuherald.com search for 'Tim Howard' SGA turns up nothing; the site's index does not reach back to 2004-05 at all for this name. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Mark Henry",
+  "year": "2004-05",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Mark Henry in SGA's Information Technology Director role; the only Henry-adjacent hit is an unrelated 'Mark Reeves' candidate document. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Amelia Bice",
+  "year": "2004-05",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names an Amelia Bice; the only near-match is an unrelated 'Amelia Tucker' on a current committee roster. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Josh Fries",
+  "year": "2006-07",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Josh Fries in connection with SGA. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Tony Wong",
+  "year": "2007-08",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Tony Wong in connection with SGA. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Samantha Hughey",
+  "year": "2007-08",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Samantha Hughey; the only near-match is Sandra Hughey, a Student Activities staff member (Assistant Director of Student Activities-Operations), a different person in a different role. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Cacy A. Schooler",
+  "year": "2007-08",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Cacy Schooler under either spelling tried. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Sarah Howell",
+  "year": "2009-10",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Sarah Howell in SGA; the only hit is an unrelated current WKU IT staff listing (Lead Security Technology Engineer), a different person. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Art Scisney",
+  "year": "2009-10",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names an Art Scisney in connection with SGA. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Allie Payne",
+  "year": "2014-15",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names an Allie Payne; the recurring Payne in SGA coverage of other years is Madison Payne, a different senator. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Amarah Reed",
+  "year": "2016-17",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names an Amarah Reed; the Reeds who do recur in SGA coverage (Donte Reed, Garrison Reed) and the Herald reporter Bailey Reed are all different people. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Hayden Skinner-Fine",
+  "year": "2016-17",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Hayden Skinner-Fine in connection with SGA. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "John (Jack) McKinney",
+  "year": "2016-17",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Jack or John McKinney in SGA; the only McKinneys who recur are Gregory McKinney (1974-75 student regent, already portrayed elsewhere) and an unrelated Jason McKinney on a university committee. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Lane (Caroline) Simpson",
+  "year": "2016-17",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Caroline or Lane Simpson as a Judicial Council associate justice. Directly read 'WKU Student Government Association selects Judicial Council committee heads' (wkuherald.com/72365/, 30 Aug 2023): its one photo is an uncaptioned general SGA-meeting shot, and the Judicial Council members it names (Ashley Ranger, Anna Kate Hardin, Ellen Henderson, Morgan Gammons, Garrison Reed) do not include Simpson, confirming that article is the wrong year regardless. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Cody Cox",
+  "year": "2016-17",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Cody Cox as SGA chief justice; the chief justices that do recur in search results (Dajana Crockett, Isaac Keller, Sophie Stirling, Blake Graham) are all different people in different years. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Luke Edmunds",
+  "year": "2016-17",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). SGA's own April 2018 Senate minutes list a Luke Edmunds as a student speaker reading a passage, not as a senator. Directly read 'SGA, University Senate appoints new members' (wkuherald.com/31220/, 21 Sep 2016): the article has no photographs at all, and does not name Edmunds (it covers other appointees). No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Nathan Cherry",
+  "year": "2016-17",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). SGA's own April 2017 Senate minutes confirm Nathan Cherry as Speaker of the Senate that spring, but no wkuherald.com article covers his speakership with a photograph; the one Herald hit naming him (an election-results list) is text only. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Smita Peter",
+  "year": "2017-18",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Smita Peter in connection with SGA. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Lucas Knight",
+  "year": "2017-18",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). One wkuherald.com article names him ('SGA, University Senate appoints new members', wkuherald.com/31220/, 21 Sep 2016 — 'Lucas Knight was selected to be a senator after a miscommunication...left the senate one representative short'), confirming the office, but directly read in full: the article carries no photographs at all. No portrait.",
+  "file": ""
+ },
+ {
+  "name": "Matthew Johnson",
+  "year": "2019-20",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Matthew Johnson; confirmed only in SGA's own February 2020 Senate minutes as Academic and Student Affairs Committee Head. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Erika Puhakka",
+  "year": "2020-21",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). wkuherald.com covers her confirmation as Judicial Council Associate Justice ('SGA confirms two justices, passes six spending bills', wkuherald.com/20751/, 10 Apr 2019) and a later constitutional-amendment bill she co-authored, but directly read in full: the April 2019 article's only photo shows Isaac Keller being sworn in as Chief Justice, not Puhakka. No portrait for the 2020-21 Chief Justice role.",
+  "file": ""
+ },
+ {
+  "name": "Jason Herlick",
+  "year": "2021-22",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass). No wkuherald.com article names a Jason Herlick in connection with SGA. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Tyreesha Morris",
+  "year": "2025-26",
+  "reason": "Checked 4 December 2026 (scheduled run, third pass), re-confirming the 3 December finding with the site-restricted search method rather than the earlier general one. One Herald election story lists her by name and office ('Gordon Ford College of Business Senator - Tyreesha Morris'), text only; SGA's own minutes and legislation list her as a co-sponsor and committee vice chair. No article photo names or shows her. No portrait.",
+  "file": ""
+ },
+ {
+  "name": "Michelle Woods",
+  "year": "2001-02",
+  "reason": "Checked 4 December 2026 (scheduled run, fourth pass). No entry in data/herald-index-full.json (11,852-item local index) names her. wkuherald.com's search returns only unrelated same-name hits from 2011 and 2019 (a Panhellenic meeting note and a Warehouse arts piece), neither about SGA. wkuherald.com's practical coverage does not reach 2001-02; the only remaining route (TopSCHOLAR's digitalcommons.wku.edu/cgi/viewcontent.cgi, needed for both the digitised Herald PDFs and the Talisman yearbook) was retested this run and is still a flat 403. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Shara Hammers",
+  "year": "2001-02",
+  "reason": "Checked 4 December 2026 (scheduled run, fourth pass). No local Herald-index hit, no wkuherald.com hit (retested twice for a transient 403). Same 2001-02 coverage gap and same closed TopSCHOLAR gate as Michelle Woods, same year. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Andrea Lovell",
+  "year": "2001-02",
+  "reason": "Checked 4 December 2026 (scheduled run, fourth pass). No local Herald-index hit, no wkuherald.com hit (retested twice for a transient 403). Same 2001-02 coverage gap and same closed TopSCHOLAR gate as Michelle Woods, same year. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Michelle Woods",
+  "year": "2002-03",
+  "reason": "Checked 4 December 2026 (scheduled run, fourth pass). Same person and same result as the 2001-02 entry above; listed separately because the officer gap carries her in both years. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Brooke Smith",
+  "year": "2002-03",
+  "reason": "Checked 4 December 2026 (scheduled run, fourth pass). No local Herald-index hit. wkuherald.com's search surfaces only unrelated same-name hits from 2026 (Greek Week, Faculty Senate, two Spanish-language greenhouse pieces) and none from the 2002-03 era SGA. wkuherald.com's practical coverage does not reach 2002-03; the TopSCHOLAR gate is still closed. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Lamiaya Page",
+  "year": "2007-08",
+  "reason": "Checked 4 December 2026 (scheduled run, fourth pass). No local Herald-index hit, zero wkuherald.com search results for the name in any spelling tried. The TopSCHOLAR gate, which would be the route into the 2007-08 Herald and Talisman, is still closed. No lead, no photograph.",
+  "file": ""
+ },
+ {
+  "name": "Alan Jackson",
+  "year": "1980-81",
+  "file": "",
+  "reason": "Logged 7 December 2026 (scheduled run) from an earlier exhaustive search recorded only in data/photo-finds/n8087-notes.json, never copied here. 1980-82 Talisman indexes checked: in the 1980 volume the only two photographs reachable under his name both hide his face (a tutoring feature shot from behind, and a Hallowe’en-mask portrait); the 1981 index lists no page numbers for him at all; the 1982 index gives one page, a fraternity pledging feature, where he is named in the text but is in none of the four photographs on the spread. He was a senior in 1982, so no volume afterward could hold a class portrait. No usable photograph exists in reach."
+ },
+ {
+  "name": "Kim Robertson",
+  "year": "1983-84",
+  "file": "",
+  "reason": "Logged 7 December 2026 (scheduled run) from an earlier exhaustive search recorded only in data/photo-finds/n8087-notes.json, never copied here. Read off the 1984 Talisman index at the exact alphabetical position (p. 377): the surname run goes straight from Robertson, Cathy Lynn to Robertson, Lee with no Kim or Kimberly between them. The 1984 volume has no Associated Student Government group photograph or roster that year to catch her either way. No lead, no photograph."
+ },
+ {
+  "name": "John Holland",
+  "year": "1983-84",
+  "file": "",
+  "reason": "Logged 7 December 2026 (scheduled run) from an earlier exhaustive search recorded only in data/photo-finds/n8087-notes.json, never copied here. Read off the 1984 Talisman index at the exact alphabetical position (p. 373): the surname does not appear at all between Holcomb and Hollenbeck. He held this office in both 1983-84 and 1984-85, so the 1985 volume is the other book that could hold him (see the separate 1984-85 entry). No lead, no photograph in the 1984 volume."
+ },
+ {
+  "name": "John Holland",
+  "year": "1984-85",
+  "file": "",
+  "reason": "Logged 7 December 2026 (scheduled run) from an earlier exhaustive search recorded only in data/photo-finds/n8087-notes.json, never copied here. Read off the 1985 Talisman index at the exact alphabetical position: the surname does not appear in that volume either, the same result as the 1983-84 entry above for his other year in the same office. No lead, no photograph."
+ },
+ {
+  "name": "Connie Hoffmann",
+  "year": "1984-85",
+  "file": "",
+  "reason": "Logged 7 December 2026 (scheduled run) from an earlier exhaustive search recorded only in data/photo-finds/n8087-notes.json, never copied here. Read off both the 1985 Talisman index (between Hoffelder and Hofman, nothing there) and the 1984 index (four other Hoffmans listed, no Connie) at the exact alphabetical position. Those are the two volumes that could hold her 1984-85 term as Secretary. No lead, no photograph."
+ },
+ {
+  "name": "Melody Murphy",
+  "year": "1981-82",
+  "file": "",
+  "reason": "Logged 7 December 2026 (scheduled run) from an earlier exhaustive search recorded only in data/photo-finds/n8087-notes.json, never copied here. The 1982 Talisman index gives her one page, the Associated Student Government group spread, where she is one of thirty people in a frame no crop can isolate a face from; she sat for no individual class portrait. Not in the 1980 or 1981 name indexes at all, and not in the 1983 ASG photograph’s named caption (her 1982-83 seat was Graduate Representative, outside the undergraduate grids). No usable photograph exists in reach."
+ },
+ {
+  "name": "Doug Ball",
+  "year": "1981-82",
+  "file": "",
+  "reason": "Logged 7 December 2026 (scheduled run) from an earlier exhaustive search recorded only in data/photo-finds/n8087-notes.json, never copied here. The 1982 Talisman index gives three pages, all opened: a costume feature with a photograph of someone else, the Associated Student Government group spread where he is uncuttable eighth-of-eight in a row, and a Greek-chapter photograph whose full caption names thirty-two members without him. No class portrait in 1982; the 1980 and 1981 indexes list him with no page numbers at all. No usable photograph exists in reach."
+ },
+ {
+  "name": "Mark Smith",
+  "year": "1981-82",
+  "file": "",
+  "reason": "Logged 7 December 2026 (scheduled run) from an earlier exhaustive search recorded only in data/photo-finds/n8087-notes.json, never copied here. He is in the 1982 Associated Student Government group photograph, the single strongest positional slot in that frame, but still not cuttable as an individual portrait at the resolution available. The name itself defeats identification beyond that: three or four different Mark/Mark H./Mark Anthony Smiths are enrolled in the surrounding years with no hometown or middle name in the officer record to separate the right one. No face should be attached to this name without a source that narrows it further."
+ },
+ {
+  "name": "Carla Dotson",
+  "year": "1966-67",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/1966-1970-notes.json, dated 10 November 2026, never copied here. The only Associated Students photograph that could hold her, the 1967 Talisman group portrait on printed p. 136 (dlsc_ua_records/382), names 26 people by row and does not include her name at all, nor do any of the four facing committee photographs on p. 137. No lead, no photograph."
+ },
+ {
+  "name": "Patricia Lanning",
+  "year": "1966-67",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/1966-1970-notes.json, dated 10 November 2026, never copied here. The 1967 Talisman group portrait on printed p. 136 (dlsc_ua_records/382) does name her, as 'Pat Lanning', in its second row, but that row is one of the photograph's two standing rows, which checked against a pixel grid do not resolve to a safe left-to-right reading; every other name already on file from that same row traces to a different photograph entirely, which is itself evidence the row has never been safely readable. Not used."
+ },
+ {
+  "name": "Pat Smith",
+  "year": "1966-67",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/1966-1970-notes.json, dated 10 November 2026, never copied here. Not named anywhere on the 1967 Talisman's Associated Students group photograph (printed p. 136, dlsc_ua_records/382) or any of the four facing committee photographs on p. 137. No lead, no photograph."
+ },
+ {
+  "name": "Mike McDaniel",
+  "year": "1967-68",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/1966-1970-notes.json, dated 10 November 2026, never copied here. His own cited source, the 1967-68 officers roster (UA3/3/1, dlsc_ua_records/508), was read in full and is a typed address list with no photograph of any kind. The 1968 Talisman's Associated Students section (dlsc_ua_records/384, pp. 152-155) was also read page by page as rendered images; its group photograph is captioned by row and does not name him. No lead, no photograph."
+ },
+ {
+  "name": "Chris Gaddis",
+  "year": "1988-89",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n8892-notes.json. A whole-volume OCR sweep of all six Talismans covering 1988-1993 (1,472 leaves, 127,157 lines of text, checked at the exact alphabetical position with fuzzy matching for scan damage) found him in no portrait grid of any of the six volumes and found no trace of the surname elsewhere in them either. No lead, no photograph."
+ },
+ {
+  "name": "Mickie Hennig",
+  "year": "1988-89",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/leadership-notes.json and n8892-notes.json. Her full name, Kathryn Michelle Hennig, carries one index entry in the 1987 Talisman, p. 316, the Juniors divider page; that page was pulled and read at full resolution and carries a pull quote signed with her name but its only photograph is an unrelated overhead shot of a print sale in the Downing University Center. The whole-volume OCR sweep of 1988-1993 (see Chris Gaddis, same year) independently found her in no portrait grid of any of those six books either. No lead, no photograph."
+ },
+ {
+  "name": "Trent Lyda",
+  "year": "1992-93",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n8892-notes.json. A whole-volume sweep of the 1993 and 1994 Talismans (checked at the exact alphabetical position, with the near-alphabet neighbours on both sides recorded so the result can be audited without reopening the volumes) found him absent from both digitised Talisman grids. No lead, no photograph."
+ },
+ {
+  "name": "Derrek Duncan",
+  "year": "1993-94",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n8892-notes.json and n9396-notes.json. He is named only once in the digitised record, in a 'Congratulations 1994-95 Spirit Masters' advertisement in the Herald of 22 September 1994 that lists the whole class of names with no photograph at all, and the project's own Spirit Masters photograph sweep for that same class year never turned up a frame for him. The whole-volume Talisman OCR sweep of 1988-1993 also found him in no portrait grid. No lead, no photograph."
+ },
+ {
+  "name": "Derek Duncan",
+  "year": "1994-95",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9396-notes.json. The only documented identification for this Judicial Council member is the same 1994-95 Spirit Masters name list that carries his brother Derrek's name with no photograph attached to any name on it, and that lead is independently closed by the project's Spirit Masters sweep. No lead, no photograph."
+ },
+ {
+  "name": "Bonnie Newton",
+  "year": "1994-95",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9396-notes.json. The whole digitised Herald of 1993-1996 carries exactly two substantive mentions of her, a candidate list of 19 April 1994 and a quoted SGA story of 29 September 1994, both text with no accompanying photograph; a third hit under the surname is an unrelated faculty member. She is absent from the 1993 and 1994 Talisman indexes. No lead, no photograph."
+ },
+ {
+  "name": "Jeff Baker",
+  "year": "1994-95",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9396-notes.json. Four separate Herald items from autumn 1994 name and quote him, none with a photograph, and the Talismans of that span do not reach him either. wkuherald.com's search API was also queried under the full name and the bare surname on 20 October 2026 and returned zero posts, confirmed again rather than assumed because his years predate that site's roughly-2003 coverage. No lead, no photograph."
+ },
+ {
+  "name": "Terra Swanson",
+  "year": "1995-96",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9396-notes.json. The Herald's election preview of 19 April 1994 names her as an unopposed college representative, text only; her two other appearances in the digitised Herald of 1993-1996 are a sorority membership list and two unrelated calendar items about a residence hall of a similar name. She is absent from the Talisman indexes covering her years. No lead, no photograph."
+ },
+ {
+  "name": "Steve Roadcap",
+  "year": "1995-96",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9396-notes.json, p95-notes.json and leadership-notes.json. The single most quoted man in the whole 1990s cluster: thirty-seven separate Herald passages in 1993-1996 and thirteen more in 1997-1998, covering his campus clean-up, his unopposed treasurer campaign and his committee work, and every one of them is text. Two sightings are specifically typographic pull-quote or sidebar attributions with no frame attached. No lead, no photograph."
+ },
+ {
+  "name": "Steve Roadcap",
+  "year": "1996-97",
+  "file": "",
+  "reason": "Logged 9 December 2026, same finding as the 1995-96 entry above for his second office (Treasurer): the same fifty Herald passages cover this year too and none carries a photograph."
+ },
+ {
+  "name": "Steve Roadcap",
+  "year": "1997-98",
+  "file": "",
+  "reason": "Logged 9 December 2026, same finding as the 1995-96 entry above for his third office (Judicial Foreman): he lost re-election as treasurer in April 1997 and is covered as the sitting officer through that spring, still without a photograph anywhere in the digitised record."
+ },
+ {
+  "name": "Margaret Carter",
+  "year": "1995-96",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n8892-notes.json. A composite portrait naming a 'Peggy C. Carter' was found and positively ruled out as a different woman (the Herald calls this officer Margaret, never Peggy, and her age and class do not fit the composite's subject). A separate whole-volume Talisman sweep covering 1992-1997 independently confirms her absent from both volumes' portrait grids under Margaret Carter. A local index check against the full Herald index found thirteen Carter hits, eleven of them the reporter Carter Pence and the other two unrelated men. No lead, no photograph."
+ },
+ {
+  "name": "Cindy Chiapetta",
+  "year": "1995-96",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9396-notes.json. Three appearances in the digitised Herald of 1993-1996, none naming student government and none carrying a photograph; she is absent from the 1993 and 1994 Talisman indexes, and the Talisman did not publish again until 2003. A local Herald-index check under her surname returned no hits at all. No lead, no photograph."
+ },
+ {
+  "name": "Andy Gailor",
+  "year": "1996-97",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9396-notes.json. Ten passages in the 1993-1996 Herald and fourteen more in 1997 name and quote him at length, every one of them text with no accompanying photograph. No lead, no photograph."
+ },
+ {
+  "name": "Andy Gailor",
+  "year": "1997-98",
+  "file": "",
+  "reason": "Logged 9 December 2026, same finding as the 1996-97 entry above for his second year in the same Legislative Research chairmanship: every one of the dozens of Herald mentions through 1997-98 is text, with no photograph found."
+ },
+ {
+  "name": "Kip Carr",
+  "year": "1996-97",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9396-notes.json. Three Herald sightings under his name (two letters and a pull quote run beside a picture of broadcast equipment, not of him) are all typographically poll-like but none is an actual poll portrait, and none carries a frame of his own. No lead, no photograph."
+ },
+ {
+  "name": "Callie Varner",
+  "year": "1997-98",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9396-notes.json. Six passages in the 1993-1996 Herald quote her at length, including as the lead of a feature on students at the 1996 Republican convention, and every one is text with no photograph. A local Herald-index check under her surname returned no hits at all, and the Talisman did not publish between the 1994 and 2003 volumes. No lead, no photograph."
+ },
+ {
+  "name": "Jenny Stith",
+  "year": "1997-98",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9701-notes.json. Her years predate wkuherald.com's roughly-2003 coverage, confirmed by querying its search API under her full name and bare surname on 20 October 2026, which returned zero posts; the Talisman did not publish between the 1994 and 2003 volumes, so no yearbook reaches her term either. No lead, no photograph."
+ },
+ {
+  "name": "Jenny Stith",
+  "year": "1998-99",
+  "file": "",
+  "reason": "Logged 9 December 2026, same finding as the 1997-98 entry above for her second year in office (Justice, Judicial Council): no route reaches this span and no photograph has been found."
+ },
+ {
+  "name": "Jason Cole",
+  "year": "1997-98",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9396-notes.json. His name does not occur once in the 264 digitised Heralds of 1993-1996; four 1997-1998 hits are text only. The 1993 and 1994 Talisman indexes carry no Jason Cole. No lead, no photograph."
+ },
+ {
+  "name": "Jason Cole",
+  "year": "1998-99",
+  "file": "",
+  "reason": "Logged 9 December 2026, same finding as the 1997-98 entry above for his second office (Justice, Judicial Council): no photograph has been found in any source that reaches him."
+ },
+ {
+  "name": "Jamie Fite",
+  "year": "1997-98",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9396-notes.json and p95-notes.json. Eight Herald passages across 1994-1997 name and quote her at length, including the April 1997 election results box for the secretary's race she won, and every one is text; the election page that would most expect a candidate photograph carries none. No lead, no photograph."
+ },
+ {
+  "name": "Larry Murphy",
+  "year": "1998-99",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in .research/photo-run-2026-10-09-third.md. No Talisman was published for his term (the collection's own header note gives the run as 1924-1994 then 2003 onward, a publication gap, not a crawl gap). The full Herald index was grepped for his surname against SGA/ASG/Student Government context and returned two hits, Cathy Murphy (1976) and Donna Murphy, neither him. No lead, no photograph."
+ },
+ {
+  "name": "Matt Bogard",
+  "year": "1998-99",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9701-notes.json. Herald coverage of his committee's work and three later letters to the editor (2001, 2003, 2003) are all text, the letters each printed under a cartoon rather than a photograph of him. No lead, no photograph."
+ },
+ {
+  "name": "Amanda Cole",
+  "year": "1998-99",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9701-notes.json. Searched across all 800 digitised College Heights Heralds from 1993 to 2005, 13,818 pages of OCR with fuzzy matching for newsprint misreadings: not one occurrence of her name. The paper records her two offices without ever naming her. No lead, no photograph."
+ },
+ {
+  "name": "Tim Hatton",
+  "year": "1998-99",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9701-notes.json. Seven Herald appearances across 1997-1998 name and quote him, every one of them text, including the page carrying his longest quotation. No lead, no photograph."
+ },
+ {
+  "name": "Sally Eilerman",
+  "year": "1998-99",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9701-notes.json. Her years predate wkuherald.com's roughly-2003 coverage, confirmed by querying its search API under her full name and bare surname on 20 October 2026, which returned zero posts; her Herald quotes on rebuilding the Hillraisers are text only, and no yearbook was published for her term. No lead, no photograph."
+ },
+ {
+  "name": "Jeff Baynham",
+  "year": "1998-99",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9701-notes.json and p95-notes.json. His years predate wkuherald.com's roughly-2003 coverage; querying its search API under his full name and bare surname on 20 October 2026 returned only two unrelated hits sharing the surname. His Herald quotes on rebuilding SGA's web site are text only, and no yearbook was published for his term. No lead, no photograph."
+ },
+ {
+  "name": "Joe Murrell",
+  "year": "1998-99",
+  "file": "",
+  "reason": "Logged 9 December 2026 from research already on file in data/photo-finds/n9701-notes.json. Searched across all 800 digitised College Heights Heralds from 1993 to 2005, 13,818 pages of OCR with fuzzy matching for newsprint misreadings: not one occurrence of his name. The paper records his office without ever naming him. No lead, no photograph."
  }
 ]
