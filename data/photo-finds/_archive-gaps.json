@@ -1,5 +1,25 @@
 [
  {
+  "kind": "wrong volume checked",
+  "name": "David Smith",
+  "year": "1992-93",
+  "detail": "years.json has him as Chair, Academic Affairs in 1992-93. The only negative on file for this name is in _do-not-use.json dated to 1991-92, citing the 1992 Talisman ('Smith, Dave, 46', Dave Smith Sr., Ontario, Canada) as too common a name to confirm. That is the wrong academic year's yearbook: the 1992 Talisman covers 1991-92, not his 1992-93 office year. The 1993 Talisman (which would cover 1992-93) has never been checked for this name. digitalcommons.wku.edu/talisman/ was gated (404, Cloudflare challenge) on every attempt today, 12 December 2026, including this one; archive.org does not hold the 1993 volume (confirmed today, http 503/item-not-found for talisman1993west). Not yet exhausted - try the 1993 Talisman first, once a route to it opens.",
+  "src": {
+   "label": "data/photo-finds/_do-not-use.json (David Smith entry, dated to 1991-92)",
+   "url": "https://digitalcommons.wku.edu/talisman/"
+  }
+ },
+ {
+  "kind": "wrong volume checked",
+  "name": "Anne Guillory",
+  "year": "1997-98",
+  "detail": "years.json has her chairing both the Legislative Research and Constitutional Review committees in 1997-98. The only negative on file is in _do-not-use.json dated to 1996-97 (a photo described as unusable, lit from behind with her hand over her mouth). That is the wrong academic year's yearbook: a frame checked against 1996-97 does not stand in for 1997-98. The 1998 Talisman (which would cover 1997-98) has never been checked for this name. digitalcommons.wku.edu/talisman/ was gated (404, Cloudflare challenge) on every attempt today, 12 December 2026, including this one; archive.org does not hold the 1998 volume (confirmed today, http 503/item-not-found for talisman1998west). Not yet exhausted - try the 1998 Talisman first, once a route to it opens.",
+  "src": {
+   "label": "data/photo-finds/_do-not-use.json (Anne Guillory entry, dated to 1996-97)",
+   "url": "https://digitalcommons.wku.edu/talisman/"
+  }
+ },
+ {
   "kind": "missing term",
   "name": "Kaylee Egerer",
   "year": "2010-11",
