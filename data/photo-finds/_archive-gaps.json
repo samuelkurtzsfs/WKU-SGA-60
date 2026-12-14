@@ -1212,5 +1212,15 @@
    "label": "2016 Talisman, p. 314 (TopSCHOLAR dlsc_ua_records/8677, article 9667)",
    "url": "https://digitalcommons.wku.edu/cgi/viewcontent.cgi?article=9667&context=dlsc_ua_records"
   }
+ },
+ {
+  "kind": "false-positive headline, lead closed for good",
+  "name": "Frank Miller",
+  "year": "1983-84",
+  "detail": "Checked a lead this file's own Frank Miller write-up did not cite: the Herald index line 'Sargent, Glen. Supports Frank Miller for Senator', 26 April 1984 (TopSCHOLAR dlsc_ua_records/5871, article 6881, Vol. 59 No. 56). Downloaded the actual PDF (digitalcommons.wku.edu/cgi/viewcontent.cgi, 39.5MB, real %PDF-1.7 bytes) and read the letter rather than trusting the headline. It is a letter to the editor from graduate student Glen T. Sargent endorsing Kentucky's sitting 32nd-district STATE Senator Frank Miller of Bowling Green in his campaign for U.S. Congress on the 29 May 1984 primary ballot \u2014 'Senator' names the office he already held, not one he was running for, and the piece is entirely state/federal politics with no WKU or student-government content at all. It cannot be the ASG officer. The 1983-84 Frank Miller lead in data/photo-finds/n8087.json and _for-the-editor.md is unaffected and stays exactly where the 10 December write-up left it: face proved from the 1983 Talisman freshman portrait, person not proved. No other untried Herald hit for the name survives in this academic year.",
+  "src": {
+   "label": "Herald 59:56, 26 Apr 1984",
+   "url": "https://digitalcommons.wku.edu/dlsc_ua_records/5871"
+  }
  }
 ]
