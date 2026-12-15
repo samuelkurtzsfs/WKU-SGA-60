@@ -1222,5 +1222,15 @@
    "label": "Herald 59:56, 26 Apr 1984",
    "url": "https://digitalcommons.wku.edu/dlsc_ua_records/5871"
   }
+ },
+ {
+  "kind": "gate status, 15 December scheduled pass",
+  "name": null,
+  "year": null,
+  "detail": "Tested all four access routes fresh rather than trust the 11-14 December run of closed findings. digitalcommons.wku.edu's item landing pages (dlsc_ua_records/NNNN) answer 200 this run \u2014 a change from the total digitalcommons blockage recent passes logged \u2014 and archive.org and wkuherald.com both answer normally too. But cgi/viewcontent.cgi, the actual PDF endpoint, still returns 403 on a plain request with full browser navigation headers and a same-session cookie jar and Referer set to the item page, tested against both a Talisman (article=1408, the 1984 volume, dlsc_ua_records/408) and a Herald issue (article=6881, dlsc_ua_records/5871) that an earlier pass downloaded cleanly on 10 December. So the practical gate on new Talisman pages is unchanged: landing pages and tables of contents can be read, but nothing inside the PDF can. archive.org's talisman*west identifier list is still exactly the same 19 volumes (1943, 1946, 1947, 1963-65, 1971-81, 1986, 1987) \u2014 nothing from 1982-85 or 1988 onward has been digitized there. Used the open routes instead: ran wkuherald.com's search API and a site:wku.edu web search against four untried names from the 6 September truly-missing queue who fall in its 2003-on coverage \u2014 Carter Smith (2025-26), Joel Hornback (2023-24), Barrett Gibbs (2022-23), Gunnar Robinson (2022-23) \u2014 and closed all four to _do-not-use.json with no portrait found. No new photograph landed this pass.",
+  "src": {
+   "label": "direct HTTP checks, 15 December 2026",
+   "url": "https://digitalcommons.wku.edu/"
+  }
  }
 ]
