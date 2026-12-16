@@ -840,19 +840,22 @@
   "years": [
    "2016-17",
    "2017-18"
-  ]
+  ],
+  "note": "wkuherald.com full-text search returns 14 hits (senator-at-large/senate business, 2017-18). Checked every post carrying a photograph: the election-results story (wkuherald.com/28871, \"Next student body president elected to office\") names him among twelve senators-at-large elected but its one photograph is captioned to Savannah Molyneaux, Andi Dahmer, Kara Lowry and Conner Hounshell, not to him. No other wkuherald.com article naming him carries a photograph with an individual caption. Talisman does not cover this period: it ceased as a yearbook in 1996 and was revived in 2003 as a themed feature magazine with no organizational section."
  },
  {
   "name": "Alex Sergent",
   "years": [
    "2017-18"
-  ]
+  ],
+  "note": "wkuherald.com full-text search returns 14 hits (Public Relations Chair/senator, 2017-18). Checked every post with a photograph; the ones that carry one show generic, uncaptioned chamber scenes or crowd shots unrelated to him by name. No photograph on wkuherald.com identifies him. Talisman does not cover this period (revived 2003 as a themed magazine)."
  },
  {
   "name": "Deekshita Madas",
   "years": [
    "2017-18"
-  ]
+  ],
+  "note": "wkuherald.com full-text search returns 2 hits. The election-results story (wkuherald.com/28871) names her among the senators-at-large elected but carries only one photograph, captioned to four other people. The Indian Student Association feature (wkuherald.com/29046) quotes her as the group's secretary but carries no image at all (0 inline images, generic/no featured image). No photograph found."
  },
  {
   "name": "Devan Richardson",
@@ -864,7 +867,8 @@
   "name": "Jordan Tackett",
   "years": [
    "2017-18"
-  ]
+  ],
+  "note": "wkuherald.com full-text search returns 2 hits. The election-results story (wkuherald.com/28871) names her among the senators-at-large elected but its one photograph is captioned to four other people. The pride-festival funding story (wkuherald.com/27996) was checked and carries no photograph identifying her. No photograph found."
  },
  {
   "name": "Lucas Knight",
@@ -948,14 +952,16 @@
   "name": "Abi Canter",
   "years": [
    "2021-22"
-  ]
+  ],
+  "note": "wkuherald.com full-text search for \"Abi Canter\" returns one hit, wkuherald.com/16196 (\"Everyday is a holiday: Celebrating Friday the 13th\"), and the match is a false positive on \"Canterbury\" (Chaucer's Canterbury Tales) \u2014 the article never mentions Abi Canter. No genuine hit on wkuherald.com. Too recent (2021-22) for Talisman, which carries no organizational section after its 2003 revival as a themed magazine."
  },
  {
   "name": "Caleb Collins",
   "years": [
    "2021-22",
    "2022-23"
-  ]
+  ],
+  "note": "wkuherald.com full-text search returns 5 hits (senator-at-large 2021-22, community outreach committee chair 2022-23). The election-night gallery (wkuherald.com/65821) was checked photo by photo across all 8 images in its gallery (IDs 65823-65830 via the WordPress media API): every caption names Cole Bornefeld, Sam Kurtz, Garrison Reed, Alexis Courtenay or Holden Schroeder, none names Collins, though the story text lists him among the senators-at-large elected. The committee-chairs story (wkuherald.com/67853) names him as the new community outreach chair but its one photograph, credited to Sean McInnis, is an undated generic shot of the executive cabinet with no individual captions. No photograph found."
  },
  {
   "name": "Elizabeth DeLozier",
@@ -967,7 +973,8 @@
   "name": "James Cecil",
   "years": [
    "2021-22"
-  ]
+  ],
+  "note": "wkuherald.com full-text search returns 8 hits (senior class senator 2021-22). The election-night gallery (wkuherald.com/65821, same 8-photo set checked for Caleb Collins) names him in text among the senior class senators but no caption in the gallery names him. The Talisman-centennial story (wkuherald.com/77584) is a false-positive match on \"Cecilia\" (co-executive editor Cecilia Alali), not James Cecil. No photograph found."
  },
  {
   "name": "Jesse Banales",
@@ -987,7 +994,8 @@
   "years": [
    "2021-22",
    "2023-24"
-  ]
+  ],
+  "note": "wkuherald.com full-text search returns 7 hits (senator, 2021-22 and 2023-24). Checked the Judicial Council/committee-heads story (wkuherald.com/72365) and the election-results story (wkuherald.com/71533): both carry one photograph each, both generic chamber/cabinet scenes with no individual captions naming her. No photograph found."
  },
  {
   "name": "Nicole Massarone",
@@ -1048,13 +1056,15 @@
   "name": "Juan Tomas",
   "years": [
    "2022-23"
-  ]
+  ],
+  "note": "wkuherald.com full-text search returns 1 hit, the DEI-reflection feature (wkuherald.com/61824), which quotes him at length as HOLAS vice president but carries zero inline images and a featured image captioned to an unnamed \"ISEC student,\" not him. No photograph found."
  },
  {
   "name": "Maksim Zaepfel",
   "years": [
    "2022-23"
-  ]
+  ],
+  "note": "wkuherald.com full-text search for \"Maksim Zaepfel\" returns zero hits. He is named (as \"Makism Zaepfel\", a misspelling in the Herald's own text) among the senators-at-large in the election-results story (wkuherald.com/65821), whose one 8-photo gallery was checked and carries no caption naming him. No photograph found."
  },
  {
   "name": "Mallory Hardesty",
@@ -1084,7 +1094,8 @@
   "name": "Trevor Clark",
   "years": [
    "2022-23"
-  ]
+  ],
+  "note": "wkuherald.com full-text search returns 9 hits (senator-at-large, 2022-23); several are baseball articles about a different Trevor Clark (a WKU pitcher), not this one. Of the SGA-relevant hits, the committee-chairs story (wkuherald.com/67853) names him as a newly seated senator-at-large but its one photograph is the same generic, uncaptioned executive-cabinet shot checked for Caleb Collins. No photograph found."
  },
  {
   "name": "Connor Ferguson",

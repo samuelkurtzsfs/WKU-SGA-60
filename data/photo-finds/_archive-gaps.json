@@ -1232,5 +1232,15 @@
    "label": "direct HTTP checks, 15 December 2026",
    "url": "https://digitalcommons.wku.edu/"
   }
+ },
+ {
+  "kind": "untried queue corner closed, all eleven negative",
+  "name": null,
+  "year": null,
+  "detail": "16 December scheduled run. Before researching, found an actual gap in the automated coverage this register had not flagged: of the 203 entries in _officers-truly-missing-2026-09-06.json, 186 are logged elsewhere as closed (nine of those are simply stale, already published in data/photos.json) but eleven had neither a \"note\" here nor an entry in _do-not-use.json, meaning nobody had actually searched for them: William Hurst, Alex Sergent and Deekshita Madas and Jordan Tackett (all 2017-18), Abi Canter, Caleb Collins, James Cecil and Maiah Cisco (2021-23), Juan Tomas, Maksim Zaepfel and Trevor Clark (2022-23). These are all too recent for Talisman, which this register already has as a themed feature magazine since its 2003 revival with no organizational section, so wkuherald.com's WordPress search API (/wp-json/wp/v2/posts?search=) was the only route. Searched all eleven, fetched every post that carries a photograph (including the full 8-image gallery behind the April 2022 election-night story, via the media API, caption by caption), and found no individual caption naming any of them: routine SGA meeting and election coverage of this era runs one generic, uncaptioned chamber or cabinet photograph per story, not one per person. Full detail logged against each name in _officers-truly-missing-2026-09-06.json. No new portrait. Also retested the digitalcommons PDF gate fresh: cgi/viewcontent.cgi answered a valid %PDF-1.7 on the first try this run (article 1417, the 1993 Talisman), so the Cloudflare closure the 15 December passes logged had lifted again by this run; the open window was spent on the eleven wkuherald.com names above rather than reopening the 14-person editor queue, which needs judgement, not more searching.",
+  "src": {
+   "label": "16 December 2026 photograph run (scheduled)",
+   "url": "https://wkuherald.com/wp-json/wp/v2/posts"
+  }
  }
 ]
