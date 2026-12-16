@@ -7751,6 +7751,37 @@ caption-level confirmation for any of them. Full detail in
 No file in `data/photos.json` or `data/photos/` changed. `build.py` and `check_data.py` both pass
 clean. Landed on `research-photos`.
 
+### Photograph run of 16 December: eleven untried names in the 2026-09-06 missing-officers list closed, all negative
+
+Baseline reconfirmed first, same method as every run since 21 August: all four priority-one
+presidents (Nick Todd, Katie Dawson, Jeanne Johnson, Reagan Gilley) and every other president and
+student regent still carry a portrait, and all 61 years still carry at least one photograph. PR
+#835 (`research-photos`) already had this routine saying, as of three passes on 15 December, that
+no further automated work was available and the only open items were the 14 `_for-the-editor.md`
+cases that need a person's judgement.
+
+Rather than re-run that same conclusion a fourth time, checked whether it was actually true: of
+the 203 names in `data/photo-finds/_officers-truly-missing-2026-09-06.json`, eleven had neither a
+`note` recording a search nor an entry in `_do-not-use.json` — nobody had looked for them. William
+Hurst, Alex Sergent, Deekshita Madas and Jordan Tackett (senators-at-large, 2017-18); Abi Canter,
+Caleb Collins, James Cecil and Maiah Cisco (senators, 2021-23); Juan Tomas, Maksim Zaepfel and
+Trevor Clark (senators, 2022-23). All too recent for the Talisman (a themed feature magazine since
+its 2003 revival, no organizational section), so searched `wkuherald.com`'s own WordPress API
+(`/wp-json/wp/v2/posts?search=`) for each, and checked the WordPress media API
+(`/wp-json/wp/v2/media/<id>`) for every gallery behind a hit, including all eight images behind
+the 20 April 2022 election-night story (`wkuherald.com/65821`). No caption anywhere names any of
+the eleven; routine SGA news coverage of this era runs one generic, uncaptioned chamber or cabinet
+photograph per story, not one per person named in its text. Full reasoning logged against each
+name in `_officers-truly-missing-2026-09-06.json`; summary in `_archive-gaps.json`.
+
+Also retested the PDF gate rather than trust 15 December's closed reading: `cgi/viewcontent.cgi`
+answered a clean `%PDF-1.7` on the first try (article 1417, the 1993 Talisman) — open again. Spent
+the window on the eleven names above rather than the editor queue, which automated search cannot
+close.
+
+No file in `data/photos.json` or `data/photos/` changed. `build.py` and `check_data.py` both pass
+clean. Landed on `research-photos`, PR #835.
+
 ## 9. Restarting a session
 
 ```bash
