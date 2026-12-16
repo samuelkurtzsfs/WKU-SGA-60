@@ -21,13 +21,15 @@
   "name": "Bonnie Spinnogatti",
   "years": [
    "1967-68"
-  ]
+  ],
+  "note": "1967-68 is too early for the Talisman holdings on archive.org (which run 1971-1981, 1986, 1987, not 1967-1970) and the digitalcommons.wku.edu PDF endpoint (cgi/viewcontent.cgi) is behind a Cloudflare challenge as of 16 December 2026, so the TopSCHOLAR-hosted Talisman volumes for this year cannot be read either. wkuherald.com's full text does not start until roughly 2003, decades after this term. No route currently open can check this name; revisit once the PDF gate reopens."
  },
  {
   "name": "Keith Petrie",
   "years": [
    "1967-68"
-  ]
+  ],
+  "note": "Same gate problem as Bonnie Spinnogatti, same 1967-68 year: Talisman not on archive.org for this span, digitalcommons.wku.edu's viewcontent.cgi returning a Cloudflare challenge rather than a PDF as of 16 December 2026, and wkuherald.com's full text not reaching back this far. No route currently open can check this name."
  },
  {
   "name": "Mike McDaniel",
@@ -39,13 +41,15 @@
   "name": "Donna Showalter",
   "years": [
    "1969-70"
-  ]
+  ],
+  "note": "1969-70, same problem: not among archive.org's digitized Talisman years (1971-1981, 1986, 1987), and digitalcommons.wku.edu's viewcontent.cgi is behind a Cloudflare challenge as of 16 December 2026, so the TopSCHOLAR-hosted volume cannot be read either. wkuherald.com's full text does not reach this far back. No route currently open can check this name."
  },
  {
   "name": "Mike Durham",
   "years": [
    "1969-70"
-  ]
+  ],
+  "note": "1968-69/1969-70, same problem: not among archive.org's digitized Talisman years, and digitalcommons.wku.edu's viewcontent.cgi is behind a Cloudflare challenge as of 16 December 2026. wkuherald.com's full text does not reach this far back. No route currently open can check this name."
  },
  {
   "name": "Vern Pulman",
@@ -106,7 +110,8 @@
   "name": "Pat Franke",
   "years": [
    "1984-85"
-  ]
+  ],
+  "note": "1984-85 is also outside archive.org's digitized Talisman years (1971-1981, 1986, 1987 only), and digitalcommons.wku.edu's viewcontent.cgi is behind a Cloudflare challenge as of 16 December 2026, so the TopSCHOLAR-hosted 1985 volume cannot be read either. wkuherald.com's full text does not reach this far back. No route currently open can check this name."
  },
  {
   "name": "Chris Millay",
@@ -581,13 +586,15 @@
   "name": "Jane Wood",
   "years": [
    "2011-12"
-  ]
+  ],
+  "note": "Director of Public Relations, 2011-12. Too recent for the Talisman, which carries no organizational section after its 2003 revival as a themed feature magazine. wkuherald.com's search for \"Wood\" against 2011-2012 returns no SGA-relevant hit for her specifically (results are dominated by unrelated common-word matches, e.g. \"Woodstown, N.J.\"); checked the one plausibly relevant article, \"SGA holds meeting at South Campus\" (wkuherald.com/46272, 3 Oct 2012), which does not name her and carries no photograph (featured_media 0). No photograph found."
  },
  {
   "name": "Rachel Calhoun",
   "years": [
    "2011-12"
-  ]
+  ],
+  "note": "Secretary of the Student Senate, 2011-12 (senator 2010-11). wkuherald.com full-text search for \"Rachel Calhoun\" returns four SGA-relevant hits (wkuherald.com/47212, /47772, /54196, /54649); she is named in running text in each but none carries a featured image (featured_media 0 in every case). No photograph found."
  },
  {
   "name": "Brittany Crowley",
@@ -612,7 +619,8 @@
   "years": [
    "2012-13",
    "2013-14"
-  ]
+  ],
+  "note": "Justice, Judicial Council, 2012-13 and 2013-14. wkuherald.com full-text search for \"Julia Payne\" returns one hit, a 2023 election-results story more than a decade after her term and not about her; no genuine hit in her own years. Too recent for the Talisman's post-2003 format, which has no organizational section. No photograph found."
  },
  {
   "name": "Justin McDole",
@@ -639,7 +647,8 @@
    "2012-13",
    "2013-14",
    "2014-15"
-  ]
+  ],
+  "note": "Director of Information Technology, 2012-13 through 2014-15. wkuherald.com full-text search for \"Hazelip\" returns three hits (wkuherald.com/38204, /42891, /45245); she is named only as a signatory in a cabinet commentary byline list (45245, \"COMMENTARY: SGA supports 'value added' grading scale\") alongside four other officers, with no photograph (featured_media 0 on all three). No photograph found."
  },
  {
   "name": "Jackie Stewart",
@@ -953,7 +962,7 @@
   "years": [
    "2021-22"
   ],
-  "note": "wkuherald.com full-text search for \"Abi Canter\" returns one hit, wkuherald.com/16196 (\"Everyday is a holiday: Celebrating Friday the 13th\"), and the match is a false positive on \"Canterbury\" (Chaucer's Canterbury Tales) \u2014 the article never mentions Abi Canter. No genuine hit on wkuherald.com. Too recent (2021-22) for Talisman, which carries no organizational section after its 2003 revival as a themed magazine."
+  "note": "wkuherald.com full-text search for \"Abi Canter\" returns one hit, wkuherald.com/16196 (\"Everyday is a holiday: Celebrating Friday the 13th\"), and the match is a false positive on \"Canterbury\" (Chaucer's Canterbury Tales) — the article never mentions Abi Canter. No genuine hit on wkuherald.com. Too recent (2021-22) for Talisman, which carries no organizational section after its 2003 revival as a themed magazine."
  },
  {
   "name": "Caleb Collins",
@@ -1085,7 +1094,7 @@
   ]
  },
  {
-  "name": "ShyAnte\u2019e Williams",
+  "name": "ShyAnte’e Williams",
   "years": [
    "2022-23"
   ]
