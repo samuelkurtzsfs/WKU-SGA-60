@@ -7782,6 +7782,26 @@ close.
 No file in `data/photos.json` or `data/photos/` changed. `build.py` and `check_data.py` both pass
 clean. Landed on `research-photos`, PR #835.
 
+### Photograph run of 17 December (second scheduled pass): both gates retested closed again, the Coffey PRSSA lead checked for a second source and still has none
+
+Continued `research-photos` at the tip of the morning's 01:57 UTC run rather than re-opening the
+branch. Re-verified independently rather than trusted the earlier note: all four priority-one
+presidents (Nick Todd, Katie Dawson, Jeanne Johnson, Reagan Gilley), every other president and
+student regent, and all 61 years still carry a portrait; the officer gap is unchanged at 186
+slots / 156 people, including the one 2025-26 name in it, Tyreesha Morris, who is already logged
+as checked and empty rather than untried.
+
+`cgi/viewcontent.cgi`, open as of the 16 December run, was retested cold and answered a flat
+403 Cloudflare challenge again. `web.archive.org` still resets at the TLS layer. `wkuherald.com`'s
+WP-JSON API is open; used it to search fresh for Sawyer Coffey's name against the one still-open
+editor-queue item that is a source gap rather than a judgement call (her PRSSA group-photo
+position, `_for-the-editor.md`) — ten articles came back, all already covered by the existing
+dead-end search, nothing with a photograph. The question stays open and stays with the editor.
+
+No file in `data/photos.json` or `data/photos/` changed. `build.py` and `check_data.py` both pass
+clean. Full detail in `.research/photo-run-2026-12-17-second-scheduled.md`. Landed on
+`research-photos`, PR #835.
+
 ## 9. Restarting a session
 
 ```bash
