@@ -1753,5 +1753,215 @@
   "year": "2022-23",
   "file": "",
   "reason": "Checked 15 December 2026 (scheduled run): wkuherald.com search API returns zero posts for the full name and zero for the bare given name Gunnar that have any SGA connection; a site:wku.edu web search for his name alongside SGA returns nothing. No lead, no photograph."
+ },
+ {
+  "name": "Jacob Miers",
+  "year": "2008-09",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Lisa Kappler",
+  "year": "2008-09",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Caroline Simpson",
+  "year": "2016-17",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Cassidy Townsend",
+  "year": "2016-17",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Cassidy Townsend",
+  "year": "2017-18",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Morgan Wysong",
+  "year": "2017-18",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Ryan Richardson",
+  "year": "2016-17",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "William Hurst",
+  "year": "2016-17",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "William Hurst",
+  "year": "2017-18",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Alex Sergent",
+  "year": "2017-18",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Deekshita Madas",
+  "year": "2017-18",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Jordan Tackett",
+  "year": "2017-18",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Abi Canter",
+  "year": "2021-22",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Caleb Collins",
+  "year": "2021-22",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Caleb Collins",
+  "year": "2022-23",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "James Cecil",
+  "year": "2021-22",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Maiah Cisco",
+  "year": "2021-22",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Maiah Cisco",
+  "year": "2023-24",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Callison Padgett",
+  "year": "2022-23",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Juan Tomas",
+  "year": "2022-23",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Maksim Zaepfel",
+  "year": "2022-23",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Trevor Clark",
+  "year": "2022-23",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Kristin Hartley",
+  "year": "2002-03",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Lucas Humble",
+  "year": "2006-07",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Tim Hill",
+  "year": "2006-07",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Jonathan Sprowles",
+  "year": "2006-07",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Emilee England",
+  "year": "2007-08",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Meggan Selzer",
+  "year": "2007-08",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "VaShae Swope",
+  "year": "2008-09",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Mac Mullins",
+  "year": "2012-13",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Mallory Chaney",
+  "year": "2012-13",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Divya Gangavelli",
+  "year": "2017-18",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Trevor Huffman",
+  "year": "2018-19",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Fatin Yaro",
+  "year": "2020-21",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
+ },
+ {
+  "name": "Annie Finch",
+  "year": "2024-25",
+  "file": "",
+  "reason": "Checked 18 December 2026 (scheduled run): wkuherald.com's WP REST search API returns no post whose featured-image caption or an inline figure caption names this person. Each hit returned by the name search was read in full (featured_media caption, plus every <figure>/<figcaption> block in the post body); where the name appears it is in running text (bill sponsorship, committee assignment, election-night roundup) with no photograph captioned to them specifically. No lead, no photograph."
  }
 ]
