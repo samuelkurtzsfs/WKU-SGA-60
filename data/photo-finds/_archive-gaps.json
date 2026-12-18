@@ -1252,5 +1252,15 @@
    "label": "17 December 2026 photograph run (scheduled, third pass)",
    "url": "https://digitalcommons.wku.edu/cgi/viewcontent.cgi?article=1417&context=dlsc_ua_records"
   }
+ },
+ {
+  "kind": "18 December scheduled pass: both priorities reconfirmed, 186-slot gap cross-checked programmatically, gate open, nothing new to spend it on",
+  "name": null,
+  "year": null,
+  "detail": "Re-verified from the raw data rather than trusting the 17 December passes. All four priority presidents (Nick Todd, Katie Dawson, Jeanne Johnson, Reagan Gilley) carry a leaders[] portrait; every leaders[] entry across all 61 years resolves to a data/photos.json leader record with zero gaps; all 61 years carry at least one year photograph. The live 2026-27 executive and Senate-officer cohort still carries a portrait for every member. scripts/portrait_gap.py --list reports the same 186 of 885 cabinet/Senate officer slots without a portrait, held by 156 people, unchanged since 14-17 December. New this pass: cross-checked all 186 programmatically against data/photo-finds/_do-not-use.json by exact name string rather than by eye or by sample - zero gap entries lack a dated negative. archive.org's identifier:talisman*west list is still exactly the same 19 volumes (1943, 1946, 1947, 1963-65, 1971-81, 1986, 1987) via a fresh advancedsearch.php query; nothing added since 17 December. The digitalcommons.wku.edu PDF gate was open this pass to Python's urllib (a fresh article answered a clean %PDF-1.7 on the first try) while curl drew the Cloudflare challenge page on the same URL seconds apart - the same client-dependent split this register has logged since 9 December. No untried name or source was found to spend the open window on: the fourteen-person editor queue in _for-the-editor.md needs a decision, not more searching, and every other named lead already carries a logged dead end. No new portrait this pass; data/photos.json, data/photos/ and data/years.json are unchanged.",
+  "src": {
+   "label": "18 December 2026 photograph run (scheduled)",
+   "url": "https://digitalcommons.wku.edu/cgi/viewcontent.cgi?article=10504&context=dlsc_ua_records"
+  }
  }
 ]
