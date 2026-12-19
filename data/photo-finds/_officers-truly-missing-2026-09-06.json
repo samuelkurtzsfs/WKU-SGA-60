@@ -21,13 +21,15 @@
   "name": "Bonnie Spinnogatti",
   "years": [
    "1967-68"
-  ]
+  ],
+  "note": "1967-68 is too early for the Talisman holdings on archive.org (which run 1971-1981, 1986, 1987, not 1967-1970) and the digitalcommons.wku.edu PDF endpoint (cgi/viewcontent.cgi) is behind a Cloudflare challenge as of 16 December 2026, so the TopSCHOLAR-hosted Talisman volumes for this year cannot be read either. wkuherald.com's full text does not start until roughly 2003, decades after this term. No route currently open can check this name; revisit once the PDF gate reopens."
  },
  {
   "name": "Keith Petrie",
   "years": [
    "1967-68"
-  ]
+  ],
+  "note": "Same gate problem as Bonnie Spinnogatti, same 1967-68 year: Talisman not on archive.org for this span, digitalcommons.wku.edu's viewcontent.cgi returning a Cloudflare challenge rather than a PDF as of 16 December 2026, and wkuherald.com's full text not reaching back this far. No route currently open can check this name."
  },
  {
   "name": "Mike McDaniel",
@@ -39,13 +41,15 @@
   "name": "Donna Showalter",
   "years": [
    "1969-70"
-  ]
+  ],
+  "note": "1969-70, same problem: not among archive.org's digitized Talisman years (1971-1981, 1986, 1987), and digitalcommons.wku.edu's viewcontent.cgi is behind a Cloudflare challenge as of 16 December 2026, so the TopSCHOLAR-hosted volume cannot be read either. wkuherald.com's full text does not reach this far back. No route currently open can check this name."
  },
  {
   "name": "Mike Durham",
   "years": [
    "1969-70"
-  ]
+  ],
+  "note": "1968-69/1969-70, same problem: not among archive.org's digitized Talisman years, and digitalcommons.wku.edu's viewcontent.cgi is behind a Cloudflare challenge as of 16 December 2026. wkuherald.com's full text does not reach this far back. No route currently open can check this name."
  },
  {
   "name": "Vern Pulman",
@@ -106,7 +110,8 @@
   "name": "Pat Franke",
   "years": [
    "1984-85"
-  ]
+  ],
+  "note": "1984-85 is also outside archive.org's digitized Talisman years (1971-1981, 1986, 1987 only), and digitalcommons.wku.edu's viewcontent.cgi is behind a Cloudflare challenge as of 16 December 2026, so the TopSCHOLAR-hosted 1985 volume cannot be read either. wkuherald.com's full text does not reach this far back. No route currently open can check this name."
  },
  {
   "name": "Chris Millay",
@@ -581,13 +586,15 @@
   "name": "Jane Wood",
   "years": [
    "2011-12"
-  ]
+  ],
+  "note": "Director of Public Relations, 2011-12. Too recent for the Talisman, which carries no organizational section after its 2003 revival as a themed feature magazine. wkuherald.com's search for \"Wood\" against 2011-2012 returns no SGA-relevant hit for her specifically (results are dominated by unrelated common-word matches, e.g. \"Woodstown, N.J.\"); checked the one plausibly relevant article, \"SGA holds meeting at South Campus\" (wkuherald.com/46272, 3 Oct 2012), which does not name her and carries no photograph (featured_media 0). No photograph found."
  },
  {
   "name": "Rachel Calhoun",
   "years": [
    "2011-12"
-  ]
+  ],
+  "note": "Secretary of the Student Senate, 2011-12 (senator 2010-11). wkuherald.com full-text search for \"Rachel Calhoun\" returns four SGA-relevant hits (wkuherald.com/47212, /47772, /54196, /54649); she is named in running text in each but none carries a featured image (featured_media 0 in every case). No photograph found."
  },
  {
   "name": "Brittany Crowley",
@@ -612,7 +619,8 @@
   "years": [
    "2012-13",
    "2013-14"
-  ]
+  ],
+  "note": "Justice, Judicial Council, 2012-13 and 2013-14. wkuherald.com full-text search for \"Julia Payne\" returns one hit, a 2023 election-results story more than a decade after her term and not about her; no genuine hit in her own years. Too recent for the Talisman's post-2003 format, which has no organizational section. No photograph found."
  },
  {
   "name": "Justin McDole",
@@ -639,7 +647,8 @@
    "2012-13",
    "2013-14",
    "2014-15"
-  ]
+  ],
+  "note": "Director of Information Technology, 2012-13 through 2014-15. wkuherald.com full-text search for \"Hazelip\" returns three hits (wkuherald.com/38204, /42891, /45245); she is named only as a signatory in a cabinet commentary byline list (45245, \"COMMENTARY: SGA supports 'value added' grading scale\") alongside four other officers, with no photograph (featured_media 0 on all three). No photograph found."
  },
  {
   "name": "Jackie Stewart",
@@ -840,19 +849,22 @@
   "years": [
    "2016-17",
    "2017-18"
-  ]
+  ],
+  "note": "wkuherald.com full-text search returns 14 hits (senator-at-large/senate business, 2017-18). Checked every post carrying a photograph: the election-results story (wkuherald.com/28871, \"Next student body president elected to office\") names him among twelve senators-at-large elected but its one photograph is captioned to Savannah Molyneaux, Andi Dahmer, Kara Lowry and Conner Hounshell, not to him. No other wkuherald.com article naming him carries a photograph with an individual caption. Talisman does not cover this period: it ceased as a yearbook in 1996 and was revived in 2003 as a themed feature magazine with no organizational section."
  },
  {
   "name": "Alex Sergent",
   "years": [
    "2017-18"
-  ]
+  ],
+  "note": "wkuherald.com full-text search returns 14 hits (Public Relations Chair/senator, 2017-18). Checked every post with a photograph; the ones that carry one show generic, uncaptioned chamber scenes or crowd shots unrelated to him by name. No photograph on wkuherald.com identifies him. Talisman does not cover this period (revived 2003 as a themed magazine)."
  },
  {
   "name": "Deekshita Madas",
   "years": [
    "2017-18"
-  ]
+  ],
+  "note": "wkuherald.com full-text search returns 2 hits. The election-results story (wkuherald.com/28871) names her among the senators-at-large elected but carries only one photograph, captioned to four other people. The Indian Student Association feature (wkuherald.com/29046) quotes her as the group's secretary but carries no image at all (0 inline images, generic/no featured image). No photograph found."
  },
  {
   "name": "Devan Richardson",
@@ -864,7 +876,8 @@
   "name": "Jordan Tackett",
   "years": [
    "2017-18"
-  ]
+  ],
+  "note": "wkuherald.com full-text search returns 2 hits. The election-results story (wkuherald.com/28871) names her among the senators-at-large elected but its one photograph is captioned to four other people. The pride-festival funding story (wkuherald.com/27996) was checked and carries no photograph identifying her. No photograph found."
  },
  {
   "name": "Lucas Knight",
@@ -948,14 +961,16 @@
   "name": "Abi Canter",
   "years": [
    "2021-22"
-  ]
+  ],
+  "note": "wkuherald.com full-text search for \"Abi Canter\" returns one hit, wkuherald.com/16196 (\"Everyday is a holiday: Celebrating Friday the 13th\"), and the match is a false positive on \"Canterbury\" (Chaucer's Canterbury Tales) — the article never mentions Abi Canter. No genuine hit on wkuherald.com. Too recent (2021-22) for Talisman, which carries no organizational section after its 2003 revival as a themed magazine."
  },
  {
   "name": "Caleb Collins",
   "years": [
    "2021-22",
    "2022-23"
-  ]
+  ],
+  "note": "wkuherald.com full-text search returns 5 hits (senator-at-large 2021-22, community outreach committee chair 2022-23). The election-night gallery (wkuherald.com/65821) was checked photo by photo across all 8 images in its gallery (IDs 65823-65830 via the WordPress media API): every caption names Cole Bornefeld, Sam Kurtz, Garrison Reed, Alexis Courtenay or Holden Schroeder, none names Collins, though the story text lists him among the senators-at-large elected. The committee-chairs story (wkuherald.com/67853) names him as the new community outreach chair but its one photograph, credited to Sean McInnis, is an undated generic shot of the executive cabinet with no individual captions. No photograph found."
  },
  {
   "name": "Elizabeth DeLozier",
@@ -967,7 +982,8 @@
   "name": "James Cecil",
   "years": [
    "2021-22"
-  ]
+  ],
+  "note": "wkuherald.com full-text search returns 8 hits (senior class senator 2021-22). The election-night gallery (wkuherald.com/65821, same 8-photo set checked for Caleb Collins) names him in text among the senior class senators but no caption in the gallery names him. The Talisman-centennial story (wkuherald.com/77584) is a false-positive match on \"Cecilia\" (co-executive editor Cecilia Alali), not James Cecil. No photograph found."
  },
  {
   "name": "Jesse Banales",
@@ -987,7 +1003,8 @@
   "years": [
    "2021-22",
    "2023-24"
-  ]
+  ],
+  "note": "wkuherald.com full-text search returns 7 hits (senator, 2021-22 and 2023-24). Checked the Judicial Council/committee-heads story (wkuherald.com/72365) and the election-results story (wkuherald.com/71533): both carry one photograph each, both generic chamber/cabinet scenes with no individual captions naming her. No photograph found."
  },
  {
   "name": "Nicole Massarone",
@@ -1048,13 +1065,15 @@
   "name": "Juan Tomas",
   "years": [
    "2022-23"
-  ]
+  ],
+  "note": "wkuherald.com full-text search returns 1 hit, the DEI-reflection feature (wkuherald.com/61824), which quotes him at length as HOLAS vice president but carries zero inline images and a featured image captioned to an unnamed \"ISEC student,\" not him. No photograph found."
  },
  {
   "name": "Maksim Zaepfel",
   "years": [
    "2022-23"
-  ]
+  ],
+  "note": "wkuherald.com full-text search for \"Maksim Zaepfel\" returns zero hits. He is named (as \"Makism Zaepfel\", a misspelling in the Herald's own text) among the senators-at-large in the election-results story (wkuherald.com/65821), whose one 8-photo gallery was checked and carries no caption naming him. No photograph found."
  },
  {
   "name": "Mallory Hardesty",
@@ -1084,7 +1103,8 @@
   "name": "Trevor Clark",
   "years": [
    "2022-23"
-  ]
+  ],
+  "note": "wkuherald.com full-text search returns 9 hits (senator-at-large, 2022-23); several are baseball articles about a different Trevor Clark (a WKU pitcher), not this one. Of the SGA-relevant hits, the committee-chairs story (wkuherald.com/67853) names him as a newly seated senator-at-large but its one photograph is the same generic, uncaptioned executive-cabinet shot checked for Caleb Collins. No photograph found."
  },
  {
   "name": "Connor Ferguson",
@@ -1170,5 +1190,117 @@
    "1980-81"
   ],
   "note": "1981 Talisman p.234 read directly (leaf n237, archive.org): a Men's Intramurals results table, no photograph on the page. Names a 'Mark Chestnut' (Sigma Alpha Epsilon) twice as an intramural event winner, badminton singles and racquetball doubles with Mitch Gum. The yearbook's own index gives 'Chesnut, Mark Cameron 234' for this page, so the table's spelling is probably the yearbook's typo, but nothing on the page ties the intramural winner to the ASG treasurer term and the two are not established here as the same person. The index page reference was real but does not lead to a portrait."
+ },
+ {
+  "name": "Alan Jackson",
+  "years": [
+   "1980-81"
+  ],
+  "note": "Local Herald index hits for this exact name in the relevant window (1980-81) are all the country singer (Alan Jackson Tickets Going Fast, Diddle Arena concerts, 1992) and the comedian/singer coverage around his concert dates, not the ASG Minority Affairs committee chairman. No digitalcommons.wku.edu hit ties this name to ASG in 1980-81; the 1981 Talisman index was not checked for him (common-name collision risk too high to pursue further without a page reference)."
+ },
+ {
+  "name": "Dawn Dillard",
+  "years": [
+   "1992-93"
+  ],
+  "note": "Zero hits in the local Herald full index (data/herald-index-full.json) for this exact name. No Talisman volume for 1992-93 is held by archive.org (coverage stops at 1987), so the yearbook route is closed for this year."
+ },
+ {
+  "name": "Debbie Thomas",
+  "years": [
+   "1980-81"
+  ],
+  "note": "Zero hits in the local Herald full index. The 1981 Talisman index (archive.org) lists two candidates: \"Thomas, Deborah Lynn 356\" and a second \"Thomas, Debra Ann\" with no page number, so the name alone does not pick one. Opened printed page 356 (leaf n359 of talisman1981west, via scripts/talisman.py) on 9 November: it is the Juniors class-directory grid, and the block of names beside the matching photo row reads \"DEBORAH L. THOMAS, Glasgow / GREGORY S. THOMAS, Columbia / JAMES A. THOMASON, Morgantown / ...\", nine names against nine thumbnails, with Deborah L. Thomas first and leftmost. The years.json note on the Complaint and Suggestion committee chair gives only \"Debbie Thomas, named 2 September 1980\" - no hometown, class or middle name - so there is nothing to confirm this Glasgow junior is the same Debbie Thomas against the unlocated Debra Ann Thomas, and surname-plus-first-name alone is exactly the match CLAUDE.md rules out. Left unconfirmed, not added to photos.json. A future pass with a hometown, major or middle initial from the SGA minutes could settle it. UPDATE, 10 November 2026: that source is no longer out of reach - digitalcommons.wku.edu/cgi/viewcontent.cgi opened this session via python's urllib (curl still 403s; see .research/photo-run-2026-11-10-scheduled.md). Fetched the actual SGA minutes of 2 September 1980 (sga/Meetings/Minutes/260, viewcontent article=1639, 335 KB, 2 pages, real text layer). They name the committee chairmanship - \"Complaint and Suggestion - Debbie Thomas\" in Fuller's list of standing committees and chairs - but carry no middle name, hometown, major or any other biographical detail, on either page. The disambiguating fact this entry has been waiting for is not in this document. Left unconfirmed, as before; do not refetch 1639 expecting more - it has now been read in full and has nothing further to give."
+ },
+ {
+  "name": "Kristin Hartley",
+  "years": [
+   "2002-03"
+  ],
+  "note": "Zero hits in the local Herald full index for this exact name in the 2002-03 window."
+ },
+ {
+  "name": "Lucas Humble",
+  "years": [
+   "2006-07"
+  ],
+  "note": "Zero hits in the local Herald full index. wkuherald.com WP-JSON search (this session, reachable) returned no SGA-context article naming him."
+ },
+ {
+  "name": "Tim Hill",
+  "years": [
+   "2006-07"
+  ],
+  "note": "Zero hits in the local Herald full index for this exact name in the 2006-07 window; too common a name to search wkuherald.com reliably without a year filter."
+ },
+ {
+  "name": "Jonathan Sprowles",
+  "years": [
+   "2006-07"
+  ],
+  "note": "Zero hits in the local Herald full index. wkuherald.com WP-JSON search (this session) returned zero results for this exact name."
+ },
+ {
+  "name": "Emilee England",
+  "years": [
+   "2007-08"
+  ],
+  "note": "Zero hits in the local Herald full index. wkuherald.com WP-JSON search (this session) returned zero results for this exact name."
+ },
+ {
+  "name": "Meggan Selzer",
+  "years": [
+   "2007-08"
+  ],
+  "note": "Zero hits in the local Herald full index. wkuherald.com WP-JSON search (this session) returned zero results for this exact name."
+ },
+ {
+  "name": "VaShae Swope",
+  "years": [
+   "2008-09"
+  ],
+  "note": "One local Herald index hit, unrelated (WKU/Greeks dispute over new-member names, Feb 2011, no connection to her 2008-09 Diversity Issues chairmanship). wkuherald.com WP-JSON search (this session) found nothing closer."
+ },
+ {
+  "name": "Mac Mullins",
+  "years": [
+   "2012-13"
+  ],
+  "note": "wkuherald.com WP-JSON search (this session) found him quoted as Public Relations Chair commenting on SGA press coverage (26 Feb 2013 SGA meeting story), but the article carries no photograph of him; the post's featured image is unrelated."
+ },
+ {
+  "name": "Mallory Chaney",
+  "years": [
+   "2012-13"
+  ],
+  "note": "wkuherald.com WP-JSON search (this session) returned several 2013 SGA articles but none naming or picturing her specifically; she does not appear as a quoted source in the ones checked."
+ },
+ {
+  "name": "Divya Gangavelli",
+  "years": [
+   "2017-18"
+  ],
+  "note": "wkuherald.com article \"Next student body president elected to office\" (19 Apr 2017) names her only in a list of elected senators-at-large; the article's photograph is a group hug of the executive winners and does not include her. No other SGA-context article names her."
+ },
+ {
+  "name": "Trevor Huffman",
+  "years": [
+   "2018-19"
+  ],
+  "note": "wkuherald.com articles (14 Sep 2018 confirmation hearing, 18 Apr 2018 election results) name him among senators-at-large and committee chairs but carry no photograph of him specifically."
+ },
+ {
+  "name": "Fatin Yaro",
+  "years": [
+   "2020-21"
+  ],
+  "note": "wkuherald.com article (24 Feb 2021) names her as the senator who authored a book-scholarship bill but carries no photograph of her; the post's featured image is a generic SGA logo/graphic."
+ },
+ {
+  "name": "Annie Finch",
+  "years": [
+   "2024-25"
+  ],
+  "note": "Confirmed by name as the organiser of SGA's Veteran's Day 5K (wkuherald.com, 8 Nov 2024: \"organized by SGA Senior Senator and Community Relations head, Annie Finch\") and named in the 27 Aug 2024 meeting story as the new Community Relations Committee chair. Checked the matching photo gallery post (\"Photos: SGA hosts second annual Veteran's Day 5K\", 9 images) caption by caption; none names her. No other photograph on wkuherald.com identifies her."
  }
 ]
