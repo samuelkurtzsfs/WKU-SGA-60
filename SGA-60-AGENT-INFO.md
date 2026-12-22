@@ -7802,6 +7802,48 @@ No file in `data/photos.json` or `data/photos/` changed. `build.py` and `check_d
 clean. Full detail in `.research/photo-run-2026-12-17-second-scheduled.md`. Landed on
 `research-photos`, PR #835.
 
+### Photograph run of 22 December (evening scheduled pass): both gates retested, the one growing source (wkuherald.com) re-queried fresh for the two newest gap names, nothing new
+
+Baseline reconfirmed directly against `data/photos.json` and `data/years.json`, not taken from
+this morning's commit on trust: all four priority-one presidents (Nick Todd, Katie Dawson, Jeanne
+Johnson, Reagan Gilley) and every other president and student regent still carry a portrait. The
+officer gap is unchanged at 186 of 885 cabinet/Senate slots, held by 156 people, 155 with no
+portrait anywhere — the same count this morning's "Tenth-plus reconfirmation" (f8912062) recorded.
+`build.py` and `check_data.py` both pass clean with zero diff against the committed site.
+
+Retested both gates cold rather than trust the morning reading: `cgi/viewcontent.cgi` answered a
+clean `%PDF-1.7` again (open, serving the historic Talisman/Herald back file, which still stops
+short of the 2018-2026 era the entire remaining gap now sits in — every name left in the list
+postdates the Talisman's 2003 withdrawal from organizational coverage, so the open gate gives this
+run no new path). `web.archive.org` failed at the TLS layer again, same as every reading since 17
+December.
+
+`wkuherald.com`'s WordPress API is the one source in this project that genuinely adds content
+between runs, unlike TopSCHOLAR's frozen back file, so a name already marked exhausted there is
+still worth a fresh query. Re-searched **Tyreesha Morris** (First Generation Senator, 2025-26, the
+one name the gap list carries for that year) and found a fourth article since the last check —
+"SGA kicks off 60th year on campus, swears in new committee chairs" (wkuherald.com/96580, 25
+August 2026) — naming her as the incoming Mental Health and Well-Being Committee Chair for
+2026-27. The article carries exactly one photograph, captioned only "Student Government
+Association President Caden Lucas thanks members for helping with Master Plan Move-In... (Bradi
+Hawkins)" — no second subject, no group frame. Checked all four of her hits on the API; none
+carries a photograph of her. (2026-27's new committee chairs, Morris included, are not yet
+structured into `organization` in `years.json`, so they do not appear on `portrait_gap.py`'s own
+list — that is the roster side's work, not this routine's, and outside what photos.json alone can
+fix.)
+
+No file in `data/photos.json` or `data/photos/` changed. Full detail in
+`.research/photo-run-2026-12-22-evening.md`. Landed on `research-photos`, PR #835.
+
+**The 15 November operational note still stands, five weeks on.** The photo trigger is still
+firing multiple times a day — ten-plus "reconfirmation" commits landed on this branch between 13
+and 22 December alone — and this run reproduces the same conclusion essentially every one of them
+reached: both network gates are accounted for, every reachable automated route for the remaining
+186-slot gap has been exhausted, and the open items left (§8, the 14 `_for-the-editor.md` cases)
+need a person's judgement or a browser-backed route this container doesn't have, not another
+automated pass. This is restated here, not acted on, because no agent session can change its own
+trigger's schedule.
+
 ## 9. Restarting a session
 
 ```bash
