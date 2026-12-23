@@ -7844,6 +7844,31 @@ need a person's judgement or a browser-backed route this container doesn't have,
 automated pass. This is restated here, not acted on, because no agent session can change its own
 trigger's schedule.
 
+### Photograph run of 23 December (scheduled): one unlogged bookkeeping gap closed, both gates and the one growing source retested, nothing new
+
+Reconfirmed the baseline by direct computation rather than by trusting the written record: every
+`leaders` entry in all 61 years has a matching `photos.json` portrait (checked by set difference,
+not `portrait_gap.py`'s own count), every year has at least one photograph, and the four
+priority-one presidents' image files were opened and their JPEG magic bytes checked, not just
+their JSON entries. All clean.
+
+Cross-checked every `organization.executive` and `organization.senate.officers` name against both
+`photos.json` and `_do-not-use.json` directly, rather than take the "186, all logged" figure on
+trust: found one record — David Smith, Chair of Academic Affairs, 1992-93 — that no prior run had
+actually logged, though it is the second year of a name already covered under 1991-92 (the
+archive's David Smith served both years, and that entry already rules him out as unidentifiable:
+Smith is the commonest surname in the archive and nothing ties the one grid lead to student
+government). Logged the 1992-93 half in `_do-not-use.json` so the gap stops reading as untried.
+No portrait follows from this; it closes a count, not a question.
+
+Both gates retested cold: `cgi/viewcontent.cgi` answered a clean `%PDF-1.7` again (open, but still
+only the pre-2018 back file, which the entire remaining gap now postdates); `web.archive.org`
+failed at the TLS layer again, unchanged since 17 December. Re-queried `wkuherald.com`'s WordPress
+API fresh for Tyreesha Morris, the one 2025-26/2026-27 name in the gap — same four articles as 22
+December, no fifth, no photograph of her in any of them. No file in `data/photos/` changed; the
+only data change is the one `_do-not-use.json` entry above. Full detail in
+`.research/photo-run-2026-12-23-scheduled.md`. Landed on `research-photos`, PR #835.
+
 ## 9. Restarting a session
 
 ```bash
