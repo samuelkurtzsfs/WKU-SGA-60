@@ -7892,6 +7892,22 @@ No file in `data/photos.json` or `data/photos/` changed. `build.py` and `check_d
 clean: 61 years, 60 presidents, no missing leader portrait, no year without a photograph. This
 run's only output is this note. Landed on `research-photos`.
 
+### Photograph run of 24 December (second scheduled pass): fourteenth reconfirmation, the one live text mention of the open name checked for a caption and found to have none
+
+The stored prompt's four named priority presidents — Nick Todd, Katie Dawson, Jeanne Johnson,
+Reagan Gilley — were confirmed already portraited before any search began, as the prompt itself
+asks. Baseline recomputed fresh: 190 officer slots still carry no portrait, unchanged from six
+hours earlier. Both gates retested cold, same results as every run since 17 December:
+`viewcontent.cgi` open but limited to the pre-2018 back file, which postdates the whole remaining
+gap; `web.archive.org`'s bypass still failing at the TLS layer.
+
+`wkuherald.com` added nothing new by its media API for Tyreesha Morris, but a posts search
+surfaced one article not checked in this exact form before, naming her once in a list of new
+committee chairs with no caption anywhere on the page tying a face to her name — so it does not
+clear this project's identification rule and was not used. Full detail in
+`.research/photo-run-2026-12-24-second-scheduled.md`. No file in `data/photos.json` or
+`data/photos/` changed. Landed on `research-photos`.
+
 ## 9. Restarting a session
 
 ```bash
