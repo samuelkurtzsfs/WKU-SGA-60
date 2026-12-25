@@ -1451,25 +1451,25 @@
  {
   "name": "Michelle Woods",
   "year": "2001-02",
-  "reason": "Checked 4 December 2026 (scheduled run, fourth pass). No entry in data/herald-index-full.json (11,852-item local index) names her. wkuherald.com's search returns only unrelated same-name hits from 2011 and 2019 (a Panhellenic meeting note and a Warehouse arts piece), neither about SGA. wkuherald.com's practical coverage does not reach 2001-02; the only remaining route (TopSCHOLAR's digitalcommons.wku.edu/cgi/viewcontent.cgi, needed for both the digitised Herald PDFs and the Talisman yearbook) was retested this run and is still a flat 403. No lead, no photograph.",
+  "reason": "Checked 4 December 2026 (scheduled run, fourth pass). No entry in data/herald-index-full.json (11,852-item local index) names her. wkuherald.com's search returns only unrelated same-name hits from 2011 and 2019 (a Panhellenic meeting note and a Warehouse arts piece), neither about SGA. wkuherald.com's practical coverage does not reach 2001-02; the only remaining route (TopSCHOLAR's digitalcommons.wku.edu/cgi/viewcontent.cgi, needed for both the digitised Herald PDFs and the Talisman yearbook) was retested this run and is still a flat 403. No lead, no photograph. Re-tested 25 December 2026: the gate itself answered cleanly this run, but this file's own standing fact (no Talisman is cataloged for 1995-2002) means there is no 2001-02 yearbook for the gate to serve regardless. The reopening changes nothing for this year; the route does not exist.",
   "file": ""
  },
  {
   "name": "Shara Hammers",
   "year": "2001-02",
-  "reason": "Checked 4 December 2026 (scheduled run, fourth pass). No local Herald-index hit, no wkuherald.com hit (retested twice for a transient 403). Same 2001-02 coverage gap and same closed TopSCHOLAR gate as Michelle Woods, same year. No lead, no photograph.",
+  "reason": "Checked 4 December 2026 (scheduled run, fourth pass). No local Herald-index hit, no wkuherald.com hit (retested twice for a transient 403). Same 2001-02 coverage gap and same closed TopSCHOLAR gate as Michelle Woods, same year. No lead, no photograph. Re-tested 25 December 2026: same as the Michelle Woods 2001-02 entry above - the gate answered cleanly, but no 2001-02 Talisman exists for it to serve. Nothing changes.",
   "file": ""
  },
  {
   "name": "Andrea Lovell",
   "year": "2001-02",
-  "reason": "Checked 4 December 2026 (scheduled run, fourth pass). No local Herald-index hit, no wkuherald.com hit (retested twice for a transient 403). Same 2001-02 coverage gap and same closed TopSCHOLAR gate as Michelle Woods, same year. No lead, no photograph.",
+  "reason": "Checked 4 December 2026 (scheduled run, fourth pass). No local Herald-index hit, no wkuherald.com hit (retested twice for a transient 403). Same 2001-02 coverage gap and same closed TopSCHOLAR gate as Michelle Woods, same year. No lead, no photograph. Re-tested 25 December 2026: same as the Michelle Woods 2001-02 entry above - the gate answered cleanly, but no 2001-02 Talisman exists for it to serve. Nothing changes.",
   "file": ""
  },
  {
   "name": "Michelle Woods",
   "year": "2002-03",
-  "reason": "Checked 4 December 2026 (scheduled run, fourth pass). Same person and same result as the 2001-02 entry above; listed separately because the officer gap carries her in both years. No lead, no photograph.",
+  "reason": "Checked 4 December 2026 (scheduled run, fourth pass). Same person and same result as the 2001-02 entry above; listed separately because the officer gap carries her in both years. No lead, no photograph. Re-tested 25 December 2026: the TopSCHOLAR PDF gate (cgi/viewcontent.cgi), closed since 4 December, answered cleanly this run (HTTP 200, real %PDF-1.4 bytes). Used the opening to pull the one Talisman that actually covers 2002-03, '2003 Talisman: About Face' (dlsc_ua_records/594, article=1594, 158 pages, text-extracted with pypdf). The only two 'Woods' hits in the whole volume are C.J. Woods (director of the Office of Diversity, printed p. 110) and Bradford Woods (a Louisville broadcasting senior, printed p. 118), neither Michelle. The volume carries no SGA officer roster or group photograph: its one SGA-tagged passage (printed pp. 110-111) is a feature profile of a single named officer, Jessica Martin, and this Talisman generation is feature-article format rather than the grid-and-caption format earlier and later volumes use, so it was never going to carry an unnamed officer's face either way. No lead, no photograph; this closes the one route that was open when this entry was last written.",
   "file": ""
  },
  {
