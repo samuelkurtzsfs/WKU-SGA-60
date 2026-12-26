@@ -1262,5 +1262,15 @@
    "label": "18 December 2026 photograph run (scheduled)",
    "url": "https://digitalcommons.wku.edu/cgi/viewcontent.cgi?article=10504&context=dlsc_ua_records"
   }
+ },
+ {
+  "kind": "structural gap, general fact for the officer-portrait queue",
+  "name": null,
+  "year": null,
+  "detail": "Checked 26 December 2026 (scheduled photograph run): the TopSCHOLAR yearbook collection (digitalcommons.wku.edu/dlsc_ua_yearbooks, both listing pages read in full, newest-to-oldest) carries no Talisman of any kind for the ten years 2004 through 2012. The listing runs straight from the 2003 volume (\"About Face\", dlsc_ua_records/594) to the 2013 volume (\"Form\", dlsc_ua_records/8696) with no entry between them. This is a separate gap from the already-documented 1995-96 through 2001-02 hiatus (Xposure magazine standing in for the yearbook); the collection resumed once in 2003 and then stopped again until 2013. Roughly 45 names in the officer-portrait gap fall inside 2004-2012 (see portrait_gap.py --list). For every one of them, \"TopSCHOLAR gate closed\" in this register means the Talisman route does not exist at all, gate open or shut - it is not worth re-testing the PDF gate for a Talisman volume in this window. wkuherald.com (full text from roughly 2003) and the digitised Herald on TopSCHOLAR remain the only live routes for this decade, and most of the individual names have already been checked against both.",
+  "src": {
+   "label": "TopSCHOLAR yearbook collection, dlsc_ua_yearbooks (two listing pages)",
+   "url": "https://digitalcommons.wku.edu/dlsc_ua_yearbooks"
+  }
  }
 ]
