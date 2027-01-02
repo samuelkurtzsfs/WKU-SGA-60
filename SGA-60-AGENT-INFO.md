@@ -7710,6 +7710,204 @@ items — so recount it rather than quoting it.) No file in `data/photos.json` o
 run's only output is this note and `.research/photo-run-2026-10-08-afternoon.md`.
 `build.py` and `check_data.py` both pass clean. Landed on `research-photos`.
 
+### A note on this trigger's firing rate, 15 November
+
+Not a research finding — an operational one, for whoever owns this project's scheduled Routines,
+since no agent session can act on it. The photo trigger fired roughly three to four times a day
+through the first half of November (41 `.research/photo-run-2026-11-*.md` files logged between
+4 and 15 November). Of those 41 runs, two actually added a photograph (`data/photos.json`
+10 November, William Berry; 12 November, Connie Hoffmann). Every run since 12 November — about
+fifteen of them, including both passes on 15 November — has reconfirmed the same two facts: the
+TopSCHOLAR PDF endpoint (`cgi/viewcontent.cgi`) is Cloudflare-gated and `web.archive.org` resets
+mid-handshake, and every name still open in `data/photo-finds/` that `archive.org`'s own reachable
+Talisman holding (1971-1981, 1986, 1987) could possibly cover has already been checked, several of
+them three or more times by independent methods (`_do-not-use.json`, `_archive-gaps.json`). Neither
+gate is something a run from inside this container can open — §8.1 and the network-state sections
+of the November reports cover why. Until one of those two gates reopens, or someone supplies a
+browser-backed route (`scripts/browser_bridge.py` is referenced in earlier reports but not
+exercised here), a run at this cadence mostly reproduces the same negative result. Worth firing
+this trigger less often, or pointing a run at one of this file's other open items (§8) instead of
+photographs, until the network state actually changes.
+
+### Photograph run of 6 December (second scheduled): both gates retested cold and closed, roughly 40 previously-unmentioned officer-gap names identified, five checked with no photograph
+
+Baseline reconfirmed by `scripts/portrait_gap.py`: 186 of 885 cabinet/Senate slots still lack a
+portrait, held by 156 people, 155 with no portrait anywhere; all four priority-one presidents and
+every president/regent leader entry still carry one. `cgi/viewcontent.cgi` (tried three times, 3
+seconds apart, against the 2003 Talisman "About Face") and `web.archive.org` (both `curl` and
+`WebFetch`) were both closed throughout this run, matching the morning run the same day.
+
+Diffed the current 186-name gap list against every name this file already mentions and found
+about 40 with no prior record — mostly 1990s-2000s names that need the closed PDF gate and
+couldn't be attempted. Of the handful recent enough to try on the open web: Jesse Banales
+(2021-22) turns up only in a Senate agenda line, no photograph; ShyAnte'e Williams (2022-23) only
+as a bill author, no photograph; Chase Coffey (2016-17) is named in a Herald election story whose
+only photograph captions different people; Jack McKinney and Caroline Simpson (2016-17 associate
+justices) turn up a same-name Senate-minutes mention with no title and no photograph; Jenna
+Haugen (2005-06) matches only a same-named WKU alumna's later faculty bio, not an SGA source. No
+caption-level confirmation for any of them. Full detail in
+`.research/photo-run-2026-12-06-scheduled-second.md`.
+
+No file in `data/photos.json` or `data/photos/` changed. `build.py` and `check_data.py` both pass
+clean. Landed on `research-photos`.
+
+### Photograph run of 16 December: eleven untried names in the 2026-09-06 missing-officers list closed, all negative
+
+Baseline reconfirmed first, same method as every run since 21 August: all four priority-one
+presidents (Nick Todd, Katie Dawson, Jeanne Johnson, Reagan Gilley) and every other president and
+student regent still carry a portrait, and all 61 years still carry at least one photograph. PR
+#835 (`research-photos`) already had this routine saying, as of three passes on 15 December, that
+no further automated work was available and the only open items were the 14 `_for-the-editor.md`
+cases that need a person's judgement.
+
+Rather than re-run that same conclusion a fourth time, checked whether it was actually true: of
+the 203 names in `data/photo-finds/_officers-truly-missing-2026-09-06.json`, eleven had neither a
+`note` recording a search nor an entry in `_do-not-use.json` — nobody had looked for them. William
+Hurst, Alex Sergent, Deekshita Madas and Jordan Tackett (senators-at-large, 2017-18); Abi Canter,
+Caleb Collins, James Cecil and Maiah Cisco (senators, 2021-23); Juan Tomas, Maksim Zaepfel and
+Trevor Clark (senators, 2022-23). All too recent for the Talisman (a themed feature magazine since
+its 2003 revival, no organizational section), so searched `wkuherald.com`'s own WordPress API
+(`/wp-json/wp/v2/posts?search=`) for each, and checked the WordPress media API
+(`/wp-json/wp/v2/media/<id>`) for every gallery behind a hit, including all eight images behind
+the 20 April 2022 election-night story (`wkuherald.com/65821`). No caption anywhere names any of
+the eleven; routine SGA news coverage of this era runs one generic, uncaptioned chamber or cabinet
+photograph per story, not one per person named in its text. Full reasoning logged against each
+name in `_officers-truly-missing-2026-09-06.json`; summary in `_archive-gaps.json`.
+
+Also retested the PDF gate rather than trust 15 December's closed reading: `cgi/viewcontent.cgi`
+answered a clean `%PDF-1.7` on the first try (article 1417, the 1993 Talisman) — open again. Spent
+the window on the eleven names above rather than the editor queue, which automated search cannot
+close.
+
+No file in `data/photos.json` or `data/photos/` changed. `build.py` and `check_data.py` both pass
+clean. Landed on `research-photos`, PR #835.
+
+### Photograph run of 17 December (second scheduled pass): both gates retested closed again, the Coffey PRSSA lead checked for a second source and still has none
+
+Continued `research-photos` at the tip of the morning's 01:57 UTC run rather than re-opening the
+branch. Re-verified independently rather than trusted the earlier note: all four priority-one
+presidents (Nick Todd, Katie Dawson, Jeanne Johnson, Reagan Gilley), every other president and
+student regent, and all 61 years still carry a portrait; the officer gap is unchanged at 186
+slots / 156 people, including the one 2025-26 name in it, Tyreesha Morris, who is already logged
+as checked and empty rather than untried.
+
+`cgi/viewcontent.cgi`, open as of the 16 December run, was retested cold and answered a flat
+403 Cloudflare challenge again. `web.archive.org` still resets at the TLS layer. `wkuherald.com`'s
+WP-JSON API is open; used it to search fresh for Sawyer Coffey's name against the one still-open
+editor-queue item that is a source gap rather than a judgement call (her PRSSA group-photo
+position, `_for-the-editor.md`) — ten articles came back, all already covered by the existing
+dead-end search, nothing with a photograph. The question stays open and stays with the editor.
+
+No file in `data/photos.json` or `data/photos/` changed. `build.py` and `check_data.py` both pass
+clean. Full detail in `.research/photo-run-2026-12-17-second-scheduled.md`. Landed on
+`research-photos`, PR #835.
+
+### Photograph run of 22 December (evening scheduled pass): both gates retested, the one growing source (wkuherald.com) re-queried fresh for the two newest gap names, nothing new
+
+Baseline reconfirmed directly against `data/photos.json` and `data/years.json`, not taken from
+this morning's commit on trust: all four priority-one presidents (Nick Todd, Katie Dawson, Jeanne
+Johnson, Reagan Gilley) and every other president and student regent still carry a portrait. The
+officer gap is unchanged at 186 of 885 cabinet/Senate slots, held by 156 people, 155 with no
+portrait anywhere — the same count this morning's "Tenth-plus reconfirmation" (f8912062) recorded.
+`build.py` and `check_data.py` both pass clean with zero diff against the committed site.
+
+Retested both gates cold rather than trust the morning reading: `cgi/viewcontent.cgi` answered a
+clean `%PDF-1.7` again (open, serving the historic Talisman/Herald back file, which still stops
+short of the 2018-2026 era the entire remaining gap now sits in — every name left in the list
+postdates the Talisman's 2003 withdrawal from organizational coverage, so the open gate gives this
+run no new path). `web.archive.org` failed at the TLS layer again, same as every reading since 17
+December.
+
+`wkuherald.com`'s WordPress API is the one source in this project that genuinely adds content
+between runs, unlike TopSCHOLAR's frozen back file, so a name already marked exhausted there is
+still worth a fresh query. Re-searched **Tyreesha Morris** (First Generation Senator, 2025-26, the
+one name the gap list carries for that year) and found a fourth article since the last check —
+"SGA kicks off 60th year on campus, swears in new committee chairs" (wkuherald.com/96580, 25
+August 2026) — naming her as the incoming Mental Health and Well-Being Committee Chair for
+2026-27. The article carries exactly one photograph, captioned only "Student Government
+Association President Caden Lucas thanks members for helping with Master Plan Move-In... (Bradi
+Hawkins)" — no second subject, no group frame. Checked all four of her hits on the API; none
+carries a photograph of her. (2026-27's new committee chairs, Morris included, are not yet
+structured into `organization` in `years.json`, so they do not appear on `portrait_gap.py`'s own
+list — that is the roster side's work, not this routine's, and outside what photos.json alone can
+fix.)
+
+No file in `data/photos.json` or `data/photos/` changed. Full detail in
+`.research/photo-run-2026-12-22-evening.md`. Landed on `research-photos`, PR #835.
+
+**The 15 November operational note still stands, five weeks on.** The photo trigger is still
+firing multiple times a day — ten-plus "reconfirmation" commits landed on this branch between 13
+and 22 December alone — and this run reproduces the same conclusion essentially every one of them
+reached: both network gates are accounted for, every reachable automated route for the remaining
+186-slot gap has been exhausted, and the open items left (§8, the 14 `_for-the-editor.md` cases)
+need a person's judgement or a browser-backed route this container doesn't have, not another
+automated pass. This is restated here, not acted on, because no agent session can change its own
+trigger's schedule.
+
+### Photograph run of 23 December (scheduled): one unlogged bookkeeping gap closed, both gates and the one growing source retested, nothing new
+
+Reconfirmed the baseline by direct computation rather than by trusting the written record: every
+`leaders` entry in all 61 years has a matching `photos.json` portrait (checked by set difference,
+not `portrait_gap.py`'s own count), every year has at least one photograph, and the four
+priority-one presidents' image files were opened and their JPEG magic bytes checked, not just
+their JSON entries. All clean.
+
+Cross-checked every `organization.executive` and `organization.senate.officers` name against both
+`photos.json` and `_do-not-use.json` directly, rather than take the "186, all logged" figure on
+trust: found one record — David Smith, Chair of Academic Affairs, 1992-93 — that no prior run had
+actually logged, though it is the second year of a name already covered under 1991-92 (the
+archive's David Smith served both years, and that entry already rules him out as unidentifiable:
+Smith is the commonest surname in the archive and nothing ties the one grid lead to student
+government). Logged the 1992-93 half in `_do-not-use.json` so the gap stops reading as untried.
+No portrait follows from this; it closes a count, not a question.
+
+Both gates retested cold: `cgi/viewcontent.cgi` answered a clean `%PDF-1.7` again (open, but still
+only the pre-2018 back file, which the entire remaining gap now postdates); `web.archive.org`
+failed at the TLS layer again, unchanged since 17 December. Re-queried `wkuherald.com`'s WordPress
+API fresh for Tyreesha Morris, the one 2025-26/2026-27 name in the gap — same four articles as 22
+December, no fifth, no photograph of her in any of them. No file in `data/photos/` changed; the
+only data change is the one `_do-not-use.json` entry above. Full detail in
+`.research/photo-run-2026-12-23-scheduled.md`. Landed on `research-photos`, PR #835.
+
+### Photograph run of 24 December (scheduled): thirteenth reconfirmation, both gates and the one growing source retested fresh, nothing new
+
+Baseline reconfirmed by direct computation: every `leaders` entry in all 61 years still has a
+matching `photos.json` portrait, every year still has at least one photograph. `portrait_gap.py
+--list` reports 190 officer slots with no portrait (one more than 23 December's 189, matching the
+Tyreesha Morris 2025-26 First Generation Senator entry already open, not a new name).
+
+Both gates retested cold: `cgi/viewcontent.cgi` answered a clean `%PDF-1.7` for a known pre-2018
+article (31 MB, magic bytes verified) — open again, but this gate only ever serves the pre-2018
+back file, which the entire remaining officer gap (2018-19 through 2025-26) postdates, so an open
+gate here adds nothing to search. `web.archive.org`'s `if_` bypass failed at the TLS layer again
+(`Recv failure: Connection reset by peer`, confirmed at the agent proxy as a tunnel failure, not a
+client error) — unchanged since 17 December.
+
+Re-queried `wkuherald.com`'s WordPress media API fresh for Tyreesha Morris, the one name in the
+gap that source could still add to: zero media hits, same as 22 and 23 December. Elizabeth Allen
+was not re-queried this run; her 15 October pre-law tabling photograph is still on file as a
+declined lead (wrong context, not an SGA photograph) and nothing has surfaced to change that.
+
+No file in `data/photos.json` or `data/photos/` changed. `build.py` and `check_data.py` both pass
+clean: 61 years, 60 presidents, no missing leader portrait, no year without a photograph. This
+run's only output is this note. Landed on `research-photos`.
+
+### Photograph run of 24 December (second scheduled pass): fourteenth reconfirmation, the one live text mention of the open name checked for a caption and found to have none
+
+The stored prompt's four named priority presidents — Nick Todd, Katie Dawson, Jeanne Johnson,
+Reagan Gilley — were confirmed already portraited before any search began, as the prompt itself
+asks. Baseline recomputed fresh: 190 officer slots still carry no portrait, unchanged from six
+hours earlier. Both gates retested cold, same results as every run since 17 December:
+`viewcontent.cgi` open but limited to the pre-2018 back file, which postdates the whole remaining
+gap; `web.archive.org`'s bypass still failing at the TLS layer.
+
+`wkuherald.com` added nothing new by its media API for Tyreesha Morris, but a posts search
+surfaced one article not checked in this exact form before, naming her once in a list of new
+committee chairs with no caption anywhere on the page tying a face to her name — so it does not
+clear this project's identification rule and was not used. Full detail in
+`.research/photo-run-2026-12-24-second-scheduled.md`. No file in `data/photos.json` or
+`data/photos/` changed. Landed on `research-photos`.
+
 ## 9. Restarting a session
 
 ```bash
